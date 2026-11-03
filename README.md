@@ -48,9 +48,9 @@ public-sector and SME adoption), analyzed with the taxonomy → momentum → bur
 
 | Metric | Value |
 |--------|-------|
-| **Papers Analyzed** | 0 (seed in progress) |
-| **Categories** | 15 |
-| **Research Aspects** | 10 |
+| **Papers Analyzed** | 3,555 |
+| **Categories** | 20 (19 with papers) |
+| **Research Aspects** | 8 |
 
 ## 📖 How it works
 
