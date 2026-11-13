@@ -3,44 +3,44 @@
   {
    "id": "adoption-change",
    "name": "Adoption & Change",
-   "count": 263,
+   "count": 264,
    "trajectory": {
     "2025": 1,
-    "2026": 262
+    "2026": 263
    },
    "momentum": {
     "id": "adoption-change",
     "name": "Adoption Change",
-    "total": 263,
-    "recent": 263,
+    "total": 264,
+    "recent": 264,
     "prior": 0,
     "growth_pct": null,
     "recent_share": 1.0,
-    "papers_per_month": 21.9,
+    "papers_per_month": 22.0,
     "score": 100.0
    }
   },
   {
    "id": "ai-llm",
    "name": "AI & Language Models",
-   "count": 430,
+   "count": 468,
    "trajectory": {
     "2019": 1,
     "2023": 1,
     "2024": 2,
-    "2025": 42,
-    "2026": 384
+    "2025": 44,
+    "2026": 420
    },
    "momentum": {
     "id": "ai-llm",
     "name": "Ai Llm",
-    "total": 430,
-    "recent": 422,
-    "prior": 4,
-    "growth_pct": 10450.0,
-    "recent_share": 0.981,
-    "papers_per_month": 35.2,
-    "score": 10548.1
+    "total": 468,
+    "recent": 458,
+    "prior": 6,
+    "growth_pct": 7533.3,
+    "recent_share": 0.979,
+    "papers_per_month": 38.2,
+    "score": 7631.2
    }
   },
   {
@@ -67,78 +67,79 @@
   {
    "id": "data-sovereignty",
    "name": "Data Sovereignty",
-   "count": 65,
+   "count": 70,
    "trajectory": {
     "2013": 1,
+    "2014": 1,
     "2016": 3,
     "2017": 5,
     "2020": 3,
     "2023": 2,
     "2024": 1,
     "2025": 6,
-    "2026": 44
+    "2026": 48
    },
    "momentum": {
     "id": "data-sovereignty",
     "name": "Data Sovereignty",
-    "total": 65,
-    "recent": 46,
+    "total": 70,
+    "recent": 50,
     "prior": 4,
-    "growth_pct": 1050.0,
-    "recent_share": 0.708,
-    "papers_per_month": 3.8,
-    "score": 1120.8
+    "growth_pct": 1150.0,
+    "recent_share": 0.714,
+    "papers_per_month": 4.2,
+    "score": 1221.4
    }
   },
   {
    "id": "digital-transformation",
    "name": "Digital Transformation",
-   "count": 158,
+   "count": 160,
    "trajectory": {
     "2003": 1,
     "2020": 2,
     "2022": 3,
     "2024": 1,
     "2025": 7,
-    "2026": 144
+    "2026": 146
    },
    "momentum": {
     "id": "digital-transformation",
     "name": "Digital Transformation",
-    "total": 158,
-    "recent": 150,
+    "total": 160,
+    "recent": 152,
     "prior": 1,
-    "growth_pct": 14900.0,
-    "recent_share": 0.949,
-    "papers_per_month": 12.5,
-    "score": 14994.9
+    "growth_pct": 15100.0,
+    "recent_share": 0.95,
+    "papers_per_month": 12.7,
+    "score": 15195.0
    }
   },
   {
    "id": "digital-workplace",
    "name": "Digital Workplace",
-   "count": 27,
+   "count": 32,
    "trajectory": {
     "2013": 1,
     "2018": 4,
     "2020": 2,
     "2021": 3,
-    "2022": 1,
-    "2023": 3,
+    "2022": 2,
+    "2023": 4,
     "2024": 4,
-    "2025": 2,
-    "2026": 7
+    "2025": 4,
+    "2026": 8
    },
    "momentum": {
     "id": "digital-workplace",
     "name": "Digital Workplace",
-    "total": 27,
-    "recent": 7,
-    "prior": 2,
-    "growth_pct": 250.0,
-    "recent_share": 0.259,
-    "papers_per_month": 0.6,
-    "score": 275.9
+    "total": 32,
+    "recent": 8,
+    "prior": 4,
+    "growth_pct": 100.0,
+    "recent_share": 0.25,
+    "papers_per_month": 0.7,
+    "score": 125.0
    }
   },
   {
@@ -184,42 +185,43 @@
   {
    "id": "federated-privacy",
    "name": "Federated & Privacy-Preserving",
-   "count": 184,
+   "count": 192,
    "trajectory": {
     "2025": 22,
-    "2026": 162
+    "2026": 170
    },
    "momentum": {
     "id": "federated-privacy",
     "name": "Federated Privacy",
-    "total": 184,
-    "recent": 184,
+    "total": 192,
+    "recent": 192,
     "prior": 0,
     "growth_pct": null,
     "recent_share": 1.0,
-    "papers_per_month": 15.3,
+    "papers_per_month": 16.0,
     "score": 100.0
    }
   },
   {
    "id": "hybrid-work",
    "name": "Hybrid & Remote Work",
-   "count": 189,
+   "count": 194,
    "trajectory": {
+    "2017": 3,
     "2024": 2,
-    "2025": 5,
+    "2025": 7,
     "2026": 182
    },
    "momentum": {
     "id": "hybrid-work",
     "name": "Hybrid Work",
-    "total": 189,
+    "total": 194,
     "recent": 186,
-    "prior": 1,
-    "growth_pct": 18500.0,
-    "recent_share": 0.984,
+    "prior": 3,
+    "growth_pct": 6100.0,
+    "recent_share": 0.959,
     "papers_per_month": 15.5,
-    "score": 18598.4
+    "score": 6195.9
    }
   },
   {
@@ -244,24 +246,24 @@
   {
    "id": "interoperability",
    "name": "Interoperability & Standards",
-   "count": 254,
+   "count": 256,
    "trajectory": {
     "2022": 2,
     "2023": 8,
     "2024": 19,
     "2025": 82,
-    "2026": 143
+    "2026": 145
    },
    "momentum": {
     "id": "interoperability",
     "name": "Interoperability",
-    "total": 254,
-    "recent": 160,
+    "total": 256,
+    "recent": 162,
     "prior": 68,
-    "growth_pct": 135.3,
-    "recent_share": 0.63,
-    "papers_per_month": 13.3,
-    "score": 198.3
+    "growth_pct": 138.2,
+    "recent_share": 0.633,
+    "papers_per_month": 13.5,
+    "score": 201.5
    }
   },
   {
@@ -286,28 +288,29 @@
   {
    "id": "open-source",
    "name": "Open Source",
-   "count": 370,
+   "count": 396,
    "trajectory": {
     "2005": 1,
-    "2007": 1,
+    "2007": 2,
+    "2010": 1,
     "2011": 1,
     "2019": 1,
     "2022": 4,
     "2023": 31,
     "2024": 42,
     "2025": 82,
-    "2026": 207
+    "2026": 231
    },
    "momentum": {
     "id": "open-source",
     "name": "Open Source",
-    "total": 370,
-    "recent": 225,
+    "total": 396,
+    "recent": 249,
     "prior": 72,
-    "growth_pct": 212.5,
-    "recent_share": 0.608,
-    "papers_per_month": 18.8,
-    "score": 273.3
+    "growth_pct": 245.8,
+    "recent_share": 0.629,
+    "papers_per_month": 20.8,
+    "score": 308.7
    }
   },
   {
@@ -332,23 +335,23 @@
   {
    "id": "security-compliance",
    "name": "Security & Compliance",
-   "count": 48,
+   "count": 49,
    "trajectory": {
     "2023": 3,
     "2024": 6,
     "2025": 14,
-    "2026": 25
+    "2026": 26
    },
    "momentum": {
     "id": "security-compliance",
     "name": "Security Compliance",
-    "total": 48,
-    "recent": 27,
+    "total": 49,
+    "recent": 28,
     "prior": 13,
-    "growth_pct": 107.7,
-    "recent_share": 0.562,
-    "papers_per_month": 2.2,
-    "score": 163.9
+    "growth_pct": 115.4,
+    "recent_share": 0.571,
+    "papers_per_month": 2.3,
+    "score": 172.5
    }
   },
   {
@@ -414,7 +417,7 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 874
+   "count": 950
   },
   {
    "id": "development",
@@ -434,7 +437,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 566
+   "count": 574
   },
   {
    "id": "survey",
@@ -444,12 +447,12 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 409
+   "count": 411
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1630
+   "count": 1637
   }
  ],
  "timeline": [
@@ -464,7 +467,17 @@
    "application"
   ],
   [
+   "2007-08",
+   "open-source",
+   "application"
+  ],
+  [
    "2007-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2010-05",
    "open-source",
    "application"
   ],
@@ -484,7 +497,7 @@
    "theory"
   ],
   [
-   "2016-11",
+   "2014-02",
    "data-sovereignty",
    "theory"
   ],
@@ -499,9 +512,9 @@
    "theory"
   ],
   [
-   "2017-03",
+   "2016-11",
    "data-sovereignty",
-   "application"
+   "theory"
   ],
   [
    "2017-03",
@@ -521,6 +534,26 @@
   [
    "2017-03",
    "data-sovereignty",
+   "application"
+  ],
+  [
+   "2017-03",
+   "data-sovereignty",
+   "application"
+  ],
+  [
+   "2017-03",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2017-03",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2017-03",
+   "hybrid-work",
    "application"
   ],
   [
@@ -619,6 +652,11 @@
    "theory"
   ],
   [
+   "2022-01",
+   "digital-workplace",
+   "theory"
+  ],
+  [
    "2022-09",
    "digital-transformation",
    "application"
@@ -661,6 +699,11 @@
   [
    "2023-01",
    "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2023-01",
+   "digital-workplace",
    "theory"
   ],
   [
@@ -1315,6 +1358,16 @@
   ],
   [
    "2025-01",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2025-01",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2025-01",
    "data-sovereignty",
    "theory"
   ],
@@ -1332,6 +1385,21 @@
    "2025-01",
    "digital-workplace",
    "theory"
+  ],
+  [
+   "2025-01",
+   "digital-workplace",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "application"
   ],
   [
    "2025-01",
@@ -1997,6 +2065,11 @@
    "2025-09",
    "open-source",
    "application"
+  ],
+  [
+   "2025-10",
+   "digital-workplace",
+   "theory"
   ],
   [
    "2025-10",
@@ -2720,6 +2793,11 @@
   ],
   [
    "2026-01",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2026-01",
    "ai-llm",
    "application"
   ],
@@ -2871,6 +2949,21 @@
   [
    "2026-01",
    "data-sovereignty",
+   "application"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "application"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "application"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
    "theory"
   ],
   [
@@ -2882,6 +2975,11 @@
    "2026-01",
    "digital-transformation",
    "application"
+  ],
+  [
+   "2026-01",
+   "digital-workplace",
+   "theory"
   ],
   [
    "2026-01",
@@ -3012,6 +3110,11 @@
    "2026-01",
    "interoperability",
    "systems"
+  ],
+  [
+   "2026-01",
+   "open-source",
+   "application"
   ],
   [
    "2026-01",
@@ -12106,6 +12209,31 @@
   [
    "2026-09",
    "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
    "systems"
   ],
   [
@@ -13931,6 +14059,11 @@
   [
    "2026-09",
    "open-source",
+   "application"
+  ],
+  [
+   "2026-09",
+   "open-source",
    "theory"
   ],
   [
@@ -14802,6 +14935,26 @@
    "2026-10",
    "adoption-change",
    "theory"
+  ],
+  [
+   "2026-10",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-10",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-10",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-10",
+   "ai-llm",
+   "application"
   ],
   [
    "2026-10",
@@ -18140,6 +18293,156 @@
   ],
   [
    "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "digital-transformation",
+   "application"
+  ],
+  [
+   "2026-11",
+   "digital-transformation",
+   "application"
+  ],
+  [
+   "2026-11",
    "digital-transformation",
    "application"
   ],
@@ -18185,6 +18488,46 @@
   ],
   [
    "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-11",
    "hybrid-work",
    "theory"
   ],
@@ -18192,6 +18535,16 @@
    "2026-11",
    "hybrid-work",
    "theory"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "systems"
   ],
   [
    "2026-11",
@@ -18202,11 +18555,126 @@
    "2026-11",
    "method",
    "theory"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
   ],
   [
    "2026-11",
    "public-sector",
    "theory"
+  ],
+  [
+   "2026-11",
+   "security-compliance",
+   "application"
   ],
   [
    "2026-11",
@@ -18293,109 +18761,109 @@
  ],
  "keyword_bursts": [
   {
-   "keyword": "productivity",
-   "recent": 368,
-   "total": 370,
-   "burst_score": 1.1,
-   "recent_share": 0.114
-  },
-  {
    "keyword": "employee well-being",
    "recent": 353,
    "total": 353,
    "burst_score": 1.1,
-   "recent_share": 0.1093
+   "recent_share": 0.1067
   },
   {
    "keyword": "employee engagement",
    "recent": 164,
    "total": 164,
    "burst_score": 1.1,
-   "recent_share": 0.0508
+   "recent_share": 0.0496
   },
   {
    "keyword": "psychological safety",
    "recent": 130,
    "total": 130,
    "burst_score": 1.1,
-   "recent_share": 0.0403
+   "recent_share": 0.0393
   },
   {
    "keyword": "occupational health",
    "recent": 89,
    "total": 89,
    "burst_score": 1.1,
-   "recent_share": 0.0276
+   "recent_share": 0.0269
   },
   {
    "keyword": "change management",
    "recent": 30,
    "total": 30,
    "burst_score": 1.1,
-   "recent_share": 0.0093
+   "recent_share": 0.0091
   },
   {
    "keyword": "retrieval augmented",
    "recent": 20,
    "total": 20,
    "burst_score": 1.1,
-   "recent_share": 0.0062
+   "recent_share": 0.006
   },
   {
    "keyword": "self-hosted",
    "recent": 8,
    "total": 8,
    "burst_score": 1.1,
-   "recent_share": 0.0025
+   "recent_share": 0.0024
   },
   {
    "keyword": "workplace",
-   "recent": 2071,
-   "total": 2097,
+   "recent": 2074,
+   "total": 2103,
    "burst_score": 1.09,
-   "recent_share": 0.6414
+   "recent_share": 0.627
   },
   {
    "keyword": "education",
-   "recent": 535,
-   "total": 541,
+   "recent": 539,
+   "total": 545,
    "burst_score": 1.09,
-   "recent_share": 0.1657
+   "recent_share": 0.1629
   },
   {
-   "keyword": "hybrid work",
-   "recent": 235,
-   "total": 238,
+   "keyword": "productivity",
+   "recent": 368,
+   "total": 371,
    "burst_score": 1.09,
-   "recent_share": 0.0728
-  },
-  {
-   "keyword": "remote work",
-   "recent": 177,
-   "total": 179,
-   "burst_score": 1.09,
-   "recent_share": 0.0548
-  },
-  {
-   "keyword": "review",
-   "recent": 706,
-   "total": 723,
-   "burst_score": 1.08,
-   "recent_share": 0.2186
+   "recent_share": 0.1112
   },
   {
    "keyword": "digital transformation",
    "recent": 415,
    "total": 425,
    "burst_score": 1.08,
-   "recent_share": 0.1285
+   "recent_share": 0.1255
+  },
+  {
+   "keyword": "hybrid work",
+   "recent": 235,
+   "total": 239,
+   "burst_score": 1.08,
+   "recent_share": 0.071
+  },
+  {
+   "keyword": "remote work",
+   "recent": 177,
+   "total": 180,
+   "burst_score": 1.08,
+   "recent_share": 0.0535
   },
   {
    "keyword": "identity",
    "recent": 172,
    "total": 176,
    "burst_score": 1.08,
-   "recent_share": 0.0533
+   "recent_share": 0.052
+  },
+  {
+   "keyword": "government",
+   "recent": 128,
+   "total": 131,
+   "burst_score": 1.08,
+   "recent_share": 0.0387
   }
  ]
 }

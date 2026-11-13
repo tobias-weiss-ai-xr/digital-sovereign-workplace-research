@@ -127009,3 +127009,2536 @@ papers:
     cultures to unlock knowledge potential amidst digital transformation and global
     competition.
   venue: Advances in social sciences and management.
+- title: Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous
+    Outbreaks
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.14272
+  category: data-sovereignty
+  subcategory: theory
+  authors:
+  - Ruibin Liu
+  - Francisco Fernandes
+  - Xuanfeng Li
+  - Zige Liu
+  - André Salgado
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Objective: Epidemic outbreaks are often asynchronous across regions,
+    yet collaborative forecasting is hampered by privacy laws and heterogeneous public
+    health interventions. We developed and evaluated, as a proof of concept, a federated
+    learning (FL) framework for cross-regional COVID-19 forecasting under asynchronous
+    outbreaks among Guangdong, Macau, and Portugal, while maintaining data sovereignty.
+    Methods: Using daily case data from WHO and China CDC for the three regions, whose
+    outbreaks were asynchronous and interventions heterogeneous, we trained Long Short-Term
+    Memory networks via FL for short-term forecasting, benchmarked against localized
+    and centralized training using Root Mean Square Error, Mean Absolute Error, and
+    Symmetric Mean Absolute Percentage Error. All experiments used the Flower FL framework
+    with consistent hyperparameters across sites. Publicly available, aggregated case-count
+    data were used so that the centralized benchmark could be computed as a reference.
+    Results: The dataset comprised 1,233 daily observations (411 days) of new confirmed
+    COVID-19 cases from November 24, 2021, to January 8, 2023. The earlier Omicron
+    wave in Portugal supplied transmission dynamics that improved forecasts in the
+    later-onset regions of Macau and Guangdong. The FL model achieved a normalized
+    Root Mean Square Error of 0.028, an 88.3% improvement over the local model (0.240)
+    and comparable to the centralized model, with network overhead mainly determined
+    by model size and aggregation rounds. Conclusion: FL achieved short-term forecasting
+    accuracy close to centralized training while maintaining data residency, with
+    acceptable overhead. Leveraging asynchronous outbreaks across regions may offer
+    a practical path to privacy-preserving collaborative forecasting, though prospective
+    validation is required.'
+- title: 'Semantic Interoperability in Federated Digital Twin Systems: A Systematic
+    Review Through the Levels of Conceptual Interoperability Model'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.02125
+  category: interoperability
+  subcategory: systems
+  authors:
+  - Manonmani Sekar
+  - Nasim Nezamoddini
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'When two companies connect their digital twins, software models of their
+    plants kept up to date with live data, each twin must translate the other''s data
+    into its own terms, and that translation rule, called a mapping, can stop being
+    correct when one company changes the meaning of its data without telling the other.
+    This PRISMA 2020 systematic review screened 5,833 records and read 119 full texts
+    to determine whether any published system detects such a broken mapping and repairs
+    it while the twins operate. In all 32 included studies the mapping is fixed before
+    operation, and the two ingredients of run-time repair appear only separately:
+    cross-company matching without any check that the match still holds, and detection
+    and repair of changed meaning within a single company. The review turns this gap
+    into six requirements, each illustrated on one running example, that a system
+    claiming run-time semantic interoperability between independently owned twins
+    should meet.'
+- title: 'Testing Conversation Preservation Across LLM APIs: A Rule-Based Oracle for
+    Detecting Silent Information Loss'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.15543
+  category: interoperability
+  subcategory: systems
+  authors:
+  - Xin Liu
+  - Xu Han
+  - Yuxin Wang
+  - Haoran Song
+  - Mingjian Zhao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: LLM applications increasingly rely on translators and compatibility layers
+    to move conversations across APIs. Yet a translated request can be accepted by
+    the target API while silently losing information about instruction roles, tool
+    interactions, error states, or generation controls. We introduce isloss, a deterministic
+    oracle for testing conversation-information preservation across LLM API translations.
+    It maps source and translated requests and replies to a shared intermediate representation,
+    ConvIR, and applies explicit rules to distinguish legitimate representation changes
+    from information loss. Unlike schema validation or reference-based differential
+    testing, isloss requires neither a reference translation nor additional model
+    calls. It also distinguishes avoidable loss from degradation caused by target
+    API limitations. We evaluate isloss using specification-based fault injection,
+    human review, and experiments on translators, gateways, and client libraries.
+    On held-out tests, it detects 95/125 planted faults (76.0%) with 2/100 false alarms
+    (2.0%). Across a synthetic request suite spanning six configurations of five translator
+    codebases, 127/685 completed translations (18.5%) pass static target checks while
+    silently changing prompt, role, or tool information in ways the target API could
+    have preserved. In translated replies, 203/558 streams (36.4%) cause exceptions
+    or silent corruption in at least one tested official OpenAI SDK. Targeted experiments
+    across six models show that translation-induced changes can alter model behaviour
+    when tasks depend on the affected information. These results establish conversation
+    preservation as a distinct correctness requirement for reliable LLM interoperability,
+    agent execution, and model evaluation.
+- title: 'SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with
+    Initial Datasets, Software, and Simulation Environments'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.15443
+  category: open-source
+  subcategory: application
+  authors:
+  - Yuezhong Wang
+  - Bichi Zhang
+  - Zhongli Yin
+  - Pingcong Li
+  - Raimund Edlinger
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The RoboCup Standard Platform for Autonomous Rescue Competition (SPARC)
+    is a new competition under development of the RoboCup Rescue Robot League that
+    uses the Unitree A2-W as a common robot platform. SPARC aims to make research
+    on artificial intelligence for autonomous rescue robots accessible to a broader
+    research community, including groups without expertise in developing and maintaining
+    custom robot hardware. By providing a capable standard platform and established
+    benchmark environments, researchers can focus on autonomous navigation, perception,
+    manipulation, and embodied AI for challenging disaster-response scenarios. This
+    paper introduces the SPARC competition, its benchmark environment, and the Unitree
+    A2-W standard platform. Furthermore, we present the first open SPARC datasets
+    collected during the IEEE ICRA 2026 Legged Robot Challenges and RoboCup Rescue
+    2026, release an open-source software stack for autonomous navigation, and provide
+    initial simulation assets representing RoboCup Rescue test environments. Together,
+    these resources aim to lower the barrier to entry for autonomous rescue robotics
+    and facilitate reproducible research and collaborative development on a common
+    hardware platform.
+- title: 'TripleGrader: A Web-Based Platform Supporting Collaborative Triple Annotation
+    with Quality Grading and Inter-Rater Agreement Assessment'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10317
+  category: open-source
+  subcategory: application
+  authors:
+  - Rajan Lamichhane
+  - Songhui Yue
+  venue: ''
+  code_url: https://github.com/razz0n/triple-grader-tool
+  project_url: ''
+  abstract: Knowledge graphs need validated relational triples, and gold benchmarks
+    of such triples are often built by several annotators. Most text annotation platforms
+    focus on span tagging and compute agreement on categorical labels. They are not
+    designed for ordinal quality grading of triples that have already been extracted.
+    We present TripleGrader, an open-source web platform for grading subject-predicate-object
+    triples on a 0 to 10 ordinal scale. In TripleGrader, each triple is scored independently,
+    and peer scores stay hidden until the grader has rated it. Graders then discuss
+    entries in threaded comments and propose revisions, which the session owner approves
+    and publishes as new versions. For agreement, the platform computes quadratic-weighted
+    Cohen's kappa for two raters and a quadratic-weighted Fleiss-type kappa for three
+    or more. Graded sessions and the final benchmark are exported in common formats.
+    We evaluated the platform in three ways. We ran 72 automated tests, including
+    18 workflow scenarios through the REST API. We also injected 10 error types to
+    check whether prescribed corrections could be applied while preserving unaffected
+    triples. On two small corpora with existing gold benchmarks, we then used the
+    platform to curate the triples extracted by four large language models into each
+    benchmark. Only 10% to 32% of the candidate triples could be kept unchanged, and
+    53% to 71% needed corrections, partly to match the benchmarks' naming conventions.
+    Per model, 11 to 29 missing triples had to be added. On these corpora, the extracted
+    triples therefore needed substantial human review. The source code is available
+    at https://github.com/razz0n/triple-grader-tool.
+- title: 'Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural
+    Robotics Research and Education'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10235
+  category: open-source
+  subcategory: application
+  authors:
+  - Moeen Ul Islam
+  - Bishal Adhikari
+  - Kori Edwards
+  - Lorien Harvey
+  - J. Alex Thomasson
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Agricultural production faces persistent labor shortages and increasing
+    demand for automation, yet progress in agricultural robotics remains constrained
+    by the limited availability of affordable, flexible, and accessible research platforms.
+    This paper presents Agibot, an open-source, modular, low-cost agricultural robotics
+    platform designed for autonomy research and experimentation, with potential applications
+    in hands-on robotics education. The platform integrates four-wheel independent
+    swerve drive, swappable computing, distributed embedded control, multimodal sensing,
+    and configurable manipulation within a unified sense-plan-act-verify framework
+    supporting perception, control, navigation, manipulation, and autonomous task
+    verification. The platform was evaluated through representative row-crop navigation
+    and manipulation tasks under varying lighting and soil conditions. Experiments
+    demonstrated reliable lane following, autonomous row-to-row navigation, target
+    identification, seed dispensing, plant manipulation, and closed-loop verification
+    of task success. Its modular architecture supports independent testing, modification,
+    and validation of autonomy components for rapid prototyping and experimentation.
+    These proof-of-concept tasks, controller-tuning studies, and integrated trials
+    demonstrate the platform's research capabilities, while its accessible and reconfigurable
+    design supports its use for hands-on robotics education. By combining affordability,
+    modularity, open-source accessibility, configurable manipulation, and end-to-end
+    sense-plan-act-verify autonomy, Agibot provides a practical platform for agricultural
+    robotics research, technology development, and workforce training.
+- title: Extending the MM-AR Metamodeling Platform with Process Mining Capabilities
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.05176
+  category: open-source
+  subcategory: application
+  authors:
+  - Geraldine Hürzeler
+  - Hans-Georg Fill
+  - Daniel Borcard
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Process mining derives process models from event data recorded by information
+    systems, but its results are usually presented as two-dimensional visualizations
+    that are separate from the environments in which enterprise models are created
+    and maintained. Metamodeling platforms for extended reality (XR), such as MM-AR,
+    allow users to define modeling languages and to display models in 2D and 3D, but
+    they do not provide access to event data or mining algorithms so far. In this
+    paper we therefore present a first proof-of-concept for showing how an XR-based
+    metamodeling platform can be extended with process discovery capabilities without
+    changes to the platform core through a separate Python service based on the open
+    source PM4Py process mining library. We demonstrate the approach using three common
+    discovery algorithms for obtaining Petri nets and BPMN models based on CSV or
+    XES event logs. A technical evaluation using four public event logs shows that
+    the element counts of the created model instances match those of the PM4Py models
+    in all 16 configurations. The integration adds between about 8 and 53 seconds
+    per run, and this overhead grows with the size of the discovered model rather
+    than the size of the event log. Although the prototype does not yet use the third
+    dimension to encode process information, it established the foundations for studying
+    such approaches.
+- title: 'AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.01918
+  category: open-source
+  subcategory: application
+  authors:
+  - Jiaheng Xiao
+  - Jiangtao Han
+  - Jiachen Wang
+  - Honghai Li
+  - Lijun Sun
+  venue: ''
+  code_url: https://github.com/Agentic-City-Research/Agentic-Mobility
+  project_url: ''
+  abstract: Understanding mobility dynamics and the effects of urban transportation
+    management policies requires examining how individual travel decisions, traffic
+    conditions, and policy interventions influence one another over time. We present
+    AgenticMobility, an open-source experimental platform for studying how mobility
+    AI agents and other AI agents interact, adapt through repeated experience, and
+    collectively shape mobility outcomes. Persistent agents retain identities and
+    relevant states across rounds, with explicit interfaces defining information access,
+    admissible actions, and decision schedules; linked records trace decisions, execution,
+    and feedback. In the current implementation, large language model (LLM) agents
+    act as travelers choosing routes and departure times and as a manager periodically
+    adjusting link charges within MATSim. A preliminary demonstration spans 100 simulated
+    days in each of five configurations, with one run per configuration and a shared
+    simulation seed. In the joint traveler--manager run, all 1,179,300 finalized target
+    decisions satisfied action constraints; execution checks verified implementation
+    of accepted choices and preservation of personal memories across days. Trajectories
+    show stable route choices alongside departure-time adjustments and differences
+    between controlled-trip and population-wide outcomes. The platform supports experiments
+    on individual adaptation, collective outcomes, and management interventions by
+    varying information access, retained experience, and management feedback. Source
+    code is available at https://github.com/Agentic-City-Research/Agentic-Mobility
+- title: 'AscendMOEA: An Ascend NPU-Accelerated Platform for Tensorized Multi-Objective
+    Evolutionary Algorithms'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.12057
+  category: open-source
+  subcategory: application
+  authors:
+  - Qianlong Dang
+  - Zhiyang Zhang
+  - Baosheng Li
+  - Tianqing Zhu
+  - Junhu Ruan
+  venue: ''
+  code_url: https://github.com/dqlme/AscendMOEA
+  project_url: ''
+  abstract: Multi-objective evolutionary optimization increasingly involves large
+    populations, expensive problem evaluations, and diverse algorithmic structures.
+    These workloads expose the limited parallelism of loop-based implementations,
+    while rewrites for accelerator execution can alter selection order, tie handling,
+    and population updates. AscendMOEA is presented as a scalable platform that executes
+    multi-objective evolutionary algorithms (MOEAs) on Huawei Ascend neural processing
+    units (NPUs) and conventional central processing units (CPUs). The platform represents
+    the decision vectors, objectives, constraints, and auxiliary states as tensors
+    and provides reusable interfaces for algorithms, problems, population operators,
+    quality indicators, monitoring, and repeated experiments. Dense computations are
+    executed in batches, such as dominance, distance, variation, and problem-evaluation
+    calculations. Short recurrences with causal dependencies retain their prescribed
+    order and consume precomputed tensor results, which preserves the behavior of
+    the original algorithms. AscendMOEA contains 18 algorithms, 155 benchmark and
+    application problems, 19 public operator interfaces, and 11 quality indicators.
+    Experiments on eight Ascend NPUs and 192 physical CPU cores evaluate operator
+    throughput, end-to-end runtime, memory consumption, numerical agreement, and implementation
+    ablation. Tensorized operators obtain a median acceleration of 1.58 times on the
+    NPU. At large population scales, complete algorithms achieve a median acceleration
+    of 5.76 times while retaining the recorded quality indicators. Moreover, the results
+    identify the workload scale and ordered computation that determine whether accelerator
+    execution is beneficial. AscendMOEA is open-sourced at https://github.com/dqlme/AscendMOEA.
+- title: 'KlaskTron: An Open-Source Platform for Physical Adversarial Multi-Agent
+    RL'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.03138
+  category: open-source
+  subcategory: application
+  authors:
+  - Aswin Ramachandran
+  - Jona Schulz
+  - Maurus Derungs
+  - Carlo Angelini
+  - Tobias Meier
+  venue: ''
+  code_url: https://github.com/IDSCETHZurich/klask_software
+  project_url: https://idscethzurich.github.io/klask_hardware],
+  abstract: 'Progress in robot learning, particularly physical multi-agent reinforcement
+    learning (MARL), is currently challenged by a limited availability of accessible,
+    standardized benchmarks. While simulation-based MARL has produced remarkable emergent
+    behaviors, from coordinated team play to complex tool use, translating these advances
+    to physical systems remains difficult. A key barrier is infrastructural: physical
+    platforms are often prohibitively expensive, require specialized facilities, or
+    lack open mechanisms and designs for reproducibility. We introduce KlaskTron,
+    an open-source, low-cost (&lt;\$2500 USD), desktop-scale robotic testbed for adversarial
+    MARL based on the dynamic tabletop game KLASK. The platform features dual CoreXY
+    gantries with high-torque brushless motors, enabling the high-speed, precise manipulation
+    required for competitive play. Crucially, we provide a complete ecosystem: hardware
+    designs (CAD, BOM), a GPU-native digital twin in NVIDIA Isaac Lab for high-fidelity
+    modeling and simulation, and a validated sim-to-real baseline using a learned
+    neural actuator model. We demonstrate that this baseline enables zero-shot policy
+    transfer, with trained agents exhibiting emergent adversarial behaviors. To ensure
+    full reproducibility of our results, all project assets are released publicly:
+    hardware CAD/BOM and assembly documentation at [https://idscethzurich.github.io/klask_hardware],
+    inference software stack at [https://github.com/IDSCETHZurich/klask_software]
+    and the simulation and MARL setup at [https://github.com/IDSCETHZurich/klask_rl].'
+- title: 'Omni-iEEG Planner: an open-source Python platform integrating multimodal
+    neuroimaging and intracranial EEG data for epilepsy surgery research'
+  date: 2026-09
+  url: https://arxiv.org/abs/2611.00018
+  category: open-source
+  subcategory: application
+  authors:
+  - Yuta Tanoue
+  - Masaki Izumi
+  - Yipeng Zhang
+  - Chenda Duan
+  - Tonmoy Monsoor
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multimodal intracranial EEG (iEEG) research for epilepsy surgery combines
+    anatomical and functional imaging, implanted electrode locations, interictal biomarkers,
+    and functional mapping--outputs produced by different applications and reconciled
+    by hand before they can be viewed on the same anatomy. Omni-iEEG Planner is an
+    open-source Python platform that brings these inputs into one patient coordinate
+    frame for research data analysis. The workflow starts from the preoperative T1-weighted
+    MRI, from which FreeSurfer provides the cortical surface and anatomical labels;
+    CT, PET and diffusion MRI are then co-registered to that reference, electrode
+    contacts are detected automatically on the postimplantation CT and reviewed by
+    the analyst, and tractography is reconstructed within the application. Channel-indexed
+    results computed outside the platform, such as high-frequency oscillation counts
+    from pyHFO or time-resolved gamma responses, are projected onto the contacts and
+    the cortical surface with their source units preserved, and interictal and functional
+    evidence remain separate layers. We describe the design and demonstrate representative
+    workflows on de-identified patient data. The platform is not proposed as a method
+    for every laboratory; it is a worked example of how one research group combined
+    multimodal integration with an AI-assisted iEEG analysis tool, pyHFO, in a single
+    open environment that others can adapt to their own pipelines. The design will
+    accommodate further evidence types--model-derived contact scores, virtual implantation
+    and hypothetical resection studies, group-level analyses--as they are implemented.
+    The software is released under the MIT license for research and educational use,
+    not clinical decision-making.
+- title: 'ARTS: An Open-Source, Reproducible Three-Arm Platform for Autonomy Research
+    in Minimally Invasive Surgery'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.15135
+  category: open-source
+  subcategory: application
+  authors:
+  - Jiawei Ge
+  - Chunwoo Kim
+  - Antony Goldenberg
+  - Douglas McDonough
+  - Justin Liao
+  venue: ''
+  code_url: https://github.com/MRE-Lab-UMD/arts
+  project_url: ''
+  abstract: Research on surgical autonomy needs open platforms that any laboratory
+    can build, yet the most widely shared platform depends on donated clinical hardware,
+    and open alternatives on industrial arms each lack part of the surgical chain.
+    We present the Autonomous Robotic Translational System (ARTS), an open-source
+    three-arm platform for autonomy research in minimally invasive surgery, built
+    entirely from purchasable parts for about USD 137,000. Two UR5e arms hold wristed
+    da Vinci X/Xi instruments, a UR5 arm holds a stereo endoscope with two FLIR cameras,
+    the surgeon console provides haptic handles, footswitches and a stereo viewer,
+    and a hardware stop independent of the software lets a supervisor freeze all three
+    arms in place. The ROS 2 software pins every dependency, installs from the same
+    scripts on bare metal or in containers, and records stereo images with hardware-measured
+    timing. On the real arms, ARTS commands each arm at its controller's full rate
+    (e.g., 500 Hz on the UR5e), the two cameras expose within 12 microseconds of each
+    other, hand motion reaches the arm in 58 ms, and the endoscope image reaches the
+    monitor in 68 ms. The ISO 9283 pose repeatability is 0.14-0.25 mm, comparable
+    to a da Vinci Research Kit (dVRK) Classic arm on the same protocol, and an optical
+    tracker measured a mean remote-center-of-motion error of 0.34-0.37 mm. Three expert
+    and three novice operators performed the Fundamentals of Laparoscopic Surgery
+    (FLS) peg transfer through a laparoscopic trainer box, and one of the experts
+    sutured on a suture pad. The hardware designs, firmware and software are available
+    at https://github.com/MRE-Lab-UMD/arts.
+- title: 'AYO: A Safe and Privacy-Preserving Platform for Studying Children''s Interaction
+    with LLMs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10054
+  category: open-source
+  subcategory: application
+  authors:
+  - Huiwen Alex Yang
+  - Rachel Skwersky
+  - Bill D. Thompson
+  - Celeste Kidd
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Children and adolescents are increasingly interacting with generative
+    AI and large language models (LLMs), yet little is known about how these interactions
+    may influence their development, beliefs, and behavior. Existing research has
+    relied heavily on surveys, while direct study of children's interactions with
+    LLMs presents substantial challenges related to safety, privacy, consent, and
+    experimental control. We introduce AYO (AI Youth Open Science), an open-source
+    platform designed for safe and systematic research on children's interactions
+    with conversational AI. AYO provides a child-friendly interface, configurable
+    age-based safety guardrails, researcher monitoring, and privacy-preserving data
+    practices. These capabilities enable cross-sectional, longitudinal, and experimental
+    research on how children use and respond to LLMs and how AI design may shape trust,
+    epistemic judgment, curiosity, and other aspects of development. AYO provides
+    the infrastructure to generate evidence that guides safer AI systems, educational
+    practices, and policies for children growing up with AI.
+- title: 'Silinx: An Open, Browser-Based HDL Design Platform for Teaching Digital
+    Systems on FPGA Boards'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.11741
+  category: open-source
+  subcategory: application
+  authors:
+  - Pedro Malo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Many digital systems courses teach on FPGA boards whose vendor tool is
+    no longer maintained: the Digilent Basys2 and Nexys2 (Xilinx Spartan-3E) and Nexys3
+    and Atlys (Spartan-6) need Xilinx ISE 14.7, discontinued since 2013 and hard to
+    install on the computers and tablets students use today. The author presents Silinx,
+    a free (AGPL-3.0) HDL design platform for teaching that keeps ISE''s Project Navigator
+    workflow but runs in a web browser with nothing to install. A module can be written
+    in VHDL or Verilog, in C or C++ through Silinx HLS, which is compatible with AMD''s
+    Vitis HLS and passes all 73 of its introductory examples, or drawn as a schematic,
+    an ASM chart, a state diagram, a Boolean function with its Karnaugh map, or a
+    Petri net, from which its HDL is generated. Designs are checked with explanations
+    written for beginners, simulated, run on an emulated board, built, and programmed
+    onto a real board over WebUSB. The implementation flow is open and runs in the
+    browser: Yosys and nextpnr compiled to WebAssembly, with Silinx''s own device
+    data, timing model and bitstream writer for the Spartan-3E and Spartan-6, built
+    by black-box observation of ISE''s documented tools; Lattice iCE40 boards use
+    the existing open iCE40 tools, and further families are planned. ISE is the oracle:
+    Silinx''s bitstreams are byte-identical to those ISE writes for the same placed
+    and routed design, and pass ISE''s design rule check. Against ISE at the same
+    optimization goal, the open flow uses 15% fewer slices with 14% shorter critical
+    paths when optimizing for area, and 21% fewer slices with 8% shorter critical
+    paths when optimizing for speed (geometric means over 45 open-source designs built
+    by both flows). The author also describes how the platform was developed with
+    AI coding agents under test-first project rules.'
+- title: 'MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation
+    and Learning'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.04083
+  category: open-source
+  subcategory: application
+  authors:
+  - Qilong Cheng
+  - Rooholla Khorrambakht
+  - Mohamed Yassine Kabouri
+  - Quang Nam Nguyen
+  - Luca Macesanu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: As robot learning moves beyond the tabletop, many tasks require mobility,
+    adjustable reach, active perception, and bimanual dexterity. Commercial platforms
+    combining these capabilities are costly, while affordable open-source alternatives
+    cover only a subset and require software integration. We present MABEL, an open-source
+    anthropomorphic mobile bimanual robot with 56 degrees of freedom (DOF) and a US$8.1k
+    parts cost. It combines two 7-DOF arms with 17-DOF hands, a pitching torso, a
+    lift, a 3-DOF neck, and a holonomic base. Back-drivable arms and torso support
+    compliant interaction, with fingertip reach from floor level to 2.23 m. The head
+    and torso roughly triple modeled camera coverage relative to a torso-fixed camera.
+    Apple Vision Pro head and hand tracking enables whole-body teleoperation without
+    handheld controllers, with 137 ms mean glass-to-glass stereo video latency over
+    the robot's Wi-Fi hotspot. We demonstrate an end-to-end imitation learning pipeline,
+    from teleoperated data collection to policy deployment, using a shared command
+    interface and whole-body controller.
+- title: 'FEALPy.OPT: A Multi-Backend Tensor Computing Framework for Metaheuristic
+    Optimization on CPU and GPU Platforms'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.12610
+  category: open-source
+  subcategory: application
+  authors:
+  - Han-Bin Liu
+  - Huayi Wei
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Metaheuristic algorithms (MAs) are widely used to solve complex optimization
+    problems, but their computational costs can become substantial as population size
+    and problem dimensionality increase. This paper presents FEALPy.OPT, an open-source
+    Python framework for metaheuristic optimization built on the FEALPy computational
+    infrastructure. It integrates a unified optimizer abstraction with multi-backend
+    tensor computation, supporting NumPy and PyTorch backends on CPU and GPU platforms.
+    To evaluate its computational performance, five metaheuristic algorithms are tested
+    on ten benchmark functions under three problem scales, with population sizes ranging
+    from 100 to 10,000 and dimensions from 30 to 100. The results show that NumPy/CPU
+    achieves the shortest average runtime for small-scale problems, whereas PyTorch/GPU
+    becomes increasingly advantageous as the problem scale grows. For large-scale
+    problems, PyTorch/GPU is approximately 9.50 times faster than PyTorch/CPU and
+    32.96 times faster than NumPy/CPU. These findings demonstrate the value of multi-backend
+    and multi-platform support for improving the computational flexibility and efficiency
+    of metaheuristic optimization.
+- title: Development of Anthropomorphic Arm for collaborative and Home Service Robot
+    CHARMIE
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.08013
+  category: open-source
+  subcategory: application
+  authors:
+  - Hafiz Adil
+  - Tiago Ribeiro
+  - Antonio Ribeiro
+  - Carolina Lopes
+  - Joana Coelho
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Service Robots are becoming a reality and are progressing by leaps and
+    bounds. Alongside this avenue of robotics is also the field of prosthetics, which
+    is evolving rapidly. These topics are hot cakes in the industry and are widely
+    developed. Some have one quality, and some have others, but are making a shoreline
+    towards success. The development of arm and hand as individual or as a package
+    is becoming common as more and more advanced collaborative robots come to the
+    surface and join their human counterparts in the real world. This dissertation
+    presents an open-source 3D-printed arm which was assembled and programmed on two
+    fronts. The first is the control of the hand by utilising teleoperation with a
+    camera and ML-based hand pose estimation. Secondly, it is the control via kinematics
+    utilising the Denavit-Hartenberg method to define the motion and to find the position
+    of the end effector in 3D space.
+- title: 'WINIC: An Automatic Cycle-Accurate Multi-Platform Microbenchmarking Tool
+    for Instruction Performance Metrics'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.13978
+  category: open-source
+  subcategory: application
+  authors:
+  - Tobias Rühl
+  - Jan Laukemann
+  - Georg Hager
+  - Gerhard Wellein
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Performance models allow developers to gain important insights into the
+    interaction of their code with the hardware that executes it, and enable them
+    to apply target-specific optimizations. To create in-core performance models for
+    out-of-order processors, architecture-specific performance metrics like latency,
+    throughput, and port binding of individual instructions are indispensable. For
+    x86 microarchitectures, there already exist tools to automatically obtain those
+    values; however, the extension of performance modeling tools like the Open Source
+    Architecture Code Analyzer (OSACA) to support further architectures like RISC-V
+    emphasizes the need for a multi-platform microbenchmarking tool. We present WINIC
+    (What I Need Is Cycles), an automatic cross-platform microbenchmarking tool. Unlike
+    previous tools, it can obtain throughput and operand-based latency metrics for
+    most supported instructions of any 64-bit x86, AArch64, and RISC-V microarchitecture
+    without the need for root permissions or extended system control levels. We cover
+    the methodology of microbenchmarking and the approach of WINIC to collect cycle-accurate
+    performance data for assembly instructions. We show that WINIC can be used to
+    automatically obtain a vast number of accurate results and demonstrate for four
+    target microarchitectures that our results match between 71% and 99% of the performance
+    data of instructions obtained by similar tools and documentation. Furthermore,
+    we investigate how operand-based metrics measured by WINIC can be used to improve
+    the in-core performance predictions on selected micro-kernels, exemplarily for
+    the Neoverse V2 microarchitecture.
+- title: 'WebHarbor: Docking Real Websites for Evolving GUI Agent Environments'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.03634
+  category: open-source
+  subcategory: application
+  authors:
+  - Zhaoyang Wang
+  - Qianhui Wu
+  - Boyu Gou
+  - Demi Wang
+  - Jiacheng Zhang
+  venue: ''
+  code_url: https://github.com/aiming-lab/WebHarbor
+  project_url: ''
+  abstract: GUI web agents require realistic and interactive environments that remain
+    stable during both evaluation and training. Live website evaluation suffers from
+    changing content, access restrictions, and limited coverage of authenticated workflows,
+    while existing synthetic environments for training often lack functional depth
+    and visual fidelity. We propose WebHarbor, a suite of 153 executable and dockerized
+    website environments that faithfully reconstruct the visual interfaces, content,
+    and functional workflows of real-world web services under deterministic control.
+    We build WebHarbor through task-driven human-agent collaboration, where environments
+    evolve as new tasks expand their functional scope, coding agents implement the
+    required changes, and human contributors audit visual fidelity, functional correctness,
+    and task validity. The resulting suite comprises 3,518 tasks spanning multi-step
+    and post-authentication workflows, where existing works often fail to cover. Beyond
+    reliable evaluation, WebHarbor provides high-fidelity synthetic web environments
+    for cost-efficient reinforcement learning (RL). We demonstrate that a Qwen 4B-level
+    GUI agent trained with RL in WebHarbor generalizes to unseen tasks and performs
+    competitively with leading open-source GUI web agents across four benchmarks.
+    The code and data are publicly available at https://github.com/aiming-lab/WebHarbor.
+- title: 'MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization
+    in Robotics'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.05567
+  category: open-source
+  subcategory: application
+  authors:
+  - Albert Wilcox
+  - Frank Chang
+  - Nhi Nguyen
+  - Aishani Chakraborty
+  - Jeremy A. Collins
+  venue: ''
+  code_url: ''
+  project_url: https://pairlab.github.io/MESA
+  abstract: 'Despite growing interest in foundation models for robotic manipulation,
+    systematic evaluation of their capabilities remains elusive. Existing benchmarks
+    are either narrow and saturated, offering little signal on SOTA methods, broadly
+    scoped, providing diversity at the cost of controlled experimentation, or require
+    training on large, messy open-source datasets. We introduce MESA, an evaluation
+    framework designed for precise, reproducible measurement of language-conditioned
+    policy generalization. MESA provides five evaluation suites that isolate in-distribution
+    performance and four distinct axes of generalization: spatial configuration, object
+    instance, object category, and subtask composition, enabling researchers to diagnose
+    where and why policies fail, not just whether they fail. To populate these suites
+    at scale, we develop MESA-Gen, a pipeline for task and demonstration generation
+    built by improving MimicGen. We instantiate the framework on two platforms and
+    release both: the single-arm MESA suite, and BiMESA, the first large-scale benchmark
+    for bimanual generalization. We evaluate seven baseline methods spanning diffusion
+    policies, VLM-based approaches, and pretrained VLAs, finding that the strongest
+    model achieves only 52% on MESA and 49% on BiMESA, providing meaningful signal
+    while leaving ample room for progress. MESA rankings are broadly consistent with
+    RoboArena scores, suggesting that MESA captures method-level differences relevant
+    beyond simulation. Project website: https://pairlab.github.io/MESA.'
+- title: Reproducibility in open-source RISC-V HW flows
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.04883
+  category: open-source
+  subcategory: application
+  authors:
+  - Peter Kourzanov
+  - Anmol Anmol
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Open-source hardware is booming. To prevent fragmentation, encourage
+    collaboration and reuse we propose the RISC-V to join forces with Reproducible
+    Builds communities and concentrate innovation potential where its needed most:
+    creation of new micro-architectures, IPs and their integration into new SoCs and
+    applications. To facilitate this goal, we chose Guix, a rigorous solution for
+    reproducible software artefacts. We apply it to dependency management &amp; reproducibility
+    problems in open-source hardware and show the validity of the approach, taking
+    CVA6 as a running example. The end result - a fully reproducible collection of
+    packaged tests, emulation, simulation and cycle-accurate models - shows a promising
+    workflow that could (in future) scale to support larger RISC-V community with
+    reusable software &amp; hardware components for next-generation platforms.'
+- title: Dataset Collection and Fine-Tuning of NLLB for German--English Translation
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.07797
+  category: open-source
+  subcategory: application
+  authors:
+  - SK Deeraj
+  - Yash Ingle
+  - Pruthwik Mishra
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper describes the curation of a high-quality parallel corpus from
+    OPUS Books and the fine-tuning of Meta's NLLB-200 models for German--English translation.
+    We detail a dataset extraction pipeline that filters 45k raw OPUS sentence pairs
+    to 25k high-quality examples through encoding validation, length filtering, language
+    identification, deduplication, and quality scoring. We present a reproducible
+    fine-tuning methodology optimized for consumer GPUs using mixed precision, gradient
+    accumulation, and gradient checkpointing. Our fine-tuned NLLB-600M model achieves
+    statistically significant improvements (+3.4 BLEU, +2.6 chrF++, -3.2 TER) over
+    the base model on literary and technical German-English translation. We demonstrate
+    practical deployment by integrating the fine-tuned model into LinguaHaru, an existing
+    open-source document translation system, achieving format-preserving translation
+    across PDF and Office documents. All dataset preparation scripts, training code,
+    and evaluation tools are provided for reproducibility. The fine-tuned model is
+    available at HuggingFace.
+- title: 'OpenRE-Bench: A Benchmark Harness for Multi-Agent Requirements Engineering
+    with Mined GitHub Issues'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.13925
+  category: open-source
+  subcategory: application
+  authors:
+  - Haowei Cheng
+  - Milhan Kim
+  - Bowen Jiang
+  - Weixing Zhang
+  - Yuhong Fu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'OpenRE-Bench is an open-source benchmarking infrastructure for large
+    language model (LLM) based multi-agent requirements-engineering (RE) frameworks.
+    Such frameworks are increasingly common, but they use different agent roles, negotiation
+    policies, and output shapes, and are typically evaluated on their own runtimes,
+    metrics, and small sets of curated system descriptions, which makes fair, reproducible
+    comparison difficult. OpenRE-Bench addresses this with four reusable pieces: a
+    shared run harness with one input, phase-artifact, and metric contract; an adapter
+    mechanism through which a framework joins by implementing a single adapter, leaving
+    cases, metrics, and other adapters untouched; a reproducible GitHub issue-mining
+    pipeline that grows the corpus from real feature requests; and a versioned case
+    suite. As a demonstration, we mine 3,000 fetched issues across five projects (three
+    languages, five domains) into five cases, package them with five hand-built cases
+    as the compact v1.0 suite, and run three heterogeneous frameworks (MARE and iReDev
+    as paper-faithful reimplementations, plus QUARE) under one protocol. OpenRE-Bench
+    originated as the evaluation back-end of our QUARE study and has since been reused
+    by two further studies of our group. It is released with a pinned environment,
+    a Docker image, frozen API snapshots, a 651-test suite, and the full pool of 1,396
+    filtered issues behind the mined cases.'
+- title: 'Nanopath: Fast, Fair, Open Experimentation for Pathology Foundation Models'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10014
+  category: open-source
+  subcategory: application
+  authors:
+  - Paul S. Scotti
+  - Hassan Muhammad
+  - Ryan Kim
+  - Nima Ashjaee
+  - Ratna Sagari Grandhi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We introduce nanopath, an open-source framework and benchmark for rapidly
+    training and evaluating small-scale pathology foundation models. Using a single
+    H100 GPU, a typical nanopath model trains in a little over an hour on up to one
+    million TCGA pathology tile presentations and evaluates within 25 minutes on a
+    broad suite of tile-level and slide-level tasks. Nanopath enables rapid exploration
+    of research ideas at small scale, so promising training recipes can subsequently
+    be tested with more data and compute. To enable fair comparisons between ideas,
+    we constrain submissions to fixed data and compute budgets while keeping the downstream
+    evaluation protocol fixed. Anyone may clone the codebase, automatically download
+    the data, reproduce or modify existing models, and submit a run to Labless, our
+    public experiment ledger where researchers and AI agents can search through prior
+    attempts. Since its public release in June 2026, nanopath has received 1,269 experiments
+    from 20 contributors. Here, we detail its design and assess how well its rapid
+    evaluation tracks standardized THUNDER, HEST, and PathoBench (CPTAC) benchmarks
+    across six nanopath and 14 reference foundation models. Nanopath's fast evaluation
+    suite strongly tracked these standardized benchmarks, and a few 22M parameter
+    nanopath models even outperformed giant 1.1B parameter models on a subset of downstream
+    tasks. We subsequently discuss how we have since optimized nanopath's evaluation
+    suite to be an even more faithful, quick proxy for external benchmarking. Nanopath
+    provides an accessible testbed for students, researchers, and AI agents to explore
+    pathology foundation modeling through fair, transparent, and directly comparable
+    experiments.
+- title: 'TSBugs Explorer: Exploring and Benchmarking TypeScript Bugs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.14940
+  category: open-source
+  subcategory: application
+  authors:
+  - TianYi Tang
+  - Saba Alimadadi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Curated datasets of real-world software bugs support empirical research
+    in software testing, debugging, and automated program repair. However, exploring
+    heterogeneous bug collections, comparing fault characteristics across projects,
+    and constructing research-specific subsets often require manual inspection and
+    custom scripts. We present TSBugs Explorer, an interactive visual analytics platform
+    built upon our previously-published dataset of 633 bugs from 16 open-source TypeScript
+    repositories, classified into 11 fault categories. The platform integrates bug
+    records, repository characteristics, dependency information, and taxonomy guidance
+    through coordinated visualizations, interactive filtering, and detailed bug inspection.
+    It supports alternative aggregation and normalization of fault distributions,
+    pairwise repository comparisons, and analysis of differences in observed fault
+    profiles. An integrated benchmark builder allows researchers to select bug subsets
+    using multiple criteria, inspect their composition, and export records in CSV
+    or JSON format. We demonstrate the platform through three research workflows:
+    fault characterization, cross-repository comparison, and task-specific benchmark
+    construction. Functional validation by two authors confirmed selection correctness,
+    visualization consistency, export integrity, and reproducibility across the tested
+    workflows. By making the existing corpus easier to explore, compare, and reuse,
+    TSBugs Explorer facilitates systematic, research-specific selection and export
+    of TypeScript bug records.'
+- title: 'ChemE-as-Code: An Open-Source Platform for Agentic AI in Chemical Engineering'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.07947
+  category: open-source
+  subcategory: application
+  authors:
+  - Artur M. Schweidtmann
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: ChemE-as-Code provides an open-source environment in which AI agents built
+    on large language models (LLMs) can carry out chemical engineering work and engineers
+    can check it. Its calculation tools range from catalysis through process simulation
+    to plant layout, HAZOP and life cycle assessment, and skills tell a general-purpose
+    agent how to use them. Engineering files are linked, machine-readable and versioned
+    in Git; calculations run outside the LLM, each value records its origin, and automated
+    checks report inconsistencies and out-of-date results by file and line. In an
+    illustrative ammonia case, agents developed a written task into a preliminary
+    basic-engineering package (simulation files, P&amp;IDs, layout, HAZOP, datasheets,
+    relief) for USD 224 of API cost in the design sessions. Planted faults and engineering
+    changes show that the checks find what their rules cover and miss the rest, so
+    they guide human review rather than replace it. No independent engineer has reviewed
+    the design.
+- title: 'Beyond Hash Matching: AI-Based Detection of Previously Unidentified CSAM
+    and its Legal Implications in the EU'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10028
+  category: security-compliance
+  subcategory: application
+  authors:
+  - Emmanouela Kokolaki
+  - Georgios Samaritakis
+  - Paraskevi Fragopoulou
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The detection of previously unidentified Child Sexual Abuse Material
+    (CSAM) remains a significant challenge for law enforcement authorities, online
+    service providers, and child protection organizations, as traditional hash-matching
+    technologies are primarily designed to identify previously verified material.
+    This paper reviews and classifies existing AI-based technologies that could complement
+    hash-based approaches and support the detection, analysis, and prioritization
+    of potentially harmful content. The reviewed approaches are organized into three
+    categories: real-time image and video analysis, image and video classification
+    and tagging, and AI-based behavioral monitoring. A comparative analysis examines
+    the capabilities, limitations, and potential integration of general-purpose computer
+    vision platforms, content moderation services, and specialized CSAM detection
+    tools within existing detection workflows. An experimental evaluation was conducted
+    using Google Cloud Vision AI and Sightengine to investigate sexual-content classification
+    and child-adult age estimation. The results highlight differences in classification
+    taxonomies and outputs across providers, as well as significant limitations in
+    age classification, particularly for adolescents. These findings highlight the
+    importance of using AI-based assessments as complementary tools for analysis and
+    prioritization, rather than as definitive determination of CSAM. Finally, the
+    paper examines the relevant European Union regulatory framework, with particular
+    attention to the EU AI Act, the General Data Protection Regulation (GDPR), fundamental
+    rights, transparency, accountability, and human oversight. The legal analysis
+    highlights how regulatory obligations and safeguards may differ depending on the
+    deployment context, potentially creating inconsistencies across interconnected
+    detection and reporting workflows.'
+- title: 'AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an
+    Enterprise DSL'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.13183
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Dipin Khati
+  - Shubham Mehrotra
+  - Bin Bi
+  - Zhou Yu
+  - Denys Poshyvanyk
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Domain-specific languages (DSLs) are widely used in enterprise software,
+    giving a compact interface to complex tasks, from data access to infrastructure
+    automation. Platforms increasingly extend them to agents, where a developer declares
+    the topics, permitted actions, and guardrails of an agent rather than writing
+    general-purpose code. Large language models (LLMs) write general-purpose code
+    well, but that ability has been measured almost entirely on languages abundant
+    in public pretraining data, and enterprise DSLs are neither abundant nor public.
+    We introduce AgentScript-Eval, an execution-graded benchmark of 100 real tasks
+    for AgentScript, the declarative DSL that Salesforce uses in Agentforce to build
+    conversational agents. Tasks span authoring an agent from a specification, debugging
+    a broken definition, and optimizing a working one. Evaluating five models zero-shot,
+    we find that the regime is hard: the best model reaches only 25.0% pass@3, and
+    every model scores 0% on authoring from scratch. We further find that model scale
+    and price are weak predictors of success -- a 31B open-weight model attains the
+    highest compilation rate of any model tested (48.0%) and matches the strongest
+    frontier model on partial-credit accuracy at the lowest token cost. Adding an
+    agentic compile-and-edit loop is the single largest lever, roughly doubling partial-credit
+    accuracy. Beyond that gain, the wording of domain guidance matters more than its
+    packaging. The same skill pack scores 28% as plain documentation but only 14%
+    as a live plugin. Rewriting one skill inside that plugin then raises it to 37%,
+    our best result, with catalog and tooling untouched. Larger models did not reliably
+    outperform smaller ones; what mattered was the harness surrounding the model and
+    the guidance supplied to it.'
+- title: 'VIVID: Bringing Tool-Augmented Agents into Enterprises'
+  date: 2026-09
+  url: https://arxiv.org/abs/2611.09921
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Yichu Fang
+  - Ziqiang Zhang
+  - Qiyang Shi
+  - Zilong Wang
+  - Lin Shen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Tool-augmented large language model agents connect natural-language requests
+    to enterprise services, yet their operational viability depends on reliable execution,
+    organizational control, and system responsiveness. We present VIVID, a deployed
+    tourism-management agent system designed to study these requirements in a real
+    enterprise environment. On an audited dataset of 283 queries, its Qwen3-8B configuration
+    achieves 59.06\% strict end-to-end success across the evaluated decision stages,
+    indicating useful but bounded autonomous capability. Stage-wise KV-cache eviction
+    reduces mean latency by 34.4\%, while targeted optimization reduces the mean latency
+    of the five slowest measured business tools by 81.1--92.3\%. In a three-month
+    deployment serving more than 1,500 personnel, VIVID reduced average per-order
+    processing time from approximately ten minutes to under two minutes, with a final-task
+    error rate below 1\% after human-in-the-loop control. These results show that
+    enterprise agent viability requires system-level consideration beyond isolated
+    tool-calling accuracy.
+- title: 'MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.01728
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Zerui Chen
+  - Qinggang Zhang
+  - Qichuan Liu
+  - Zhishang Xiang
+  - Zhimin Wei
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language model (LLM)-based multi-agent systems (MAS) tackle challenging
+    tasks by dividing work among agents and coordinating their contributions toward
+    shared objectives. Evaluating these systems therefore requires benchmarks that
+    assess not only task-solving performance but also the ability to handle interdependent
+    work. However, existing benchmarks often emphasize task difficulty without substantial
+    collaboration requirements or evaluate only a limited range of predefined collaboration
+    patterns. In this paper, we introduce MAC-Bench, a comprehensive benchmark for
+    evaluating multi-agent collaboration through interconnected tasks. Rather than
+    imposing predefined agent roles or communication protocols, MAC-Bench embeds collaboration
+    requirements directly into task dependencies and shared-resource constraints.
+    Specifically, we mine reusable collaboration structures from selected benchmark
+    tasks at two levels. Local collaboration patterns capture recurring interactions
+    among subtasks, while global task structures characterize how these interactions
+    contribute to complete workflows. Through coarse-to-fine composition, these structures
+    are recombined into task graphs combining different collaboration requirements.
+    Tasks are instantiated in executable environments with automated verification
+    of partial progress and complete task resolution.
+- title: 'Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across
+    Enterprise-Style SOPs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.12953
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Subhrangshu Nandi
+  - Hitesh Arora
+  - Yunfei Bai
+  - Udita Patel
+  - Chirag Shah
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Enterprises increasingly use large language model agents to execute standard
+    operating procedures (SOPs): long, branching, tool-intensive workflows. Yet there
+    is little controlled evidence for choosing among competing agentic architectures.
+    Holding the model, tasks, and tools fixed and varying only the architecture, we
+    compare four designs (a function-calling single agent, a skill-augmented agent,
+    centralized multi-agent orchestration, and a triage swarm; eight arms) across
+    13 enterprise SOPs, and introduce a skill-definition quality rubric to build matched
+    high and low-quality skill corpora. Three takeaways emerge. (1)~\textbf{There
+    is no universal best architecture; the right choice is SOP-dependent.} On a given
+    SOP, task success ranges from under $10\%$ on the hardest to near $100\%$ on the
+    easiest; no architecture is statistically separable in aggregate, and added structure
+    only plausibly pays off on complex, branching SOPs (a directional, not yet significant,
+    trend). (2)~\textbf{Added architecture cost must be justified by a task-success
+    gain.} Every coordinated arm (multi-agent or skill-augmented) spends $1.4$--$4.7\times$
+    the tokens and $2.6$--$5.8\times$ the latency of the single agent for gains that
+    are usually small and rarely significant, making the single agent the efficient
+    default; high-quality skills do lift success (to $73.1\%$ from $67.4\%$) while
+    degraded skills fall below it. (3)~\textbf{Implementation quality outweighs the
+    single- versus multi-agent choice.} A plausible multi-agent implementation loses
+    to the single agent, yet a targeted redesign of it becomes the only arm to significantly
+    beat the baseline ($75.6\%$ vs.\ $67.4\%$).'
+- title: 'PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.14242
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Javier Hernandez
+  - Andrew D. Wilson
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'As large language models power autonomous agents, understanding how they
+    collaborate and where they fail becomes critical. We introduce PARLEY, an extensible
+    platform for studying LLM agent collaboration through four asymmetric puzzle tasks
+    grounded in cognitive psychology (referential communication, joint coordination,
+    perspective-taking, and spatial reasoning). GPT-4o agent pairs succeeded in 60.5%
+    of conversations (N=400, 100 per task), with task-level variation (34-80%) reflecting
+    distinct collaborative demands. From these conversations, we derived the data-driven
+    PAC taxonomy: six failure types organized into Perception (visual interpretation
+    and spatial reasoning), Adaptation (progress tracking and feedback integration),
+    and Coordination (verification and grounding). Failure to incorporate external
+    feedback was a critical indicator of unsuccessful collaboration, with agents repeatedly
+    applying unsuccessful strategies. We also show that a taxonomy-guided intervention
+    (N=200) improved average task success to 70.5%. These results demonstrate how
+    PARLEY can be used to derive meaningful, data-driven insights that can in turn
+    lead to improved agentic collaboration.'
+- title: 'Agentic Behavior Engineering: A Design-by-Contract Methodology for Specifying,
+    Verifying, and Governing Enterprise AI Agents'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.05454
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Yang Song
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Enterprise teams that deploy large language model (LLM) agents inherit
+    a maintenance problem that traditional testing does not address. The model is
+    non-deterministic, but the larger risk is that most of what changes an agent's
+    behavior (a retired model version, a revised policy, an upstream schema change,
+    a prompt edit meant to fix one case) originates outside the owning team and is
+    discovered as a production defect rather than caught as a regression. This paper
+    presents Agentic Behavior Engineering (ABE), a platform-agnostic methodology that
+    treats observable agent behavior, rather than the prompt or the model, as the
+    version-controlled engineering artifact. ABE adapts Design by Contract to non-deterministic
+    systems. A specification-only behavior contract with stable rule identifiers states
+    what the agent must do, must not do, and when it must abstain for lack of evidence;
+    a lightweight scenario library turns each rule into concrete situations; and every
+    engineering artifact (tests, runtime policies, telemetry) references the contract
+    in one direction only, so that specification and implementation can change independently
+    without drifting apart. The method organizes the work into five responsibilities
+    (Specify, Ground, Control, Verify, Observe), treats missing evidence and a verified
+    negative as different things, enforces authority outside the model, gates releases
+    on per-scenario pass^k reliability rather than aggregate accuracy, and classifies
+    every production run against the contract so that each finding routes to the asset
+    that must change. We illustrate the method with an executable capacity-allocation
+    boundary suite and a constructed worked example of a product-review approval workflow.
+- title: Evaluating Context Sensitivity of Collaboration Behavior in Multi Party Simulation
+    Frameworks
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.00089
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Anvesh Rao Vijjini
+  - Sheshera Mysore
+  - Pegah Jandaghi
+  - Ashish Sharma
+  - Snigdha Chaturvedi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Group Social Behavior is increasingly used as a lens to study Large language
+    model (LLM) simulations to aid model training and evaluation. However, little
+    prior work has examined how contextual factors such as team size and goal type
+    manifest in long running simulations. To overcome this gap, we conduct a controlled,
+    full-factorial study examining how contextual factors affect collaboration behavior
+    across multi-party simulation frameworks. Using well established social science
+    taxonomies, we quantify context sensitivity of collaboration behavior in simulated
+    teams. Our analyses reveal significant effects of contextual factors such as simulators
+    consistently favor smooth collaboration over disagreement, negotiation pressure,
+    and coordination breakdown. These findings provide the first systematic evidence
+    of how contextual factors influence emergent collaboration in LLM based multi-party
+    simulation frameworks, offering both guidance and empirical results for the use
+    of such simulations.
+- title: 'BobFlow: Towards Human-Agent Collaborative Data Science Using Dataflows'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.05761
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Jiadong Bai
+  - Yicong Huang
+  - Chen Li
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Recent advances in large language models (LLMs) have established human-agent
+    collaboration as a promising paradigm for data science. Effective collaboration
+    requires a shared computational abstraction that enables agents to reason about
+    processing logic while allowing human analysts to understand, guide, and refine
+    the analysis. Although scripts written in Python or SQL provide precise control,
+    their syntax and execution details can be difficult for analysts to understand
+    and modify. In this paper, we argue that dataflows are an effective abstraction
+    for human-agent collaboration in data science. We introduce BobFlow, a system
+    that combines the dataflow abstraction with the ReAct paradigm. It enables agents
+    to iteratively construct and execute dataflows for data science tasks while allowing
+    analysts to inspect the analysis and provide feedback. Our user study shows that
+    BobFlow helps analysts understand, inspect, and verify agent-generated analyses.
+    A thorough experimental evaluation across proprietary and open-weight LLMs shows
+    accuracy score gains of up to 18.6 points at just over 1/3 of a script-based ReAct
+    agent's inference cost.
+- title: 'Collaborative Search Meets Large Language Models: An Empirical Study'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.04619
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Peiyuan Gong
+  - Jiamian Li
+  - Erhan Zhang
+  - Fengming Liang
+  - Kexin Liu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Collaborative search enables users to address complex information needs
+    jointly. Advances in large language models (LLMs) enable autonomous agents to
+    support collaborative information seeking within shared communication spaces.
+    However, little is known about how these agents shape search experiences, behaviors,
+    and outcomes compared with conventional search tools. We conduct a user study
+    with 80 students working in 40 pairs. Each pair completes four collaborative search
+    tasks under four scenarios: QAAgent, which answers queries using an LLM''s parametric
+    knowledge; CoSearchAgent, which uses multi-user conversational context to reformulate
+    queries, retrieve web information, and generate source-grounded answers, while
+    asking clarifying questions when needed; an in-chat search plugin that returns
+    result lists; and manual Google Search. After each task, participants complete
+    several questionnaires assessing their search experience and independently write
+    a report; after all tasks, they participate in individual interviews. Results
+    show that LLM-based agents reduce perceived workload, support collaboration, and
+    reshape communication and evidence-use practices. They also encourage more independent
+    paraphrasing, albeit at the cost of report richness. To the best of our knowledge,
+    this is the first systematic empirical comparison of LLM-based agents and conventional
+    tools for collaborative search across search experience, user behavior, and collaborative
+    outcomes.'
+- title: 'From Watching to Steering: Enabling Human-Coding Agent Collaboration through
+    Execution Traces'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.04466
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Xiaoke Yan
+  - Jiaying Lei
+  - Danqing Shi
+  - Zichen Wang
+  - Nan Cao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Recent advances in large language models (LLMs) have enabled coding agents
+    to autonomously perform complex software development tasks, yet their long-running
+    execution remains difficult for users to inspect, understand, and steer. We present
+    Vibetrace, an interactive trace visualization and intervention system for agentic
+    programming built upon OpenCode. Vibetrace introduces a human-agent collaboration
+    paradigm of Observe, Understand, Intervene, and Evolve. It (1) visualizes agent
+    workflows as interactive execution traces for inspecting actions, intermediate
+    states, and failures; (2) enables users to fork execution from prior steps and
+    provide targeted corrections without restarting validated progress; and (3) distills
+    traces and human feedback into reusable skills for continual agent evolution.
+    On SWE-bench Verified, distilled skills reduce input tokens by 23.0% and cost
+    by 15.5%, while improving pass rate from 65.0% to 68.0%. User studies further
+    demonstrate improved accuracy and efficiency over conventional log-based interaction.
+- title: 'MaRiO: Multi-agent Collaborative Reasoning via Shared Observations in MLLMs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10344
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Nathaniel Redmond
+  - Fidel Omar Tito Cruz
+  - Devansh Sharma
+  - Shehreen Azad
+  - Sirshapan Mitra
+  venue: ''
+  code_url: ''
+  project_url: https://omarftt.github.io/MaRiO-page/
+  abstract: 'Multimodal Large Language Models (MLLMs) show strong visual perception
+    capabilities, but existing evaluations largely focus on single-view or multi-view
+    settings with shared camera parameters, leaving the challenge of multi-agent collaborative
+    scenarios underexplored. In such settings, multiple agents observe a shared environment
+    from independent viewpoints, and reliable decisions require reasoning across these
+    independent observations of the same environment. To study this problem, we introduce
+    MaRiO, a benchmark for evaluating multi-agent collaborative reasoning, and evaluate
+    23 state-of-the-art MLLMs on it. Our analysis reveals three key findings: (1)
+    tasks governed by static perception are generally easier than tasks that require
+    transformational event sequences; (2) most models struggle to resolve cross-agent
+    correspondences, with errors increasing with scene complexity; and (3) models
+    show limited ability to leverage geometric cues present in the scene. As an initial
+    step toward addressing these challenges, we explore geometry-guided synthetic
+    view augmentation that generates intermediate transition frames between agent
+    observations, providing auxiliary spatial context that improves performance in
+    certain categories. Overall, our results highlight that multi-agent collaborative
+    reasoning remains an open challenge and an important direction for multimodal
+    embodied systems. The code is available on the project page: https://omarftt.github.io/MaRiO-page/.'
+- title: Where Should Models Run? A Collaborative Inference Framework for Embodied
+    Intelligence in 6G
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.11023
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Wanlu Sun
+  - Zhenhui Yuan
+  - Xiang Ji
+  - Yi Han
+  - Qing Li
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Embodied intelligence systems rely on fast and reliable inference to enable
+    real-time perception, reasoning, and control. Recent advances in large-scale artificial
+    intelligence (AI) models, including Large Language Models (LLMs) and Vision-Language-Action
+    (VLA) models, have significantly enhanced the capabilities of embodied agents
+    in complex environments. However, deploying these models remains challenging due
+    to the limited computational resources and energy budgets of robotic platforms.
+    A fundamental question is where inference should be executed. Collaborative inference,
+    which partitions models across end devices, edge servers, and the cloud, has emerged
+    as a promising solution. Yet determining the optimal partitioning point remains
+    an open problem, as it depends on wireless network conditions, model structure,
+    and privacy requirements. This article reviews the state of the art in collaborative
+    inference for embodied intelligence and proposes an edge-centric framework in
+    which the edge coordinates model partitioning and execution. Through both simulation
+    and real-world experiments over WiFi and 5G networks, we demonstrate that the
+    optimal partitioning strategy varies with network conditions and model structure.
+    We further identify latency-minimizing partition points for ResNet-101, Qwen2.5-VL-7B,
+    and OpenVLA-7B in collaborative inference between NVIDIA Jetson Nano or AGX Xavier
+    devices and an AGX Thor edge server under varying wireless conditions. Finally,
+    we discuss the future directions for collaborative inference in 6G-empowered embodied
+    intelligence systems.
+- title: 'CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion
+    Detection'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.07853
+  category: ai-llm
+  subcategory: application
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The Controller Area Network (CAN) bus lacks built-in security mechanisms,
+    making real-time intrusion detection necessary. However, resource and latency
+    constraints limit vehicle-side intrusion detection systems (IDSs) to lightweight
+    models, whose detection performance and generalization can degrade under non-independent
+    and identically distributed (non-IID) data. Meanwhile, uploading original CAN
+    messages to the cloud for more powerful model inference risks exposing sensitive
+    vehicle information. We propose CANMentor, a large-small model collaboration framework
+    in which a cloud-side large language model (LLM) teacher supervises vehicle-side
+    lightweight IDS models for CAN bus intrusion detection. Each vehicle first performs
+    local inference, and a privacy-aware generator then produces proxies from the
+    original CAN messages for cloud-side teacher inference to protect data privacy.
+    The vehicle uses the teacher prediction only when the response arrives within
+    a prescribed latency bound and otherwise retains the local prediction; all returned
+    teacher logits are converted into soft targets for periodic knowledge distillation.
+    On non-IID partitions of the ROAD dataset and the HCRL Car-Hacking dataset, knowledge
+    distillation yields maximum relative Macro F1 improvements of 25.01% and 20.79%,
+    respectively. Teacher predictions also improve detection accuracy for CAN messages
+    near the local decision boundary by 38.71-42.00 percentage points.
+- title: 'PACERec: Progressive Adaptation of LLM Item Embeddings with Collaborative
+    Evidence for Recommendation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.03068
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Junzhao Huang
+  - Xi Wu
+  - Zihan Wang
+  - Zijing Wang
+  - Ming Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language model (LLM) embeddings have been increasingly adopted in
+    sequential recommendation to encode static item attributes and alleviate the limitations
+    of item ID embeddings under sparse interactions. However, these embeddings typically
+    capture only static content similarity while neglecting sequential transitions,
+    and since their adaptation quality relies on sparse per-item updates or global
+    geometric calibration, existing methods still struggle to explicitly transfer
+    preceding interaction contexts from frequent to long-tail items under unevenly
+    distributed behavioral evidence, limiting recommendation effectiveness across
+    the catalog. To address this challenge, we propose PACERec, an ID-free progressive
+    adaptation framework that incorporates preceding interaction contexts into semantic
+    representation adaptation by learning a shared velocity field from items with
+    sufficient interactions via frequency-weighted flow matching. In this way, PACERec
+    progressively guides static LLM embeddings toward collaborative behavioral targets
+    while preserving original item semantics, overcoming sparse per-item updates to
+    effectively generalize sequential transition patterns to long-tail items for both
+    user modeling and candidate scoring. Extensive experiments on three real-world
+    datasets across three sequential backbones demonstrate the superiority of our
+    method over competitive baselines in both overall and long-tail recommendation.
+- title: 'What Gets Hacked in a Collaborative Reward for LLM Recommenders: The Part
+    That Does Not Depend on the User'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.07588
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Zhuangsheng Li
+  - Liang Dong
+  - Yu Wu
+  - Dailin Li
+  - Yu Xia
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Collaborative-filtering (CF) scores provide graded, personalized rewards
+    for training large language model (LLM) recommenders through reinforcement learning.
+    However, these rewards can cause exposure collapse: even though the CF model itself
+    produces diverse top recommendations across users, an LLM optimized with its rewards
+    concentrates on fewer items. We decompose each score into an item-mean component,
+    the item''s average CF score across user histories, and a residual component,
+    the current user''s score deviation from the average. Through controlled interventions,
+    we identify the item-mean component as a contributor to exposure collapse. Accordingly,
+    we propose two reward corrections: per-item centering removes each item''s estimated
+    mean score, while per-item standardization further rescales the residual using
+    its estimated standard deviation. Experiments on two datasets with two identifier
+    schemes show that both corrections substantially improve catalog coverage and
+    exposure evenness. Compared with training on the uncorrected CF reward, our corrections
+    increase the number of distinct items ranked first across users by up to $9.8\times$,
+    while maintaining comparable ranking accuracy. Code is available at https://anonymous.4open.science/r/LLM4Rec-CF-Bias-27EF/.'
+- title: 'COVE: A Task-Adaptive, Code-Based Ensemble for Proactive Verification of
+    LLM Outputs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.03111
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Anjaney Shrivastava
+  - Dharmala Hrudai Aditya
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Large Language Models (LLMs) are now embedded in enterprise workflows,
+    yet their outputs remain prone to hallucinations: plausible-sounding but factually
+    incorrect or malformed content. Most verification approaches are reactive, detecting
+    errors only after generation and often spending additional expensive LLM calls
+    to do so. We present COVE, a task-adaptive, code-based ensemble that takes the
+    opposite stance: it prevents errors before generation and validates structure
+    and consistency afterwards using six deterministic, pure-Python innovations that
+    add no extra LLM calls. On an internal evaluation spanning 11 text datasets (1,020
+    examples) and 4 image datasets (200 examples), COVE lifts text accuracy from a
+    45.2% unverified baseline to 82.1% (an 81.7% relative improvement), improves image
+    accuracy by 69.5%, and reduces token usage by 48 to 96% (simulated cost model),
+    at a measured verification overhead of 0.26 ms per output (excluding the LLM call).
+    This article describes the engineering design of each innovation (with pseudocode
+    and the exact parameters we use), the measured impact, an ablation of every component,
+    and the practical lessons learned from deploying code-based verification in enterprise
+    pipelines.'
+- title: Constraint Dependency Graph Retrieval for Compliance Detection on Long SKILL
+    Documents
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.01042
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Shuaitao Zhao
+  - Feng Ni
+  - Lichao Ma
+  - Yuchen Wei
+  - Shuaike Li
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large Language Model (LLM) agents carry out business operations under
+    enterprise documents we refer to as SKILL documents, which take the form of standard
+    operating procedures (SOPs) that state the conditions to verify and the actions
+    to take before an operation proceeds. Long, densely cross-referenced SKILL documents
+    exceed the context budget of small deployed auditors. Similarity-based retrieval
+    then brings in irrelevant rules while omitting mandatory prerequisites, and the
+    two-stage audit policy provides no trainable signal for the retrieval stage. We
+    present SkillCDG, a compliance detection framework that reformulates each SKILL
+    document as a constraint dependency graph, shifting rule retrieval from similarity-based
+    matching to closure-based selection under the deployment's context budget. Each
+    atomic rule is anchored to its source text span as a graph node, and mandatory
+    prerequisite relations form the sole edge type. Policy-generated retrieval keywords
+    activate seed rules, whose dependency closure yields a compact and conditionally
+    complete rule context within that budget. The same graph also supports a joint
+    optimization scheme. The retrieval stage is trained with group-relative policy
+    optimization using a verifiable reward that combines output-format validity with
+    downstream verdict correctness, with closure non-emptiness serving as a validity
+    gate, while selective on-policy distillation concentrates teacher supervision
+    on high-entropy reasoning tokens, with verdict and termination tokens always included,
+    to improve verdict accuracy. Experiments on three enterprise datasets and two
+    public benchmarks show that SkillCDG improves accuracy and F1 over the full-document
+    and retrieval-based baselines.
+- title: 'From Language to Country to Valence: A Multilingual Audit of Stereotype
+    Bias Across LLMs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.02585
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Zihao Sun
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language models (LLMs) are increasingly considered for education,
+    recruitment, workplace decision support, and other consequential applications,
+    making pre-deployment social-bias detection essential. Yet major benchmarks are
+    English-centred or translated, focus mainly on negative stereotypes, and may miss
+    linguistic and cultural variation. We investigate gender, racial, and religious
+    bias using 12,000 locally written Reddit posts in English, Spanish, French, and
+    German. Only search terms are translated, preserving local context. The dataset
+    is balanced by language and category; English gender is additionally balanced
+    by stereotype valence. Three open-weight and three proprietary API-based models
+    are evaluated with a two-blank design that reduces grammatical-gender cues. Religion
+    has the highest absolute choice imbalance in every model-language condition. Spanish
+    is highest for gender, whereas German is highest for race and religion. The evaluated
+    API models score below the open-weight models throughout. Negative English-gender
+    items exceed positive items; Australian and Mexican contexts exceed their Canadian
+    and Spanish counterparts. These descriptive differences measure choice concentration,
+    not stereotype endorsement or causal country effects. The crossed patterns show
+    how aggregate scores can conceal category- and context-specific behaviour, motivating
+    closer inspection before deployment.
+- title: An Agentic Multi-Agent Framework for System Log Anomaly Detection
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10612
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Ngoc-Son Le
+  - Huy-Hoang Mac Nguyen
+  - Ngoc Hong Tran
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: As enterprise systems grow in scale and complexity, manual log analysis
+    and conventional SIEM tools struggle to keep pace with the volume and diversity
+    of incidents. To address this challenge, this paper proposed a multi-agent AI
+    framework supporting in analyzing the system log to trace the attack forensic
+    in the system more effectively and efficiently. The framework is designed using
+    n8n platform and Gemini large language model. The framework consists of 7 AI agent
+    layers. Each agent work on a specific task. When the task is done, the agent will
+    forward the result to the output-associated agent of the next layer. The multi
+    agent model improves the analysis velocity, so it is able to support numerous
+    log analysis requirement at the same time. We deployed 16 test cases to test operation
+    of the multi agent workflow, and evaluate the accuracy per test case and the operative
+    performance. The result findings are very promising.
+- title: Optimal Byzantine-resilient Federated Learning with User-level Differential
+    Privacy
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10898
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Ming Xiang
+  - Stratis Ioannidis
+  - Edmund Yeh
+  - Carlee Joe-Wong
+  - Lili Su
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Real-world deployment of federated learning (FL) requires resilience against
+    adversarial clients and data privacy. Byzantine fault captures the worst-case
+    behavior of adversarial clients, while differential privacy (DP) provides statistical
+    guarantees against privacy loss. In particular, user-level DP guards a client's
+    entire contribution and provides more realistic protection against information
+    leakage. Despite intensive efforts, the minimax-optimal convergence bound of Byzantine-resilient
+    FL with user-level DP remains open. We establish an information-theoretic lower
+    bound for any Byzantine-resilient empirical risk minimization problem under user-level
+    DP and heterogeneous clients. We propose ByzULDP, a central DP algorithm featuring
+    a two-level momentum across the client and server. Client-side momentum mitigates
+    stochastic gradient variance during robust aggregation. Unlike the fault-free
+    case, naively combining non-linear Byzantine-resilient aggregation with central
+    DP noise can be insufficient to guarantee convergence to a bounded neighborhood
+    of a stationary point. Our key contribution is a server-side momentum that leverages
+    a property specific to user-level DP, where privacy sensitivity depends on how
+    client updates are constructed, to empower convergence. ByzULDP achieves the order-optimal
+    convergence bound for strongly-convex objectives, with vanishing error terms decaying
+    at the optimal $O(1/T)$ and $O(1/\sqrt{T})$ rates for strongly-convex and non-convex
+    objectives, respectively. We corroborate our analysis with numerical experiments
+    on real-world datasets across diverse privacy budgets.
+- title: 'Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness
+    Tradeoff'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.16065
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Andreas Sendros
+  - Nikolaos Pavlidis
+  - Vasilios Perifanis
+  - Pavlos S. Efraimidis
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Federated learning (FL) systems increasingly rely on blockchain based
+    reward mechanisms to incentivize participation while preserving data privacy.
+    We design and empirically evaluate two complementary Solidity smart contracts
+    for FL reward distribution: the first one that allocates rewards proportionally
+    to a publicly disclosed quality score, and a privacy preserving variant that hides
+    individual quality scores behind a zero-knowledge (ZK) proof of a threshold condition.
+    Both contracts mint a non transferable, use-and-burn token maintaining a trustless
+    incentive structure. We evaluate the two designs through MNIST training with adversarial
+    behavior, including Sybil attacks, zero gradient and random noise, across three
+    independent random seeds. Our results reveal a fundamental tradeoff between cryptographic
+    privacy and incentive fairness. The privacy preserving architecture strictly degrades
+    system robustness, doubling the adversary''s average reward capture while introducing
+    severe outcome variance. This vulnerability is driven by a structural self-inclusion
+    bias within cosine-similarity scoring: as the global model converges, legitimate
+    gradient updates naturally diminish, rendering them statistically indistinguishable
+    from bounded noise. Adversaries exploit this dynamic to systematically breach
+    the ZK threshold, triggering a late stage failure cascade that culminates in absolute
+    adversary monopoly over the reward pool and the total exclusion of honest contributors.
+    Alongside a closed-form theorem formalizing this privacy--Sybil resistance tradeoff,
+    we map strict mainnet deployment boundaries via linear gas scaling models, explicitly
+    incorporating the post-Fusaka EIP-7825 per transaction gas cap. Ultimately, while
+    cryptographically secure, static threshold ZK gates fail as incentive layer fairness
+    mechanisms under realistic FL convergence dynamics on standard benchmarks.'
+- title: Privacy-Preserving ECG-HRV Emotion Classification for Mood Swing Detection
+    using Federated Learning on Constrained Edge Devices
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.01853
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Chidike Vincent
+  - Muhammad Aslam Jarwar
+  - Najam Ul Hasan
+  - Laurence Hirsch
+  - Jonathan Zasada-James
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper presents a privacy-preserving mood monitoring framework that
+    classifies emotional states from ECG-derived heart rate variability (HRV) features.
+    The framework is evaluated on three public datasets comprising 74 participants
+    and further validated using a wearable device in a pilot study. Leave-One-Participant-Out
+    cross-validation (LOPO-CV) is used to assess generalization to unseen individuals.
+    A series of experiments investigates the impact of temporal windowing, HRV feature
+    selection, and class balancing on both four-class valence-arousal and binary valence
+    classification. Results show that class balancing substantially improves minority-class
+    recall, while Logistic Regression consistently outperforms five alternative classifiers
+    and achieves competitive performance against HRV-based baselines. Pilot validation
+    using a Polar H10 wearable achieves 75% binary valence accuracy on an unseen individual
+    without calibration, demonstrating the feasibility of real-world deployment. To
+    preserve privacy, the framework is also implemented using federated learning on
+    a six-node Raspberry Pi cluster. Federated Logistic Regression achieves performance
+    comparable to centralized training without sharing raw physiological data. These
+    results demonstrate the potential of interpretable and privacy-preserving mood
+    monitoring for continuous mental health assessment in clinical and community settings.
+- title: A Novel Federated Learning Framework for Defending Against Gradient Inversion
+    Attacks
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.02412
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Pengxin Guo
+  - Ziying Huang
+  - Shuang Zeng
+  - Xiaodan Zhang
+  - Weihong Ren
+  venue: ''
+  code_url: https://github.com/Pengxin-Guo/HyperFL
+  project_url: ''
+  abstract: Federated Learning (FL) offers a paradigm for collaborative machine learning
+    model training among clients, preserving data privacy by avoiding direct data
+    sharing. However, the gradient information exchanged in FL has been shown to be
+    vulnerable to Gradient Inversion Attacks (GIA), which can reconstruct sensitive
+    user data. To counter these threats, various privacy-enhancing technologies like
+    Secure Multi-party Computing (SMC), Homomorphic Encryption (HE), and Differential
+    Privacy (DP) have been integrated into FL. While effective, these methods often
+    introduce significant trade-offs between privacy and model utility. By revisiting
+    the key to privacy exposure in FL under GIA, which lies in the frequent sharing
+    of model gradients that contain private data, we take a new perspective by designing
+    a novel privacy-preserving FL framework that effectively ``breaks the direct connection''
+    between the shared parameters and the local private data to defend against GIA.
+    Our proposed framework, HyperFL++, leverages hypernetworks to generate local model
+    parameters, where only the hypernetwork parameters are aggregated by the server.
+    To ensure practicality, HyperFL++ incorporates a Row-wise Kronecker Decomposition
+    (RKD) to mitigate the memory and communication overhead from the hypernetwork.
+    Comprehensive theoretical analysis and extensive experiments validate our method's
+    effectiveness in protecting data privacy while maintaining high model utility.
+    Our code is available at https://github.com/Pengxin-Guo/HyperFL/tree/hyperfl%2B%2B.
+- title: An Asynchronous Federated Learning Platform for Lung Adenocarcinoma Grading
+    via Foundation Models and Structural Pruning
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.14590
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Moon-Il Joo
+  - Md Ariful Islam Mozumder
+  - Hee-Cheol Kim
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Classification of lung adenocarcinoma into poorly differentiated (PD)
+    and well-to-moderately differentiated (WMD) subtypes plays an important role in
+    patient survival; however, consistent classification is difficult due to inter-observer
+    variability among pathologists. Collecting data from multiple hospitals is also
+    challenging due to patient privacy concerns. This study proposes a web-based federated
+    learning system that shares only locally trained model weights without sharing
+    patient data between institutions. The UNI2 foundation model and CLAM-SB were
+    used to classify pathological whole slide images. A four-client federated learning
+    system was constructed, and the NLST cohort was reserved exclusively for external
+    validation. In centralized evaluation, joint training with CPTAC and TCGA outperformed
+    single-institution training on external validation, confirming the necessity of
+    multi-institutional data integration. FedAvg, FedProx, FedBN, and FedNova were
+    compared as federated learning algorithms under identical experimental conditions.
+    Test AUC ranked as FedBN, FedProx, FedNova, and FedAvg. FedNova showed the most
+    balanced classification performance between PD and WMD. L1-norm structural pruning
+    at 20%, 30%, and 40% sparsity was applied to reduce model transmission size. FedAvg,
+    FedProx, and FedBN showed a tendency of decreasing Test AUC under pruning, while
+    FedNova achieved improved Test AUC across all sparsity levels. A web-based application
+    was developed supporting slide upload, local training, AI classification, and
+    attention heatmap-based visualization. The combination of FedNova and 40% pruning
+    was confirmed as a practical approach that improves communication efficiency and
+    classification performance while protecting patient privacy.
+- title: Efficient Knowledge Transfer in Federated Bayesian Optimization through Neural
+    Network Surrogates
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.15707
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Alexander Gräfe
+  - Max van Gemmeren
+  - Paul Brunzema
+  - Sebastian Trimpe
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Federated Bayesian Optimization (FedBO) has emerged as a powerful paradigm
+    for enhancing Bayesian Optimization (BO) in distributed, privacy-sensitive settings,
+    enabling agents to accelerate the optimization of their local objectives by sharing
+    knowledge about their similarities without exposing raw data. However, existing
+    methods rely on restrictive assumptions, such as near-identical objective functions
+    or shared Gaussian process hyperparameters that are often violated in heterogeneous
+    real-world applications. We present GLOBAFED, a novel framework that enables efficient
+    knowledge transfer across different but related objectives without compromising
+    privacy. At its core is a probabilistic neural network surrogate with a shared
+    feature-extracting backbone and agent-specific heads equipped with varia- tional
+    Bayesian last layers to provide uncertainty estimates. During optimization, agents
+    use federated learning on the shared backbone to collaboratively build a common
+    latent feature representation, while agent-specific heads adapt to their individual
+    objectives. Our empirical results demonstrate that GLOBAFED significantly accelerates
+    convergence and reaches better final performance compared to state-of-the-art
+    FedBO baselines, and enables agents to warm-start their optimization from previously
+    learned global features.
+- title: 'GTAFL: Addressing Test-Agnostic Long-Tailed Federated Learning in Medical
+    Image'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.08021
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Guangyu Chen
+  - Jingyun Zeng
+  - Hui Jiang
+  venue: ''
+  code_url: https://github.com/cgy-lavine/GTAFL
+  project_url: ''
+  abstract: In healthcare, protecting patient privacy is crucial due to the sensitivity
+    of medical data and its extensive accessibility. Federated Learning (FL) offers
+    a decentralized and privacy-preserving training paradigm, making it an ideal solution
+    for healthcare applications. A critical challenge in healthcare is that real-world
+    medical data often exhibits long-tailed distributions in local and global views.
+    Existing methods addressing long-tailed FL problem typically assume that the model
+    will be evaluated on uniform test data distribution. However, practical test data
+    in healthcare systems is often agnostic and unpredictable, leading to potential
+    model failures in real-world scenarios. In this paper, we introduce a novel task
+    termed Test-Agnostic Long-Tailed Federated Learning and propose GTAFL, a comprehensive
+    framework to address this challenge. During the training stage, GTAFL employs
+    adaptive re-sampling, expert classifier retraining, and self-supervised learning
+    to correct biased classifiers and distorted feature spaces caused by long-tailed
+    training distributions. During the inference stage, an ensemble mechanism combines
+    retrained expert classifiers to handle test data with unknown distributions. Extensive
+    experiments on CIFAR10 and two medical datasets manifest that our framework outperforms
+    other state-of-the-art methods. The code is available at https://github.com/cgy-lavine/GTAFL
+- title: 'Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank
+    Adapted Vision Transformers'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.09652
+  category: federated-privacy
+  subcategory: method
+  authors:
+  - Ritik K. Badiya
+  - Siladittya Manna
+  - Ashmit Sinha
+  - M Yashwanth
+  - Anirban Chakraborty
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Parameter-efficient fine-tuning (PEFT) has been increasingly adopted
+    to fine-tune pretrained models with low computational cost and is therefore also
+    preferred in the federated learning paradigm to reduce computational and communication
+    overhead. In this work, we investigate the sparsely explored problem of the risk
+    of private data leakage in LoRA-adapted Vision Transformers (ViTs), where low-rank
+    updates weaken the gradient signal available to a server with access to individual
+    client updates. We show that quality of reconstruction is limited by two coupled
+    ambiguities: reduced information in LoRA gradients and missing spatial cues from
+    frozen positional embeddings. To address this, we propose a spatially anchored
+    generative inversion framework that incorporates server-prescribed trainable positional
+    embeddings into ViT blocks during fine-tuning at clients. The resulting positional
+    gradients act as layer-wise spatial anchors, providing additional positional cues,
+    while the generative prior keeps reconstructions on a realistic image manifold,
+    reducing duplicate-data and patch-permutation artifacts, {which produce similar
+    gradients as those produced when the target client images are used}. Adding our
+    proposed spatial anchoring to GIAS improves PSNR by 10.14 dB, SSIM by 0.45, and
+    LPIPS by 0.098 on CIFAR-10, as well as PSNR gains of 7.83 and 11.74 dB on high-resolution
+    CelebA and CARS datasets, respectively, in the FedSGD setting. Such gains in reconstructed
+    image quality metrics are also maintained at higher batch sizes and in FedAvg
+    settings. These results indicate that LoRA-based PEFT does not, by itself, prevent
+    data leakage in FL, and carefully incorporated positional embeddings can help
+    in exposing private information.'
+- title: Controlled Knowledge Engineering for Taxonomy Induction with Tool-Grounded
+    LLM Agents and Runtime-Adaptive Policies
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.13966
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Jonas Limniatis
+  - Bennet Schaarmann
+  - Georg Reuber
+  - Robert Stahlbock
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Taxonomies are structured knowledge representations that support semantic
+    search, recommendation, product catalog organization, and retrieval-augmented
+    generation. Their automated construction from a fixed set of candidate entities
+    requires more than plausible text generation: the resulting hierarchy must be
+    complete, structurally valid, and semantically coherent. Large Language Models
+    (LLMs) are promising for this task, but iterative free-form generation remains
+    vulnerable to omitted or hallucinated entities, invalid hierarchical relations,
+    and inconsistent organizational principles. We introduce TIGA (Taxonomy Induction
+    with Tool-Grounded Agents), a knowledge-engineering architecture that formulates
+    taxonomy induction as an iterative decision process over an explicit state and
+    constrained action space. TIGA combines executable taxonomy-editing tools, an
+    memory that records tool calls, rationales, and outcomes, and a runtime-adaptive
+    organizational policy that the agent revises during inference. An optional global
+    reviewer evaluates the constructed taxonomy against the candidate set and the
+    active policy. We evaluate TIGA on four benchmark taxonomies using two LLM backbones
+    and compare it with single-shot and iterative prompting-based baselines. TIGA
+    achieves the strongest structural-quality results in most evaluated configurations,
+    but does not dominate on every precision measure. The gains are accompanied by
+    substantially higher token consumption, API-call volume, and inference time. Ablation
+    results show consistent benefits from the policy and interaction-memory components,
+    whereas the effect of global review depends on the dataset and the available revision
+    budget. These findings characterize tool grounding and runtime policy adaptation
+    as promising but costly mechanisms for improving the controlled construction of
+    structured knowledge representations.'
+- title: 'SNAPRAG: Cost-Efficient Knowledge Extraction Attack on RAG Systems via Adversarial
+    Perturbations'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.12241
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Melih Coşğun
+  - Mehmet Emre Gürsoy
+  - Alptekin Küpçü
+  - Sinem Sav
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Retrieval-Augmented Generation (RAG) systems improve Large Language Model
+    (LLM) responses by incorporating information from external knowledge bases. However,
+    recent studies have shown that attackers can extract substantial portions of private
+    knowledge bases from RAG systems through repeated querying. Yet, state-of-the-art
+    extraction attacks either rely heavily on external LLMs to generate adversarial
+    queries or require a large number of queries. In this paper, we propose SNAPRAG,
+    a novel and cost-efficient attack for extracting RAG knowledge bases through adversarial
+    perturbations. Our approach algorithmically generates adversarial queries without
+    relying on external LLMs and allows for a strictly configurable query budget.
+    In particular, SNAPRAG uses a discrete token-mutation algorithm to generate novel
+    queries in a strict black-box setting. Our adaptive dissimilarity threshold calibration
+    systematically forces queries into unexplored semantic regions of the target database,
+    enabling extraction with fewer queries. Specifically, to extract half of the target
+    knowledge base, our method requires up to 6.77$\times$ fewer queries than existing
+    approaches. Furthermore, within a fixed query budget, our method recovers up to
+    96.9%, outperforming the closest approach by 7.7-19.9%. We further evaluate SNAPRAG
+    against active defenses, where it remains the leading attack on four of five defended
+    targets, achieving 50.7-96.3% extraction rate.
+- title: 'MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge
+    HyperGraphs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.10657
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Haoran Luo
+  - Ziyue Zhu
+  - Shangyang Wu
+  - Linhao Luo
+  - Yikai Guo
+  venue: ''
+  code_url: https://github.com/LHRLAB/MMGraph-Agent
+  project_url: ''
+  abstract: 'Driven by increasingly complex real-world applications, Retrieval-Augmented
+    Generation (RAG) has evolved from textual pipelines to multimodal settings, comprising
+    two complementary dimensions: knowledge organization and retrieval enhancement.
+    However, existing methods still face challenges of high construction cost, context
+    window limitations, and the lack of unified training across offline and online
+    knowledge sources. To address these challenges, we propose MMGraph-Agent, a unified
+    multimodal RAG framework based on cache-inspired multimodal knowledge hypergraphs.
+    MMGraph-Agent enables extremely lightweight hypergraph construction with zero
+    API cost and dynamic memory-based retrieval that alleviates long-context issues.
+    Experiments across offline, online, and joint retrieval settings demonstrate consistent
+    improvements in performance, efficiency, and architectural unification. Our software
+    and data are publicly available at https://github.com/LHRLAB/MMGraph-Agent.'
+- title: 'CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.03744
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Mehrnoush Mohammadi
+  - Kamal Berahmand
+  - Mohammad Morsali
+  - Shazia Sadiq
+  - Wojtek Tomaszewski
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Knowledge tracing (KT) estimates learners' evolving knowledge states from
+    interaction histories to support adaptive learning. Retrieval-augmented KT improves
+    these estimates using cross-learner behavioral evidence, but existing approaches
+    typically separate evidence retrieval from downstream prediction. This creates
+    a retrieval-inference alignment gap because evidence relevance varies with the
+    learner's evolving state and prediction context. We propose CaRe-KT, a query-adaptive
+    framework that maintains relevance continuity between evidence acquisition and
+    inference without equating retrieval relevance with predictive utility. CaRe-KT
+    introduces an Evidence-Graph Cache (EGC) that combines persistent question-level
+    relational compatibility with interaction-level temporal validity to construct
+    query-specific evidence subgraphs. Historical learning trajectories retrieved
+    through these subgraphs are encoded alongside the target learner's history in
+    a shared representation space using outcome-supervised contrastive learning. An
+    attention mechanism combines acquisition relevance with learned query-evidence
+    compatibility, allowing relevance to inform, rather than determine, each trajectory's
+    predictive influence. Experiments across five benchmarks show that CaRe-KT outperforms
+    strong KT baselines and remains robust under sparse-history and cold-start conditions.
+    These findings support relevance continuity as a design principle for retrieval-augmented
+    knowledge tracing.
+- title: 'AutoOntic: Automatic Ontology Induction from Text for Knowledge Graph Construction'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.15467
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Alla Chepurova
+  - Aydar Bulatov
+  - Mikhail Burtsev
+  - Yuri Kuratov
+  venue: ''
+  code_url: https://github.com/screemix/AutoOntic
+  project_url: ''
+  abstract: 'Graph-based retrieval-augmented generation depends on the quality of
+    the knowledge graph (KG) it retrieves over, yet schema-free LLM-based extraction
+    pipelines typically produce flat graphs: deduplicated entities and relations with
+    no type hierarchy and no domain/range constraints. We present AutoOntic, a pipeline
+    that automatically constructs an ontology from text by canonicalizing open-vocabulary
+    entity types and relations, inducing a hierarchy over the canonicalized types,
+    and mining relation-level domain and range constraints. Its hierarchy induction
+    procedure prioritizes types using corpus-derived relation-argument profiles and
+    places them through local, LLM-adjudicated parent/child checks, allowing newly
+    inserted types to trigger reassignment of existing parent-child links. The resulting
+    hierarchy constrains entity deduplication and supports the induction of relation-level
+    domain/range constraints. For intrinsic evaluation, we introduce a reference-based
+    protocol that classifies induced ontology types as exact, broader, narrower, or
+    unrelated to reference domain and range classes. On the Wikidata-TekGen and DBpedia-WebNLG
+    subsets of Text2KGBench, over 90% of AutoOntic''s induced endpoint types are semantically
+    aligned with the reference classes across two LLM backbones: about half match
+    exactly, while most remaining differences concern granularity. On MINE, knowledge
+    graphs organized using an ontology built by AutoOntic achieve 88% retrieval accuracy.
+    AutoOntic is available at https://github.com/screemix/AutoOntic.'
+- title: 'ArcRAG: Agentic Compositional Retrieval over Knowledge Graphs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.06481
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Jyotin Goel
+  - Abhinav Arun
+  - Tejas Prakash Agarwal
+  - Bhaskarjit Sarmah
+  - Stefano Pasquali
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Graph-based retrieval-augmented generation (GraphRAG) answers questions
+    by retrieving over a knowledge graph built from a corpus. Yet retrieval strategies
+    are designed around the structure their own construction pipeline produces, and
+    whether they survive a change of construction is rarely tested. We study this
+    cross-construction portability: whether one retrieval procedure, with no construction-specific
+    schema, relation names, or retuning, stays effective when the graph is built differently.
+    We introduce ArcRAG, which induces a query-local graph interface at inference
+    time (the node labels, relation descriptors, and property keys reachable from
+    the entities a question names), plans multi-hop traversals against it, and executes
+    and repairs them as Cypher. We build each of the MuSiQue, HotpotQA, and TriviaQA
+    corpora as a schema-guided graph (typed nodes, a closed relation set, source provenance)
+    and as an open-information-extraction graph (untyped nodes, free-text relations),
+    with the retriever''s configuration fixed across them. We compare against a construction-agnostic
+    Direct-Cypher agent, ablate each stage across retry and pass budgets on both graph
+    families, and compare with results reported for prior GraphRAG systems, most of
+    which design retrieval together with their own graph construction. Across the
+    two constructions, we find that retrieval need not be co-designed with the graph:
+    query-time interface induction keeps a construction-agnostic retriever effective
+    when the construction changes, although construction still shapes absolute accuracy.'
+- title: 'From Lookups to Lessons: Turning Retrieved Knowledge into Parametric Memory'
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.00450
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Changjiang Han
+  - Bowei He
+  - Ye Yuan
+  - Weixu Zhang
+  - Haolun Wu
+  venue: ''
+  code_url: https://github.com/SSRand/From-Lookups-to-Lessons
+  project_url: https://huggingface.co/RandHan/ResMem-Mistral-7B-v0.3
+  abstract: Retrieval-augmented generation (RAG) helps large language models (LLMs)
+    answer factual questions beyond their training data, but it adds storage and inference
+    costs. Distilling previously retrieved information into parametric memories enables
+    reuse without online retrieval. However, training the memory to mimic a retriever
+    rewards accurate independent predictions, which do not necessarily improve the
+    final output quality when combined with the LLM's existing predictions. To address
+    this, we introduce ResMem, in which the LLM reads retrieved text offline to generate
+    teacher targets. This design avoids storing massive token representations, unlike
+    existing parametric memory approaches such as MLP Memory, which relies on k-nearest
+    neighbor (kNN) datastores. Furthermore, by using the LLM as an offline teacher
+    that reads privileged retrieved evidence alongside the input, we train a parametric
+    memory to learn an additive logit residual. This residual aligns the predictions
+    of a student sharing the same backbone with the teacher distribution, while self-distillation
+    updates remain confined to the parametric memory. On a Wikipedia subset, ResMem
+    reduces the storage retained for teacher construction by 94.7% compared with the
+    evaluated kNN pipeline. Across five question answering datasets, ResMem raises
+    mean token F1 from 32.83% for the frozen LLM to 34.48%. It also breaks 21% fewer
+    of the LLM's correct answers than a kNN-trained memory. These findings validate
+    our motivation of treating retrieval as a learning resource, with parametric memory
+    shaped by how retrieved knowledge is used to inform the model's future predictions.
+    Code and model weights are available at https://github.com/SSRand/From-Lookups-to-Lessons
+    and https://huggingface.co/RandHan/ResMem-Mistral-7B-v0.3.
+- title: 'Decouple to Reuse: Fine-Grained Knowledge Augmentation for Time Series Foundation
+    Models'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.05993
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Yuqian Wu
+  - Qingxiang Liu
+  - Yuxin Guo
+  - Weifeng Su
+  - Jian Li
+  venue: ''
+  code_url: https://github.com/yuppielqx/TSFM-Component-Token-Adapter
+  project_url: ''
+  abstract: 'Time series forecasting is critical for demand prediction and resource
+    management in modern Web services, yet applying pretrained Time Series Foundation
+    Models (TSFMs) to downstream tasks remains challenging due to domain shifts. Existing
+    retrieval-augmented approaches typically retrieve coarse-grained window contexts
+    and may introduce context-specific noise. To address this problem, we argue that
+    temporal patterns should be reused at a decomposition level, as effective trend
+    and seasonal dynamics may originate from different contexts. We propose \method,
+    a two-stage \underline{F}ine-grained \underline{K}nowledge \underline{A}ugmentation
+    framework that decouples and consolidates pre-training knowledge into compact,
+    task-shared residual codebooks to enhance frozen TSFMs. Specifically, Stage I
+    constructs dual-branch residual codebooks for decoupled trend and seasonal signals,
+    while Stage II dynamically retrieves and merges these fine-grained patterns into
+    target representations via task-adaptive aggregation and gate fusion. Extensive
+    experiments across eight real-world benchmarks with four representative TSFM backbones
+    demonstrate the superior effectiveness and computational efficiency of \method,
+    while further validating the strong transferability of the residual codebooks
+    across different backbones. The source code is available at the anonymous repository:
+    https://github.com/yuppielqx/TSFM-Component-Token-Adapter'
+- title: 'Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge
+    Structures and Interoperability Challenges'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.02286
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Ahmet Bahaddin Ersoz
+  - Justin McHenry
+  - Yevgeniya Kovalchuk
+  - Edward Barrett
+  - Mandana Sarey Khanie
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The rise of agentic artificial intelligence (AI) in the built environment
+    is shifting attention from isolated AI tools toward autonomous systems that reason,
+    plan, and act across project and organizational workflows. The effectiveness of
+    such systems depends not only on large language model capabilities, but also on
+    the readiness of heterogeneous data environments across the Architecture, Engineering,
+    and Construction (AEC) sector. These environments combine structured sources,
+    such as CAD and BIM models, schedules, cost databases, and asset registers, with
+    unstructured ones, including technical reports, design narratives, planning and
+    policy documents, contracts, meeting minutes, and risk registers. This paper reviews
+    how built environment data can be organized to support agentic AI-ready workflows,
+    focusing on knowledge structures, interoperability, and access and integration
+    mechanisms such as retrieval-augmented generation (RAG) and the Model Context
+    Protocol (MCP). Drawing on existing literature, it examines approaches proposed
+    to organize structured and unstructured data and considers how such data can be
+    contextualized and made accessible to AI agents in a reliable manner. The paper
+    synthesizes current perspectives, highlights challenges around fragmentation and
+    interoperability, and identifies open questions for future research on AI-compatible
+    information management in the built environment.
+- title: 'Reasoning over Non-Parametric Memory in Multilingual LLMs: A Cognitive-Based
+    Analysis of Relational Knowledge'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.06715
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Zohreh Abbasi Liasi
+  - Batoul Hammoud
+  - Anas Madkoor
+  - Ehsaneddin Asgari
+  venue: COLM 2026
+  code_url: ''
+  project_url: https://huggingface.co/spaces/QCRI/non-parametric-memory-relational-reasoning
+  abstract: 'Retrieval-augmented generation (RAG) assumes that language models can
+    reason over relations stated in their context rather than fall back on associations
+    memorized during pretraining. We study this evidence-conditioned relational reasoning
+    in isolation, with the facts supplied directly in the prompt rather than retrieved.
+    \textsc{Rel-Bloom} is a controlled multilingual diagnostic of 450 multiple-choice
+    questions built from 30 Wikidata relations; the same source relations are instantiated
+    at five Bloom-inspired levels (Remember, Understand, Apply, Analyze, Evaluate)
+    and under three veracity conditions (Factual, Counterfactual, Neutralized). Across
+    43 models, six languages, and two multilingual settings (226,800 predictions),
+    three findings stand out. First, accuracy drops sharply from Apply to Analyze
+    in every evaluated open-weight model series, reaching 47.2 percentage points for
+    the Large Granite bucket, but not for either Gemini model. Second, Evaluate items
+    remain a bottleneck even for models near ceiling on the other task types: Gemini~3.1
+    Pro averages 99.5\% on the other four levels but 60.7\% on Evaluate. Third, item-
+    and relation-level difficulty rankings are consistently preserved across languages,
+    indicating a difficulty structure partly shared across languages within this benchmark.
+    Across knowledge conditions, Counterfactual contexts are generally harder than
+    Factual ones, while removing entity identities can improve higher-level performance
+    in some model regimes. Greater model capability therefore does not by itself ensure
+    reliable reasoning over supplied relational evidence. Relevant resources are available
+    at: https://huggingface.co/spaces/QCRI/non-parametric-memory-relational-reasoning.'
+- title: 'DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.15729
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Chirag Ahuja
+  - Vladislav Tanov
+  - Ramcharan Kakarla
+  - Jonathan Taws
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Enterprise agents accumulate memory across dozens of sessions in which
+    facts contradict, get superseded, and blur as similarly named entities collide
+    in embedding space. The field treats this as a retrieval problem; we show it is
+    not. On ENT-310, a synthetic enterprise sales-agent memory benchmark of 310 queries
+    (210 answerable, 100 unanswerable), a vanilla Retrieval-Augmented Generation (RAG)
+    reader over a memory store already matches strong memory systems on the recall
+    pillars. Retention and currency are near-saturated, roughly 0.93 to 0.98 for every
+    competent system, so recall is essentially solved. What remains unsolved is resolution:
+    which entity a query refers to, which time-state is current, and whether to commit
+    an answer at all or decline when evidence is insufficient. We propose DISCERN
+    (DISambiguation and Cross-session Episodic memoRy Navigation), an agent-memory
+    framework built on a single rule: preserve at write, resolve at read. At write
+    time DISCERN builds a strictly additive bi-temporal provenance graph that never
+    merges confusable entities and never drops superseded values. At read time a zero-LLM
+    tool surface drives an agentic loop that navigates this graph and commits exactly
+    one of four gated terminal actions. A four-judge LLM-as-a-Judge council scores
+    two axes: answer correctness on answerable questions, and the answer-versus-abstain
+    decision as a classification problem. On ENT-310, DISCERN is the best-calibrated
+    system on abstention (F1 0.924 versus at most 0.802 across eight baselines) and
+    leads macro answer correctness under equal pillar weighting (0.861 versus 0.806
+    for the strongest baseline), a lead driven by entity resolution (0.800, where
+    no baseline exceeds 0.40). Applied with zero tuning to the full LoCoMo corpus,
+    the same pipeline again leads macro answer correctness (0.663 versus 0.638) and
+    stays among the best-calibrated on false-premise abstention.'
+- title: 'Chain of Physics: Supporting Fault Diagnosis with Engineering-Inspired Large
+    Language Model Reasoning'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.14263
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Wenqi Zhou
+  - Leonardo Baldo
+  - Kai Goebel
+  - Manuel Arias Chao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Fault diagnosis in complex systems requires linking observed changes in
+    physical quantities to the failure mechanisms that produce them. Experienced engineers
+    perform this task by combining sensor information with knowledge of system behavior
+    and fault propagation. Large Language Models (LLMs) can support this process,
+    but their diagnostic reasoning depends on the availability of asset-specific engineering
+    knowledge and on how this knowledge is represented and used during inference.
+    This work introduces Chain of Physics (CoP), an LLM-based fault-diagnosis framework
+    built around a Constrained Knowledge Graph (CKG) generated automatically from
+    asset-specific reference documentation. CoP addresses failure-sensor association
+    from textual engineering knowledge. The CKG stores diagnostic chains connecting
+    failure modes, changes in physical quantities, and monitoring sensors. During
+    inference, semantically similar graph paths are retrieved for each question and
+    used as both information and in-context examples for the reasoning process. Candidate
+    failure modes are extracted from the question and analysed independently through
+    dedicated LLM calls, which generate plausible failure-to-observation chains. A
+    final decision module compares these chains with the available answer choices.
+    CoP is evaluated on the FailureSensorIQ benchmark across four industrial asset
+    classes and three LLMs. Compared with direct prompting and conventional Retrieval-Augmented
+    Generation (RAG), CoP improves diagnostic accuracy across all evaluated models,
+    with gains ranging from 7.8 to 19.6 percentage points and from 11.7 to 18.2 percentage
+    points, respectively. The results show that structured engineering knowledge can
+    improve LLM-based diagnostic reasoning when graph retrieval is combined with in-context
+    examples of fault propagation.
+- title: Learning Reliable GUI Agents under Imperfect Priors
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.39547
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Bo Han
+  - Qianyi Wang
+  - Shuai Liu
+  - Xiong Zifan
+  - Changqiao Wu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'GUI agents built on large language and vision-language models still struggle
+    on unseen applications and complex multi-step tasks, as completing real GUI tasks
+    depends on app-specific, temporally volatile operational knowledge that is scarce
+    in pretraining corpora. Retrieval-augmented execution offers a natural remedy
+    but faces two coupled bottlenecks: knowledge at scale is hard to acquire, and
+    self-collected priors inevitably drift from the live environment due to version
+    updates, promotions, ads, A/B tests, and personalization. We therefore argue that
+    GUI agents should not pursue perfect knowledge but learn to act correctly under
+    imperfect priors, and propose our framework that couples knowledge acquisition
+    with noise-robust utilization: a structured exploration strategy traverses interactive
+    elements, builds a UI state-transition graph, and synthesizes (task, trajectory)
+    pairs via a VLM without human annotation; a noise-aware training strategy, grounded
+    in a taxonomy of real GUI drift patterns, injects five types of realistic errors
+    into self-explored trajectories to teach the agent to assess prior reliability
+    before acting. Experiments on physical devices and online emulator benchmarks
+    show that our method discovers more unique screens, covers more benchmark tasks,
+    and more effectively rejects erroneous priors while leveraging correct ones, with
+    accuracy gains that transfer across datasets.'
+- title: 'CLEAR: Cross-Source Evidence Adjudication for Large Language Models in Medicine'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.16301
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Shuai Wang
+  - Yize Zhao
+  - Qingyu Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Medical knowledge evolves continuously, whereas the parametric knowledge
+    encoded in large language models (LLMs) is fixed at training time. External retrieval,
+    including retrieval-augmented generation (RAG), can provide access to newly available
+    evidence, but retrieved information may be irrelevant, incomplete, or conflicting.
+    As a result, external retrieval can in turn degrade the factual accuracy and evidence
+    grounding of LLM outputs. To address this challenge, we propose \textbf{CLEAR},
+    an agentic framework for cross-source evidence adjudication in LLMs in medicine.
+    CLEAR independently generates candidate answers from three complementary pathways---parametric
+    knowledge, locally curated corpora, and dynamically retrieved evidence---reflecting
+    three common sources of information available to LLMs. An aggregation verifier
+    jointly evaluates the candidates, supporting evidence, provenance, and source-quality
+    information to identify agreement and conflict across sources. An adjudication
+    module then determines whether the current conclusion should be preserved or revised
+    through complementary override-guard and challenge-audit mechanisms, while unresolved
+    conflicts trigger targeted follow-up search and re-adjudication.
+- title: 'OntoAR-HAR: Ontology-Guided Agentic RAG with Personalized Memory for Human
+    Activity Recognition'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.15292
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Xiangqing Lu
+  - Tao Zhu
+  - Liang Yu
+  - Shuangjian Li
+  - Lulu Ban
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: LLMs increasingly support sensor-based human activity recognition (HAR)
+    by linking motion signals with activity semantics and physical knowledge. Retrieval-augmented
+    generation (RAG) grounds decisions in sensor examples and domain features, enabling
+    training-free target-user inference with less dependence on raw numerical arrays.
+    However, existing LLM/RAG-based HAR typically searches single-level activity spaces
+    using static population knowledge. Consequently, they compare many unrelated candidates
+    using the same static population evidence and overlook personalized motion patterns.
+    We propose OntoAR-HAR, an ontology-guided agentic RAG framework combining static
+    population and personalized knowledge. Its tree-structured activity ontology decomposes
+    classification into local decisions among semantically related activities. The
+    static store supplies node-constrained examples, while offline-discovered executable
+    signal features provide numerical evidence for local distinctions. During inference,
+    the personalized store collects selected user observations, which the LLM integrates
+    with static knowledge and signal features while traversing the ontology to an
+    activity label. Cross-subject and heterogeneous-sensing experiments show complementary
+    gains from hierarchical retrieval and personalized memory across multiple LLM
+    backbones, achieving state-of-the-art performance. By explicitly modeling hierarchical
+    relations across activity granularities, OntoAR-HAR also addresses the long-overlooked
+    semantic inclusion problem and avoids treating related labels as independent categories.
+- title: 'Beyond Retrieval Relevance: Scene-Grounded Risk Entailment for Vision-Language
+    Driving'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.34145
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Jiaxin Liu
+  - Ruilin Yu
+  - Liang Peng
+  - Jingkai Wang
+  - Chengxiang Zhao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Retrieval-augmented generation (RAG) gives vision--language driving systems
+    access to external safety knowledge, yet a retrieved risk rule may be relevant
+    without applying to the current scene. A vision--language model (VLM) receiving
+    such knowledge must ground objects, bind entities across time, and verify relations
+    before deciding how to act, leaving the support for risk conclusions implicit.
+    We address this relevance--applicability gap with a Driving-Risk Knowledge Graph
+    (DRKG) and Semantic Web Rule Language (SWRL) reasoning stage before VLM decision-making.
+    Structured perception instantiates scene facts, from which SWRL rules derive events
+    and directed risk relations when their antecedents are jointly satisfied. Recognized
+    events, bound risk relations, and semantic descriptions of activated rules form
+    compact evidence that conditions the VLM and diffusion planner. In matched comparisons
+    on nuReasoning, our method improved the nuReasoning planning score (NPS) by 1.30
+    points and the non-at-fault collision score (NC) by 2.76 points over the relevance
+    retrieval-based baseline. These gains indicate that scene-applicable risk evidence
+    improves safety-weighted planning relative to semantically retrieved risk knowledge.
+- title: 'NE-R1: Enhancing Named Entity Recognition Model via Reinforcement Learning'
+  date: 2026-09
+  url: https://arxiv.org/abs/2609.02366
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Meixuan Chen
+  - Hehan Li
+  - Ruizhi Zhao
+  - Xin Lu
+  - peizhi xu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Named Entity Recognition (NER) has achieved substantial progress since
+    the advent of large language models (LLMs). Nevertheless, the recognition of long-tail
+    and domain-specific entities remains challenging due to the deficiency in parametric
+    knowledge. Retrieval-augmented generation (RAG) offers a promising remedy by injecting
+    external knowledge, but it also introduces noise and unnecessary cost when dealing
+    with familiar cases. In this paper, we propose NE-R1, a novel framework for adaptive
+    retrieval-augmented NER. We design a "retrieval-on-demand" mechanism for NER.
+    Then we integrate it into models by a two-stage training method: (1) multi-task
+    instruction tuning initialization; (2) end-to-end RL optimization with CoT. To
+    achieve reasonable selection between parameterized and external knowledge, we
+    design a multi-dimensional reward considering both accuracy and retrieval benefit.
+    NE-R1 achieves state-of-the-art performance on various benchmarks, with an average
+    F1 score gain of 2.52% in in-domain evaluation and 1.18% in zero-shot cross-domain
+    evaluation.'
+- title: 'Sovereign AI Management: The Case of «Siaivo» and Ukraine’s National Digital
+    Governance Model'
+  date: 2026-01
+  url: https://doi.org/10.32983/2222-4459-2026-8-497-510
+  category: digital-workplace
+  subcategory: theory
+  authors:
+  - Serhii O. Prokopenko
+  abstract: 'The growing strategic importance of artificial intelligence has led many
+    governments to pursue «sovereign AI» as a nationally developed and controlled
+    AI infrastructure intended to reduce dependence on foreign technology providers.
+    While the strategic management literature has examined sovereign AI '
+  doi: 10.32983/2222-4459-2026-8-497-510
+  venue: Business Inform
+- title: 3D Heterogeneous technologies for Digital secured &amp; sovereign solutions
+  date: 2025-10
+  url: https://doi.org/10.70675/20d92b0az7007z4612z9207za3fbbb28313a
+  category: digital-workplace
+  subcategory: theory
+  authors:
+  - Juan Suzano da Fonseca
+  abstract: "Développement de solutions numériques sécurisées et souveraines en technologies\
+    \ 2.5D/3D\n                Les circuits intégrés (CI) basés sur des chiplets,\
+    \ rendus possibles grâce à l’intégration 2,5D et 3D, devraient révolutionner le\
+    \ processus de fabrication des CI. À l’avenir, les entreprises achète"
+  doi: 10.70675/20d92b0az7007z4612z9207za3fbbb28313a
+- title: International Collaboration of Arab Scientists
+  date: 2014-02
+  url: https://doi.org/10.1057/9781137020987.0011
+  category: data-sovereignty
+  subcategory: theory
+  authors: []
+  doi: 10.1057/9781137020987.0011
+  venue: Science, Development, and Sovereignty in the Arab World
+- title: 'DORA Compliance Readiness: A Comparative Architecture and Cost/Performance
+    Analysis of AWS European Sovereign Cloud and Google Cloud Sovereign Solutions
+    for EU Financial Institutions'
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.6967418
+  category: data-sovereignty
+  subcategory: application
+  authors:
+  - Lavkesh Dwivedi
+  abstract: 'The entry into force of the EU Digital Operational Resilience Act (DORA)
+    in January 2025, the subsequent designation of Amazon Web Services and Google
+    Cloud EMEA as Critical ICT Third-Party Providers, and the January 2026 launch
+    of the AWS European Sovereign Cloud have together created a regulatory '
+  doi: 10.2139/ssrn.6967418
+- title: From Sovereign Cloud to Data-Centric Sovereignty Reframing digital sovereignty
+    in public-sector Cloud Governance
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.6172067
+  category: data-sovereignty
+  subcategory: application
+  authors:
+  - Victor Angelier
+  abstract: Digital sovereignty has become a central objective in European public-sector
+    digital policy, driven by increasing dependence on foreign cloud service providers,
+    heightened geopolitical uncertainty, and the strategic importance of data-driven
+    government functions. The dominant policy response has bee
+  doi: 10.2139/ssrn.6172067
+- title: Sovereign Cloud Architectures for AI and Confidential Computing
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.6324759
+  category: data-sovereignty
+  subcategory: application
+  authors:
+  - Saurabh Deochake
+  abstract: Post-Schrems II sovereignty mandates require strict jurisdictional confinement
+    of data, metadata, and administrative access, yet the term "Sovereign Cloud" remains
+    technically ambiguous. This paper presents a comparative architectural analysis
+    of ten major platforms spanning hyperscalers, trusted op
+  doi: 10.2139/ssrn.6324759
+- title: Improving the collaboration ability among SMEs by developing an open source
+    based collaboration tool
+  date: 2007-08
+  url: https://doi.org/10.1007/978-1-84628-858-6_26
+  category: open-source
+  subcategory: application
+  authors:
+  - J. B. Hauge
+  - R. Stevens
+  - A. Imtiaz
+  doi: 10.1007/978-1-84628-858-6_26
+  venue: Enterprise Interoperability II
+- title: Designing Open-Source OMIS Environment for Virtual Teams to Support Inter-Enterprise
+    Collaboration
+  date: 2010-05
+  url: https://doi.org/10.4018/978-1-60566-856-7.ch014
+  category: open-source
+  subcategory: application
+  authors:
+  - Kam Hou VAT
+  abstract: Today companies large and small have taken to open source as a way to
+    increase collaboration, reduce development costs, provide a friendly platform
+    for their products and services. Underlying this movement is a set of concerns
+    related to the initiative to allow knowledge workers across different ent
+  doi: 10.4018/978-1-60566-856-7.ch014
+  venue: Social, Managerial, and Organizational Dimensions of Enterprise Information
+    Systems
+- title: An Open-Source Cognitive Automation Framework for Adaptive Data Capture and
+    Cross-Platform Enterprise Syncing
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7537268
+  category: open-source
+  subcategory: application
+  authors:
+  - Teody Banagan
+  - Ronilo Librado Jr.
+  - James  Erwin Labora
+  abstract: Document image parsing and page layout understanding remain severe operational
+    bottlenecks in modern enterprise data entry workflows, particularly when processing
+    input feeds originating from variable-structure web applications, local spreadsheets,
+    and cloud repository schemas. While contemporary de
+  doi: 10.2139/ssrn.7537268
+- title: Perceptions and utilization of digital health technologies among healthcare
+    professionals in South Korea.
+  date: 2026-01
+  url: https://doi.org/10.1093/ehjdh/ztag171
+  category: adoption-change
+  subcategory: application
+  authors:
+  - Jeon SJ
+  - Yoon M
+  - Kim EJ
+  abstract: <h4>Aims</h4>Digital health technologies are rapidly transforming clinical
+    practice, yet data on clinicians' real-world adoption and perceptions remain limited.
+    We surveyed Korean healthcare professionals to evaluate awareness, utilization
+    patterns, perceived needs, and barriers related to digital h
+  doi: 10.1093/ehjdh/ztag171
+  venue: MED
+- title: 'New Digital Work: Digital Sovereignty at the Workplace'
+  date: 2023-01
+  url: https://doi.org/10.1007/978-3-031-26490-0
+  category: digital-workplace
+  subcategory: theory
+  authors:
+  - Alexandra Shajek
+  - Ernst Hartmann
+  doi: 10.1007/978-3-031-26490-0
+  venue: Springer eBooks
+- title: 'Digital Sovereigns: Big Tech’s and Nation-State Influence'
+  date: 2025-01
+  url: https://doi.org/10.2139/ssrn.5344603
+  category: digital-workplace
+  subcategory: theory
+  authors:
+  - Michael Bollerman
+  doi: 10.2139/ssrn.5344603
+  venue: SSRN Electronic Journal
+- title: 'From Data Subjects to Data Sovereigns: Addressing the Limits of Data Privacy
+    in the Digital Era'
+  date: 2022-01
+  url: https://doi.org/10.1093/oso/9780197582794.003.0005
+  category: digital-workplace
+  subcategory: theory
+  authors:
+  - Anne S. Y. Cheung
+  doi: 10.1093/oso/9780197582794.003.0005
+  venue: Oxford University Press eBooks
+- title: Internet Based Collaboration Tools
+  date: 2017-03
+  url: https://doi.org/10.4018/978-1-5225-1918-8.ch006
+  category: hybrid-work
+  subcategory: application
+  authors:
+  - Lori Wahl
+  - Allen Kitchel
+  abstract: This structured literature review examines the digital tools used to facilitate
+    distance collaboration and the available research relative to the use of those
+    tools. The purpose of this paper was to contribute to a better understanding of
+    Internet based professional collaboration tools, their featur
+  doi: 10.4018/978-1-5225-1918-8.ch006
+  venue: Remote Work and Collaboration
+- title: Fostering Social Innovation through E-Collaboration
+  date: 2017-03
+  url: https://doi.org/10.4018/978-1-5225-1918-8.ch003
+  category: hybrid-work
+  subcategory: application
+  authors:
+  - Ayla Esen
+  abstract: Increasing awareness in social problems and the high complexity of social
+    challenges has boosted social innovation efforts in recent years. Social innovation
+    refers to new and innovative solutions to social problems that create social value,
+    involve public good, and affect the society, mostly develo
+  doi: 10.4018/978-1-5225-1918-8.ch003
+  venue: Remote Work and Collaboration
+- title: The Impact of Remote Work on Team Collaboration and Communication
+  date: 2025-01
+  url: https://doi.org/10.2139/ssrn.5258200
+  category: hybrid-work
+  subcategory: application
+  authors:
+  - Sayan Ghar
+  abstract: "&lt;div&gt;\n This thesis, titled \"The Impact of Remote Work on Team\
+    \ Collaboration and&amp;nbsp;&lt;span&gt;Communication: A Qualitative Study,\"\
+    \ investigates how remote work influences&lt;/span&gt;\n&lt;/div&gt;\n&lt;div&gt;\n\
+    \ team dynamics within the IT sector in Kolkata. The study aims to understand\
+    \ t"
+  doi: 10.2139/ssrn.5258200
+- title: Exploring the Barriers to Electronic Collaboration
+  date: 2017-03
+  url: https://doi.org/10.4018/978-1-5225-1918-8.ch004
+  category: hybrid-work
+  subcategory: application
+  authors:
+  - Bernard Owens Imarhiagbe
+  abstract: This investigation reviews research literature on electronic collaboration
+    (e-collaboration) with a view to collate relevant information to support e-collaboration
+    knowledgebase, further research and encourage further collaborative engagements.
+    E-collaboration has been described with various phrases
+  doi: 10.4018/978-1-5225-1918-8.ch004
+  venue: Remote Work and Collaboration
+- title: Remote and Hybrid Work and Productivity
+  date: 2025-01
+  url: https://doi.org/10.2139/ssrn.5790202
+  category: hybrid-work
+  subcategory: application
+  authors:
+  - Valerie Haceesa
+  doi: 10.2139/ssrn.5790202
+- title: Traditional Workplace Surveillance
+  date: 2026-11
+  url: https://doi.org/10.4324/9781003240679-4
+  category: digital-transformation
+  subcategory: application
+  authors:
+  - Ivan Manokha
+  doi: 10.4324/9781003240679-4
+  venue: The Political Economy of Workplace Surveillance
+- title: ‘Datafied' Employees in the Traditional Workplace
+  date: 2026-11
+  url: https://doi.org/10.4324/9781003240679-6
+  category: digital-transformation
+  subcategory: application
+  authors:
+  - Ivan Manokha
+  doi: 10.4324/9781003240679-6
+  venue: The Political Economy of Workplace Surveillance
+- title: 'AI and employee wellbeing in the workplace: An empirical study'
+  date: 2025-01
+  url: https://doi.org/10.1016/j.jbusres.2025.115584
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Alena Valtonen
+  - Minna Saunila
+  - Juhani Ukko
+  doi: 10.1016/j.jbusres.2025.115584
+  venue: Journal of Business Research
+- title: 'Not All Jokes Land: Evaluating Large Language Models Understanding of Workplace
+    Humor'
+  date: 2025-01
+  url: https://arxiv.org/abs/2506.01819
+  category: ai-llm
+  subcategory: application
+  authors:
+  - Mohammadamin Shafiei
+  - Hamidreza Saffari
+  doi: 10.48550/arxiv.2506.01819
+  venue: ''

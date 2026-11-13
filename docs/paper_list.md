@@ -121,11 +121,14 @@
 - [2026] **Struggles for Recognition in the Digitalizing Workplace** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-34028-3_3)]
 - [2026] **Inversion of the Sovereign Human: Youth, Agency and the Pathology of Managed Societies** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.32143636)]
 - [2026] **Who Governs Sovereign Software? Funding Instruments and Administrative Authority in France and Germany** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7253718)]
+- [2026] **Sovereign AI Management: The Case of «Siaivo» and Ukraine’s National Digital Governance Model** *Business Inform* [[paper](https://doi.org/10.32983/2222-4459-2026-8-497-510)]
 
 ##### 2025
 
+- [2025] **3D Heterogeneous technologies for Digital secured &amp; sovereign solutions** [[paper](https://doi.org/10.70675/20d92b0az7007z4612z9207za3fbbb28313a)]
 - [2025] **The Digital Sovereign: India's Strategic Evolution in the Global Trade Order – Structural Transformations, Regulatory Architecture, and Economic Statecraft (2025)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18451140)]
 - [2025] **Geopolitical Pressures and Digital Sovereignity: Indonesia’s Strategic Response to US-China Data Hegemony** *Jurnal Hubungan Internasional* [[paper](https://doi.org/10.20473/jhi.v18i2.76019)]
+- [2025] **Digital Sovereigns: Big Tech’s and Nation-State Influence** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5344603)]
 
 ##### 2024
 
@@ -139,10 +142,12 @@
 - [2023] **Exploring the Applications, Data and Services Needed for a Cloud-Based Workplace for the Public Sector** *Communications in computer and information science* [[paper](https://doi.org/10.1007/978-3-031-36001-5_36)]
 - [2023] **Self-Sovereign Identity: An Examination of the Pragmatics Behind Idealistic Digital Identity Management** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-3406616/v1)]
 - [2023] **The Working Sovereign: A conversation with Axel Honneth** *Journal of Classical Sociology* [[paper](https://doi.org/10.1177/1468795x231170980)]
+- [2023] **New Digital Work: Digital Sovereignty at the Workplace** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-26490-0)]
 
 ##### 2022
 
 - [2022] **Sovereign Wealth Funds** *Agenda Publishing eBooks* [[paper](https://doi.org/10.2307/j.ctv2tjdhjj)]
+- [2022] **From Data Subjects to Data Sovereigns: Addressing the Limits of Data Privacy in the Digital Era** *Oxford University Press eBooks* [[paper](https://doi.org/10.1093/oso/9780197582794.003.0005)]
 
 ##### 2021
 
@@ -190,6 +195,7 @@
 
 ##### 2026
 
+- [2026] **Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks** [[paper](https://arxiv.org/abs/2611.14272)]
 - [2026] **Towards a Cloud Fog Edge System for Smart Building** [[paper](https://arxiv.org/abs/2610.01647)]
 - [2026] **FLAI Protocol: Decentralized Federated Learning with On-Chain Rewards and sPEG-Based Contribution Scoring** [[paper](https://arxiv.org/abs/2610.17546)]
 - [2026] **Governed Sovereign RAG for Public Administration: Tripartite Epistemic Routing, Facet-Guided Clarification, and Deterministic Numeric Verification in Citizen Services** [[paper](https://arxiv.org/abs/2610.36561)]
@@ -263,6 +269,10 @@
 - [2016] **Governing data and data for governance: the everyday practice of Indigenous sovereignty** *Indigenous Data Sovereignty* [[paper](https://doi.org/10.22459/caepr38.11.2016.07)]
 - [2016] **Indigenising demographic categories: a prolegomenon to indigenous data sovereignty** *Indigenous Data Sovereignty* [[paper](https://doi.org/10.22459/caepr38.11.2016.06)]
 
+##### 2014
+
+- [2014] **International Collaboration of Arab Scientists** *Science, Development, and Sovereignty in the Arab World* [[paper](https://doi.org/10.1057/9781137020987.0011)]
+
 ##### 2013
 
 - [2013] **Complex modeling and analysis of workplace collaboration data** *2013 International Conference on Collaboration Technologies and Systems (CTS)* [[paper](https://doi.org/10.1109/cts.2013.6567289)]
@@ -270,6 +280,12 @@
 [⬆ Back to top](#paper-list)
 
 #### Application
+
+##### 2026
+
+- [2026] **DORA Compliance Readiness: A Comparative Architecture and Cost/Performance Analysis of AWS European Sovereign Cloud and Google Cloud Sovereign Solutions for EU Financial Institutions** [[paper](https://doi.org/10.2139/ssrn.6967418)]
+- [2026] **From Sovereign Cloud to Data-Centric Sovereignty Reframing digital sovereignty in public-sector Cloud Governance** [[paper](https://doi.org/10.2139/ssrn.6172067)]
+- [2026] **Sovereign Cloud Architectures for AI and Confidential Computing** [[paper](https://doi.org/10.2139/ssrn.6324759)]
 
 ##### 2025
 
@@ -515,6 +531,8 @@
 
 ##### 2026
 
+- [2026] **Semantic Interoperability in Federated Digital Twin Systems: A Systematic Review Through the Levels of Conceptual Interoperability Model** [[paper](https://arxiv.org/abs/2611.02125)]
+- [2026] **Testing Conversation Preservation Across LLM APIs: A Rule-Based Oracle for Detecting Silent Information Loss** [[paper](https://arxiv.org/abs/2611.15543)]
 - [2026] **Towards End-to-End Privacy-Preserving AI for Real-Time ECG Monitoring** [[paper](https://arxiv.org/abs/2610.25094)]
 - [2026] **Polarized Scheme: duality of computation, delimited control, and continuation-passing macro Interleaving** [[paper](https://arxiv.org/abs/2610.26266)]
 - [2026] **Consumer empowerment: need, definition, quantification, outcomes and challenges** [[paper](https://arxiv.org/abs/2610.04877)]
@@ -793,6 +811,28 @@
 
 ##### 2026
 
+- [2026] **SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Software, and Simulation Environments** [[paper](https://arxiv.org/abs/2611.15443)]
+- [2026] **TripleGrader: A Web-Based Platform Supporting Collaborative Triple Annotation with Quality Grading and Inter-Rater Agreement Assessment** [[paper](https://arxiv.org/abs/2611.10317)] [[code](https://github.com/razz0n/triple-grader-tool)]
+- [2026] **Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural Robotics Research and Education** [[paper](https://arxiv.org/abs/2611.10235)]
+- [2026] **Extending the MM-AR Metamodeling Platform with Process Mining Capabilities** [[paper](https://arxiv.org/abs/2611.05176)]
+- [2026] **AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics** [[paper](https://arxiv.org/abs/2611.01918)] [[code](https://github.com/Agentic-City-Research/Agentic-Mobility)]
+- [2026] **AscendMOEA: An Ascend NPU-Accelerated Platform for Tensorized Multi-Objective Evolutionary Algorithms** [[paper](https://arxiv.org/abs/2611.12057)] [[code](https://github.com/dqlme/AscendMOEA)]
+- [2026] **KlaskTron: An Open-Source Platform for Physical Adversarial Multi-Agent RL** [[paper](https://arxiv.org/abs/2611.03138)] [[code](https://github.com/IDSCETHZurich/klask_software)] [[project](https://idscethzurich.github.io/klask_hardware],)]
+- [2026] **ARTS: An Open-Source, Reproducible Three-Arm Platform for Autonomy Research in Minimally Invasive Surgery** [[paper](https://arxiv.org/abs/2611.15135)] [[code](https://github.com/MRE-Lab-UMD/arts)]
+- [2026] **AYO: A Safe and Privacy-Preserving Platform for Studying Children's Interaction with LLMs** [[paper](https://arxiv.org/abs/2611.10054)]
+- [2026] **Silinx: An Open, Browser-Based HDL Design Platform for Teaching Digital Systems on FPGA Boards** [[paper](https://arxiv.org/abs/2611.11741)]
+- [2026] **MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning** [[paper](https://arxiv.org/abs/2611.04083)]
+- [2026] **FEALPy.OPT: A Multi-Backend Tensor Computing Framework for Metaheuristic Optimization on CPU and GPU Platforms** [[paper](https://arxiv.org/abs/2611.12610)]
+- [2026] **Development of Anthropomorphic Arm for collaborative and Home Service Robot CHARMIE** [[paper](https://arxiv.org/abs/2611.08013)]
+- [2026] **WINIC: An Automatic Cycle-Accurate Multi-Platform Microbenchmarking Tool for Instruction Performance Metrics** [[paper](https://arxiv.org/abs/2611.13978)]
+- [2026] **WebHarbor: Docking Real Websites for Evolving GUI Agent Environments** [[paper](https://arxiv.org/abs/2611.03634)] [[code](https://github.com/aiming-lab/WebHarbor)]
+- [2026] **MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics** [[paper](https://arxiv.org/abs/2611.05567)] [[project](https://pairlab.github.io/MESA)]
+- [2026] **Reproducibility in open-source RISC-V HW flows** [[paper](https://arxiv.org/abs/2611.04883)]
+- [2026] **Dataset Collection and Fine-Tuning of NLLB for German--English Translation** [[paper](https://arxiv.org/abs/2611.07797)]
+- [2026] **OpenRE-Bench: A Benchmark Harness for Multi-Agent Requirements Engineering with Mined GitHub Issues** [[paper](https://arxiv.org/abs/2611.13925)]
+- [2026] **Nanopath: Fast, Fair, Open Experimentation for Pathology Foundation Models** [[paper](https://arxiv.org/abs/2611.10014)]
+- [2026] **TSBugs Explorer: Exploring and Benchmarking TypeScript Bugs** [[paper](https://arxiv.org/abs/2611.14940)]
+- [2026] **ChemE-as-Code: An Open-Source Platform for Agentic AI in Chemical Engineering** [[paper](https://arxiv.org/abs/2611.07947)]
 - [2026] **ParaTaxe: a Suite of Tools for Processing and Publishing Multi-parallel Corpora** [[paper](https://arxiv.org/abs/2610.32796)]
 - [2026] **PyPottery: an AI-powered end-to-end suite for pottery processing and publication** [[paper](https://arxiv.org/abs/2610.02072)]
 - [2026] **TestSuiteBench: Coding Agents Struggle to Generate Strong Test Suites from Specifications** [[paper](https://arxiv.org/abs/2610.13065)]
@@ -865,6 +905,7 @@
 - [2026] **Jamming Detection in 5G/6G Networks: From O-RAN Concept to OCUDU Deployment** [[paper](https://arxiv.org/abs/2609.18499)]
 - [2026] **Evaluating Multimodal LLMs as Generalist Vision-Language-Action Agents for Drone Control: Commanding, Approaching, Tracking and Searching** [[paper](https://arxiv.org/abs/2609.01404)]
 - [2026] **THA: Weighted Finite-State Text Normalization and Inverse Text Normalization for Khmer** [[paper](https://arxiv.org/abs/2609.30984)]
+- [2026] **Omni-iEEG Planner: an open-source Python platform integrating multimodal neuroimaging and intracranial EEG data for epilepsy surgery research** [[paper](https://arxiv.org/abs/2611.00018)]
 - [2026] **DD-suite: A cross-platform package to build Decision Diagrams for optimization purposes** [[paper](https://arxiv.org/abs/2608.10957)]
 - [2026] **An Open-Source Benchmark Suite of 3D-IC Testcases** [[paper](https://arxiv.org/abs/2608.25155)]
 - [2026] **An Open-Source Power Measurement Platform for System-Level Semiconductor Testing** [[paper](https://arxiv.org/abs/2608.05888)]
@@ -984,6 +1025,7 @@
 - [2026] **An Open-Source Platform for Industrial Collaboration on CO2-Impurity Studies** *World CCUS Conference 2026* [[paper](https://doi.org/10.3997/2214-4609.202622087)]
 - [2026] **MHub.ai: A Simple, Standardized, and Reproducible Platform for AI Models in Medical Imaging** [[paper](https://arxiv.org/abs/2601.10154)]
 - [2026] **Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot** [[paper](https://arxiv.org/abs/2601.02078)]
+- [2026] **An Open-Source Cognitive Automation Framework for Adaptive Data Capture and Cross-Platform Enterprise Syncing** [[paper](https://doi.org/10.2139/ssrn.7537268)]
 
 ##### 2025
 
@@ -1164,9 +1206,14 @@
 
 - [2011] **A FEATURE-BASED ANALYSIS OF OPEN SOURCE TOOLS FOR ENTERPRISE 2.0 - Open Source Tools for Team Collaboration in SMEs** *Proceedings of the International Conference on Knowledge Management and Information Sharing* [[paper](https://doi.org/10.5220/0003638400570066)]
 
+##### 2010
+
+- [2010] **Designing Open-Source OMIS Environment for Virtual Teams to Support Inter-Enterprise Collaboration** *Social, Managerial, and Organizational Dimensions of Enterprise Information Systems* [[paper](https://doi.org/10.4018/978-1-60566-856-7.ch014)]
+
 ##### 2007
 
 - [2007] **The Open Source Platform** *Open Source* [[paper](https://doi.org/10.1017/cbo9780511619526.004)]
+- [2007] **Improving the collaboration ability among SMEs by developing an open source based collaboration tool** *Enterprise Interoperability II* [[paper](https://doi.org/10.1007/978-1-84628-858-6_26)]
 
 ##### 2005
 
@@ -1434,6 +1481,7 @@
 
 ##### 2026
 
+- [2026] **Beyond Hash Matching: AI-Based Detection of Previously Unidentified CSAM and its Legal Implications in the EU** [[paper](https://arxiv.org/abs/2611.10028)]
 - [2026] **CYBERFORT: A Compliance-Chain Platform Operationalising the Cyber Resilience Act for SMEs** [[paper](https://arxiv.org/abs/2610.09918)]
 - [2026] **The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Multi-Framework GRC Self-Assessment** [[paper](https://arxiv.org/abs/2610.07866)]
 - [2026] **Correlation-Guided Fast Machine Unlearning via Hessian Analysis** [[paper](https://arxiv.org/abs/2609.12620)]
@@ -1761,6 +1809,7 @@
 - [2026] **From Tool to Social Actor: A Systematic Review of the Psychological Mechanisms Through Which Conversational AI Reshapes the Employee Experience.** *MED* [[paper](https://doi.org/10.3390/bs16091704)]
 - [2026] **Attitudinal openness to AI as supervisor or colleague/subordinate in Japan: the role of advanced digital technology familiarity.** *MED* [[paper](https://doi.org/10.3389/frai.2026.1920376)]
 - [2026] **Equal Provision, Unequal Benefit: Social Class and the Conversion of Employer-Provided Digital Training into Worker Wellbeing Across 27 European Countries.** *MED* [[paper](https://doi.org/10.3390/bs16101899)]
+- [2026] **Perceptions and utilization of digital health technologies among healthcare professionals in South Korea.** *MED* [[paper](https://doi.org/10.1093/ehjdh/ztag171)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3084,12 +3133,20 @@
 - [2025] **Balancing Turnover and Promotion Outcomes: Evidence on the Optimal Hybrid-Work Frequency** [[paper](https://arxiv.org/abs/2512.10328)]
 - [2025] **The Effects of Remote Working on Scientific Collaboration and Impact** [[paper](https://arxiv.org/abs/2511.18481)]
 - [2025] **Teaching Paper: Glossary of Key Digital Collaboration Terms – Foundations for Effective Remote and Hybrid Work** *NEYA Global Journal of Non-Profit Studies* [[paper](https://doi.org/10.64357/neya-gjnps-dgcltlenhtmpr-tp-04)]
+- [2025] **The Impact of Remote Work on Team Collaboration and Communication** [[paper](https://doi.org/10.2139/ssrn.5258200)]
+- [2025] **Remote and Hybrid Work and Productivity** [[paper](https://doi.org/10.2139/ssrn.5790202)]
 
 ##### 2024
 
 - [2024] **Introduction to Remote and
                         Hybrid Work** *Remote and Hybrid Work* [[paper](https://doi.org/10.1093/wentk/9780197684955.003.0002)]
 - [2024] **The Worker’s Experience of Remote and Hybrid Work** *Remote and Hybrid Work* [[paper](https://doi.org/10.1093/wentk/9780197684955.003.0004)]
+
+##### 2017
+
+- [2017] **Internet Based Collaboration Tools** *Remote Work and Collaboration* [[paper](https://doi.org/10.4018/978-1-5225-1918-8.ch006)]
+- [2017] **Fostering Social Innovation through E-Collaboration** *Remote Work and Collaboration* [[paper](https://doi.org/10.4018/978-1-5225-1918-8.ch003)]
+- [2017] **Exploring the Barriers to Electronic Collaboration** *Remote Work and Collaboration* [[paper](https://doi.org/10.4018/978-1-5225-1918-8.ch004)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3721,6 +3778,8 @@
 ##### 2026
 
 - [2026] **Digital Transformation for Older Workers** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003643043-18)]
+- [2026] **Traditional Workplace Surveillance** *The Political Economy of Workplace Surveillance* [[paper](https://doi.org/10.4324/9781003240679-4)]
+- [2026] **‘Datafied' Employees in the Traditional Workplace** *The Political Economy of Workplace Surveillance* [[paper](https://doi.org/10.4324/9781003240679-6)]
 - [2026] **From Digital Capabilities to Non Linear Growth: The Exponential SME Framework** [[paper](https://arxiv.org/abs/2610.01129)]
 - [2026] **Protest and Transformation Through Creative Art** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003628859-14)]
 - [2026] **How Do Data Collection Strategy and Data Quality Influence the Outcomes of Digital Technology Adoption?** [[paper](https://arxiv.org/abs/2609.12745)]
@@ -3818,6 +3877,33 @@
 
 ##### 2026
 
+- [2026] **AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL** [[paper](https://arxiv.org/abs/2611.13183)]
+- [2026] **MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks** [[paper](https://arxiv.org/abs/2611.01728)]
+- [2026] **Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across Enterprise-Style SOPs** [[paper](https://arxiv.org/abs/2611.12953)]
+- [2026] **PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles** [[paper](https://arxiv.org/abs/2611.14242)]
+- [2026] **Agentic Behavior Engineering: A Design-by-Contract Methodology for Specifying, Verifying, and Governing Enterprise AI Agents** [[paper](https://arxiv.org/abs/2611.05454)]
+- [2026] **BobFlow: Towards Human-Agent Collaborative Data Science Using Dataflows** [[paper](https://arxiv.org/abs/2611.05761)]
+- [2026] **Collaborative Search Meets Large Language Models: An Empirical Study** [[paper](https://arxiv.org/abs/2611.04619)]
+- [2026] **From Watching to Steering: Enabling Human-Coding Agent Collaboration through Execution Traces** [[paper](https://arxiv.org/abs/2611.04466)]
+- [2026] **MaRiO: Multi-agent Collaborative Reasoning via Shared Observations in MLLMs** [[paper](https://arxiv.org/abs/2611.10344)] [[project](https://omarftt.github.io/MaRiO-page/)]
+- [2026] **Where Should Models Run? A Collaborative Inference Framework for Embodied Intelligence in 6G** [[paper](https://arxiv.org/abs/2611.11023)]
+- [2026] **CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection** [[paper](https://arxiv.org/abs/2611.07853)]
+- [2026] **PACERec: Progressive Adaptation of LLM Item Embeddings with Collaborative Evidence for Recommendation** [[paper](https://arxiv.org/abs/2611.03068)]
+- [2026] **What Gets Hacked in a Collaborative Reward for LLM Recommenders: The Part That Does Not Depend on the User** [[paper](https://arxiv.org/abs/2611.07588)]
+- [2026] **COVE: A Task-Adaptive, Code-Based Ensemble for Proactive Verification of LLM Outputs** [[paper](https://arxiv.org/abs/2611.03111)]
+- [2026] **From Language to Country to Valence: A Multilingual Audit of Stereotype Bias Across LLMs** [[paper](https://arxiv.org/abs/2611.02585)]
+- [2026] **An Agentic Multi-Agent Framework for System Log Anomaly Detection** [[paper](https://arxiv.org/abs/2611.10612)]
+- [2026] **Controlled Knowledge Engineering for Taxonomy Induction with Tool-Grounded LLM Agents and Runtime-Adaptive Policies** [[paper](https://arxiv.org/abs/2611.13966)]
+- [2026] **SNAPRAG: Cost-Efficient Knowledge Extraction Attack on RAG Systems via Adversarial Perturbations** [[paper](https://arxiv.org/abs/2611.12241)]
+- [2026] **MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge HyperGraphs** [[paper](https://arxiv.org/abs/2611.10657)] [[code](https://github.com/LHRLAB/MMGraph-Agent)]
+- [2026] **CaRe-KT: Continuity-Aware Retrieval-Augmented Reasoning for Knowledge Tracing** [[paper](https://arxiv.org/abs/2611.03744)]
+- [2026] **AutoOntic: Automatic Ontology Induction from Text for Knowledge Graph Construction** [[paper](https://arxiv.org/abs/2611.15467)] [[code](https://github.com/screemix/AutoOntic)]
+- [2026] **ArcRAG: Agentic Compositional Retrieval over Knowledge Graphs** [[paper](https://arxiv.org/abs/2611.06481)]
+- [2026] **Decouple to Reuse: Fine-Grained Knowledge Augmentation for Time Series Foundation Models** [[paper](https://arxiv.org/abs/2611.05993)] [[code](https://github.com/yuppielqx/TSFM-Component-Token-Adapter)]
+- [2026] **Toward Agentic AI-Ready Workflows in Built Environment Organizations: Knowledge Structures and Interoperability Challenges** [[paper](https://arxiv.org/abs/2611.02286)]
+- [2026] **Reasoning over Non-Parametric Memory in Multilingual LLMs: A Cognitive-Based Analysis of Relational Knowledge** *COLM 2026* [[paper](https://arxiv.org/abs/2611.06715)] [[project](https://huggingface.co/spaces/QCRI/non-parametric-memory-relational-reasoning)]
+- [2026] **DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory** [[paper](https://arxiv.org/abs/2611.15729)]
+- [2026] **Chain of Physics: Supporting Fault Diagnosis with Engineering-Inspired Large Language Model Reasoning** [[paper](https://arxiv.org/abs/2611.14263)]
 - [2026] **Designing for Imperfect Prompts: A Simulation-Based Evaluation of an LLM-Based Enterprise Data Assistant Using Knowledge Graphs** [[paper](https://arxiv.org/abs/2610.23304)]
 - [2026] **Collaborative Learning and Reasoning over Model Slices** [[paper](https://arxiv.org/abs/2610.12927)]
 - [2026] **MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability** [[paper](https://arxiv.org/abs/2610.04672)] [[code](https://github.com/BUPT-GAMMA/MASBench)]
@@ -3876,6 +3962,10 @@
 - [2026] **RAGing Against Misogyny: Improving Implicit Misogyny Explanations** [[paper](https://arxiv.org/abs/2610.35094)]
 - [2026] **EpiLens: Lightweight RAG for Epidemiological Knowledge Acquisition** [[paper](https://arxiv.org/abs/2610.26730)]
 - [2026] **Incremental Retrieval-Augmented Generation for Human-in-the-Loop Decision Support** [[paper](https://arxiv.org/abs/2610.12666)]
+- [2026] **Evaluating Context Sensitivity of Collaboration Behavior in Multi Party Simulation Frameworks** [[paper](https://arxiv.org/abs/2611.00089)]
+- [2026] **Constraint Dependency Graph Retrieval for Compliance Detection on Long SKILL Documents** [[paper](https://arxiv.org/abs/2611.01042)]
+- [2026] **From Lookups to Lessons: Turning Retrieved Knowledge into Parametric Memory** [[paper](https://arxiv.org/abs/2611.00450)] [[code](https://github.com/SSRand/From-Lookups-to-Lessons)] [[project](https://huggingface.co/RandHan/ResMem-Mistral-7B-v0.3)]
+- [2026] **OntoAR-HAR: Ontology-Guided Agentic RAG with Personalized Memory for Human Activity Recognition** [[paper](https://arxiv.org/abs/2610.15292)]
 - [2026] **ERPBench: Evaluating LLM Agents for Enterprise Decision-Making Across Competitive Market Ecologies** [[paper](https://arxiv.org/abs/2609.04667)] [[code](https://github.com/GAIR-NLP/erp-bench)]
 - [2026] **Toward Sustainable AI Deployment: A Carbon-Aware Decision Framework for Enterprise Supply Chain Systems** [[paper](https://arxiv.org/abs/2609.14881)]
 - [2026] **FirmCORe: A Benchmark for Structured Reasoning about Inter-Firm Collaboration Opportunities** [[paper](https://arxiv.org/abs/2609.17128)]
@@ -3937,6 +4027,11 @@
 - [2026] **Parameters vs. Context: TRACE Fine-Tuning for Robust Retrieval-Augmented Generation** [[paper](https://arxiv.org/abs/2609.30337)] [[code](https://github.com/PHD-lanyu/TRACE)]
 - [2026] **Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation** [[paper](https://arxiv.org/abs/2609.38024)]
 - [2026] **Qlippy: A Retrieval-Augmented GenAI Assistant for Reproducible Quantum Workflows and Experiment Tracking** [[paper](https://arxiv.org/abs/2609.05039)]
+- [2026] **VIVID: Bringing Tool-Augmented Agents into Enterprises** [[paper](https://arxiv.org/abs/2611.09921)]
+- [2026] **Learning Reliable GUI Agents under Imperfect Priors** [[paper](https://arxiv.org/abs/2609.39547)]
+- [2026] **CLEAR: Cross-Source Evidence Adjudication for Large Language Models in Medicine** [[paper](https://arxiv.org/abs/2609.16301)]
+- [2026] **Beyond Retrieval Relevance: Scene-Grounded Risk Entailment for Vision-Language Driving** [[paper](https://arxiv.org/abs/2609.34145)]
+- [2026] **NE-R1: Enhancing Named Entity Recognition Model via Reinforcement Learning** [[paper](https://arxiv.org/abs/2609.02366)]
 - [2026] **W-RAG: Source-Aware Retrieval for Enterprise Document Generation from Heterogeneous Knowledge Bases** [[paper](https://arxiv.org/abs/2608.22081)]
 - [2026] **Evaluating LLM Trade-offs for Enterprise Automation: Lessons from Workflow Generation in a Production Enterprise Platform** [[paper](https://arxiv.org/abs/2608.03311)]
 - [2026] **Beyond Document Retrieval: Architectural Challenges When LLM Agents Query Structured Enterprise Data** [[paper](https://arxiv.org/abs/2608.19235)]
@@ -4161,6 +4256,8 @@
 - [2025] **Artificial Intelligence (AI) and Its Impact on the Labour Market and the Workplace: A Human Resources and Workplace Health Perspective** *Business guides on the go* [[paper](https://doi.org/10.1007/978-3-031-92174-2_7)]
 - [2025] **AI Based Behavioural Analytics Model for Workplace Performance Evaluations** *World Conference on Communication & Computing (WCONF)* [[paper](https://doi.org/10.1109/wconf64849.2025.11233271)]
 - [2025] **Responsible AI for Inclusive and Sustainable Workplace Communication: Detection of Misogynistic Language in Business Discourse** *International Scientific Conference ERAZ.  Knowledge Based Sustainable Development* [[paper](https://doi.org/10.31410/eraz.s.p.2025.11)]
+- [2025] **AI and employee wellbeing in the workplace: An empirical study** *Journal of Business Research* [[paper](https://doi.org/10.1016/j.jbusres.2025.115584)]
+- [2025] **Not All Jokes Land: Evaluating Large Language Models Understanding of Workplace Humor** [[paper](https://arxiv.org/abs/2506.01819)]
 
 ##### 2024
 
@@ -4271,6 +4368,14 @@
 
 ##### 2026
 
+- [2026] **Optimal Byzantine-resilient Federated Learning with User-level Differential Privacy** [[paper](https://arxiv.org/abs/2611.10898)]
+- [2026] **Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff** [[paper](https://arxiv.org/abs/2611.16065)]
+- [2026] **Privacy-Preserving ECG-HRV Emotion Classification for Mood Swing Detection using Federated Learning on Constrained Edge Devices** [[paper](https://arxiv.org/abs/2611.01853)]
+- [2026] **A Novel Federated Learning Framework for Defending Against Gradient Inversion Attacks** [[paper](https://arxiv.org/abs/2611.02412)] [[code](https://github.com/Pengxin-Guo/HyperFL)]
+- [2026] **An Asynchronous Federated Learning Platform for Lung Adenocarcinoma Grading via Foundation Models and Structural Pruning** [[paper](https://arxiv.org/abs/2611.14590)]
+- [2026] **Efficient Knowledge Transfer in Federated Bayesian Optimization through Neural Network Surrogates** [[paper](https://arxiv.org/abs/2611.15707)]
+- [2026] **GTAFL: Addressing Test-Agnostic Long-Tailed Federated Learning in Medical Image** [[paper](https://arxiv.org/abs/2611.08021)] [[code](https://github.com/cgy-lavine/GTAFL)]
+- [2026] **Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank Adapted Vision Transformers** [[paper](https://arxiv.org/abs/2611.09652)]
 - [2026] **Combining Homomorphic Encryption and Differential Privacy in Federated Learning for Model Inspection and Availability** [[paper](https://arxiv.org/abs/2610.01650)]
 - [2026] **Privacy-Preserving Personalized Federated Learning (PPP-FL) for Medical Imaging** [[paper](https://arxiv.org/abs/2610.27470)]
 - [2026] **Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging** [[paper](https://arxiv.org/abs/2610.36379)]

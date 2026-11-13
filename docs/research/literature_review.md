@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-04  
-**Corpus:** 3,555 papers across 19 categories
+**Generated:** 2026-11-13  
+**Corpus:** 3,648 papers across 19 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Language Models | 430 |
-| 2 | Employee Well-being | 384 |
-| 3 | Open Source | 370 |
-| 4 | Adoption & Change | 263 |
-| 5 | Interoperability & Standards | 254 |
+| 1 | AI & Language Models | 468 |
+| 2 | Open Source | 396 |
+| 3 | Employee Well-being | 384 |
+| 4 | Adoption & Change | 264 |
+| 5 | Interoperability & Standards | 256 |
 | 6 | Surveys & Reviews | 253 |
 | 7 | Methods | 232 |
 | 8 | Evaluation & Case Studies | 210 |
 
-**Time span:** 2003–2026 (median year 2019)
-**Dominant aspects:** Theory (1630), Application (874), Methods (566)
+**Time span:** 2003–2026 (median year 2018)
+**Dominant aspects:** Theory (1637), Application (950), Methods (574)
 
 ---
 
@@ -29,18 +29,18 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Hybrid Work | 189 | 186 | 1 | +18500% | 98% | 15.5 |
-| Digital Transformation | 158 | 150 | 1 | +14900% | 95% | 12.5 |
-| Ai Llm | 430 | 422 | 4 | +10450% | 98% | 35.2 |
+| Digital Transformation | 160 | 152 | 1 | +15100% | 95% | 12.7 |
+| Ai Llm | 468 | 458 | 6 | +7533% | 98% | 38.2 |
+| Hybrid Work | 194 | 186 | 3 | +6100% | 96% | 15.5 |
 | Collaboration | 83 | 77 | 5 | +1440% | 93% | 6.4 |
-| Data Sovereignty | 65 | 46 | 4 | +1050% | 71% | 3.8 |
-| Digital Workplace | 27 | 7 | 2 | +250% | 26% | 0.6 |
-| Open Source | 370 | 225 | 72 | +212% | 61% | 18.8 |
-| Interoperability | 254 | 160 | 68 | +135% | 63% | 13.3 |
-| Security Compliance | 48 | 27 | 13 | +108% | 56% | 2.2 |
-| Adoption Change | 263 | 263 | 0 | — | 100% | 21.9 |
+| Data Sovereignty | 70 | 50 | 4 | +1150% | 71% | 4.2 |
+| Open Source | 396 | 249 | 72 | +246% | 63% | 20.8 |
+| Interoperability | 256 | 162 | 68 | +138% | 63% | 13.5 |
+| Security Compliance | 49 | 28 | 13 | +115% | 57% | 2.3 |
+| Digital Workplace | 32 | 8 | 4 | +100% | 25% | 0.7 |
+| Adoption Change | 264 | 264 | 0 | — | 100% | 22.0 |
 | Employee Wellbeing | 384 | 384 | 0 | — | 100% | 32.0 |
-| Federated Privacy | 184 | 184 | 0 | — | 100% | 15.3 |
+| Federated Privacy | 192 | 192 | 0 | — | 100% | 16.0 |
 
 ---
 
@@ -64,13 +64,25 @@
 
 ### AI & Language Models (`ai-llm`)
 
-**Corpus size:** 430 papers
+**Corpus size:** 468 papers
 
 **Recent papers:**
 
-- [2026-10] Designing for Imperfect Prompts: A Simulation-Based Evaluation of an LLM-Based Enterprise Data  — https://arxiv.org/abs/2610.23304
-- [2026-10] Collaborative Learning and Reasoning over Model Slices — https://arxiv.org/abs/2610.12927
-- [2026-10] MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability — https://arxiv.org/abs/2610.04672
+- [2026-11] AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL — https://arxiv.org/abs/2611.13183
+- [2026-11] MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks — https://arxiv.org/abs/2611.01728
+- [2026-11] Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across Enterprise-Style SOP — https://arxiv.org/abs/2611.12953
+
+---
+
+### Open Source (`open-source`)
+
+**Corpus size:** 396 papers
+
+**Recent papers:**
+
+- [2026-11] SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Softw — https://arxiv.org/abs/2611.15443
+- [2026-11] TripleGrader: A Web-Based Platform Supporting Collaborative Triple Annotation with Quality Grad — https://arxiv.org/abs/2611.10317
+- [2026-11] Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural Robotics Research a — https://arxiv.org/abs/2611.10235
 
 ---
 
@@ -86,21 +98,9 @@
 
 ---
 
-### Open Source (`open-source`)
-
-**Corpus size:** 370 papers
-
-**Recent papers:**
-
-- [2026-10] ParaTaxe: a Suite of Tools for Processing and Publishing Multi-parallel Corpora — https://arxiv.org/abs/2610.32796
-- [2026-10] PyPottery: an AI-powered end-to-end suite for pottery processing and publication — https://arxiv.org/abs/2610.02072
-- [2026-10] TestSuiteBench: Coding Agents Struggle to Generate Strong Test Suites from Specifications — https://arxiv.org/abs/2610.13065
-
----
-
 ### Adoption & Change (`adoption-change`)
 
-**Corpus size:** 263 papers
+**Corpus size:** 264 papers
 
 **Recent papers:**
 
@@ -112,13 +112,13 @@
 
 ### Interoperability & Standards (`interoperability`)
 
-**Corpus size:** 254 papers
+**Corpus size:** 256 papers
 
 **Recent papers:**
 
+- [2026-11] Semantic Interoperability in Federated Digital Twin Systems: A Systematic Review Through the Le — https://arxiv.org/abs/2611.02125
+- [2026-11] Testing Conversation Preservation Across LLM APIs: A Rule-Based Oracle for Detecting Silent Inf — https://arxiv.org/abs/2611.15543
 - [2026-10] Towards End-to-End Privacy-Preserving AI for Real-Time ECG Monitoring — https://arxiv.org/abs/2610.25094
-- [2026-10] Polarized Scheme: duality of computation, delimited control, and continuation-passing macro Int — https://arxiv.org/abs/2610.26266
-- [2026-10] Consumer empowerment: need, definition, quantification, outcomes and challenges — https://arxiv.org/abs/2610.04877
 
 ---
 
@@ -172,7 +172,7 @@
 
 ### Hybrid & Remote Work (`hybrid-work`)
 
-**Corpus size:** 189 papers
+**Corpus size:** 194 papers
 
 **Recent papers:**
 
@@ -184,19 +184,19 @@
 
 ### Federated & Privacy-Preserving (`federated-privacy`)
 
-**Corpus size:** 184 papers
+**Corpus size:** 192 papers
 
 **Recent papers:**
 
-- [2026-10] Combining Homomorphic Encryption and Differential Privacy in Federated Learning for Model Inspe — https://arxiv.org/abs/2610.01650
-- [2026-10] Privacy-Preserving Personalized Federated Learning (PPP-FL) for Medical Imaging — https://arxiv.org/abs/2610.27470
-- [2026-10] Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Ima — https://arxiv.org/abs/2610.36379
+- [2026-11] Optimal Byzantine-resilient Federated Learning with User-level Differential Privacy — https://arxiv.org/abs/2611.10898
+- [2026-11] Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff — https://arxiv.org/abs/2611.16065
+- [2026-11] Privacy-Preserving ECG-HRV Emotion Classification for Mood Swing Detection using Federated Lear — https://arxiv.org/abs/2611.01853
 
 ---
 
 ### Digital Transformation (`digital-transformation`)
 
-**Corpus size:** 158 papers
+**Corpus size:** 160 papers
 
 **Recent papers:**
 
@@ -232,25 +232,25 @@
 
 ### Data Sovereignty (`data-sovereignty`)
 
-**Corpus size:** 65 papers
+**Corpus size:** 70 papers
 
 **Recent papers:**
 
+- [2026-11] Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks — https://arxiv.org/abs/2611.14272
 - [2026-10] Towards a Cloud Fog Edge System for Smart Building — https://arxiv.org/abs/2610.01647
 - [2026-10] FLAI Protocol: Decentralized Federated Learning with On-Chain Rewards and sPEG-Based Contributi — https://arxiv.org/abs/2610.17546
-- [2026-10] Governed Sovereign RAG for Public Administration: Tripartite Epistemic Routing, Facet-Guided Cl — https://arxiv.org/abs/2610.36561
 
 ---
 
 ### Security & Compliance (`security-compliance`)
 
-**Corpus size:** 48 papers
+**Corpus size:** 49 papers
 
 **Recent papers:**
 
+- [2026-11] Beyond Hash Matching: AI-Based Detection of Previously Unidentified CSAM and its Legal Implicat — https://arxiv.org/abs/2611.10028
 - [2026-10] CYBERFORT: A Compliance-Chain Platform Operationalising the Cyber Resilience Act for SMEs — https://arxiv.org/abs/2610.09918
 - [2026-10] The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Mu — https://arxiv.org/abs/2610.07866
-- [2026-10] Cohort Profile Update: COVIDMENT: COVID-19 cohorts on mental health across six nations — https://doi.org/10.1093/ije/dyag233
 
 ---
 
@@ -268,7 +268,7 @@
 
 ### Digital Workplace (`digital-workplace`)
 
-**Corpus size:** 27 papers
+**Corpus size:** 32 papers
 
 **Recent papers:**
 
