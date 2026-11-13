@@ -1,0 +1,752 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.3cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{natbib}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small Digital Sovereign Workplace for Universities}
+\lhead{\small Weiß}
+\cfoot{\thepage}
+
+\title{\textbf{Towards a Digital Sovereign Workplace for Universities:\\
+A Socio-Technical Transition Framework}}
+\author{Tobias Weiß\\
+\small Digital Sovereign Workplace Research Corpus\\
+\small \url{https://github.com/tobias-weiss-ai-xr/digital-sovereign-workplace-research}}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Universities are among the most data-intensive and collaboration-dependent
+organisations in society, yet their digital infrastructure is overwhelmingly
+hosted on proprietary, extra-territorial cloud platforms. This paper argues
+that the Digital Sovereign Workplace (DSW) is not a technology deployment
+but a \emph{socio-technical transition}---a reconfiguration of the
+relationship between an institution and its digital infrastructure.
+Drawing on a corpus of 3,555 papers spanning digital sovereignty,
+open-source platforms, federated privacy, AI augmentation, and public-sector
+adoption, we develop the \emph{Sovereign Workplace Transition Framework}
+(SWTF), which integrates socio-technical systems theory, institutional
+theory, technology affordance theory, and a power/equity lens into a single
+analytical structure. The framework treats technology as necessary but not
+sufficient: the transition requires institutional change, power
+redistribution, and value re-articulation. We map the distinct and sometimes
+conflicting needs of twelve university stakeholder groups through the
+framework's six sovereignty dimensions and six capability requirements,
+propose a five-layer technology stack separated into available-now,
+emerging, and research-stage components, and outline a five-phase migration
+model with SMART success criteria, rollback scenarios, and adaptive
+governance. The paper engages with counter-evidence, identifies the
+sovereignty--capability tension as the central challenge, and proposes
+governance mechanisms including a university consortium model. A normative
+guard against techno-solutionism, equity as a design principle (not an
+add-on), and explicit attention to power dynamics are built into the
+framework rather than treated as afterthoughts. Limitations include the
+absence of primary stakeholder research, the illustrative nature of cost
+estimates, and corpus quality issues.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords:} digital sovereignty, sovereign workplace,
+universities, higher education, socio-technical transition, open source,
+federated identity, stakeholder analysis, migration path, governance,
+equity, institutional theory, techno-solutionism, CARE principles.
+
+\section{Introduction}
+
+\subsection{Problem statement}
+
+Over the past decade, higher-education institutions have migrated email,
+file storage, document editing, video conferencing, learning management,
+and research collaboration onto a small number of proprietary cloud
+providers---predominantly Microsoft 365 and Google Workspace. These
+platforms offer genuine capability advantages: seamless collaboration,
+ubiquitous access, AI-powered assistance, and low operational burden. But
+they create structural dependency conflicting with core university values:
+academic freedom, data sovereignty, institutional autonomy, and the public
+mission of research and teaching.
+
+The Digital Sovereign Workplace (DSW) proposes an alternative: a digital
+work environment where the institution retains control over its data,
+infrastructure, and software stack while delivering the collaboration,
+productivity, and AI capabilities modern academic work demands. This is
+not a retreat from digitalisation but a re-architecting---replacing
+dependency with autonomy, opacity with auditability, and data extraction
+with stewardship.
+
+\subsection{Why universities are a special case}
+
+Universities are not just another enterprise. Their digital-sovereignty
+challenge is distinctive:
+
+\begin{itemize}[leftmargin=1.5em]
+\item \textbf{Research data sensitivity.} Research data is often legally
+restricted (GDPR special-category data, clinical trials, proprietary
+industry data, classified defence research). Hosting on extra-territorial
+platforms creates jurisdictional risk. Not all research data requires
+sovereign infrastructure---much is already public---so the need is
+proportional to sensitivity.
+\item \textbf{Academic freedom.} Universities have statutory obligations
+to protect academic freedom. When communication and storage are mediated
+by a single proprietary platform, the institution's ability to guarantee
+confidentiality and resist external pressure is compromised.
+\item \textbf{Open science mission.} Publicly funded institutions whose
+mission includes knowledge sharing. Open-source platforms align with
+this mission through transparency and absence of vendor lock-in.
+\item \textbf{Multi-institutional collaboration.} Academic work crosses
+institutional and national boundaries. Sovereign workplaces must
+interoperate, not become islands.
+\item \textbf{Resource constraints.} IT budgets are small relative to
+needs; bundled, low-operational-burden solutions are required.
+\end{itemize}
+
+\subsection{The sovereignty--capability tension}
+
+The central tension is between \emph{sovereignty} (control) and
+\emph{capability} (features/usability). Microsoft 365 and Google
+Workspace score high on capability (collaboration, AI, mobile access,
+reliability) but low on sovereignty (data location, vendor lock-in,
+opacity). Sovereign alternatives score high on sovereignty (open source,
+self-hosted, auditable) but historically lower on capability (fragmented,
+less polished, smaller ecosystem). The DSW thesis is that this gap is
+narrowing (openDesk, Nextcloud, Collabora) but has not closed. This
+tension is not merely technical; it is institutional, economic, and
+political.
+
+\subsection{Research questions}
+
+\begin{enumerate}[leftmargin=1.5em]
+\item What are the distinct digital-workplace needs of university
+stakeholders, and how do they conflict?
+\item What technology stack can deliver sovereign capabilities
+comparable to proprietary platforms?
+\item What migration path balances speed, risk, and organisational
+capacity?
+\item What governance structures sustain a sovereign workplace over
+time?
+\item Under what conditions does the sovereignty--capability trade-off
+favour migration?
+\item Is the DSW problem fundamentally technological, or does
+technology obscure deeper institutional and political dimensions?
+\end{enumerate}
+
+\subsection{Method and limitations}
+
+\textbf{Method.} Literature synthesis over a frozen corpus of 3,555
+papers across 19 categories. Papers were discovered via taxonomy-aware
+arXiv/OpenAlex queries and classified into the corpus taxonomy. Insights
+are grounded in title/abstract analysis. No primary data collection was
+performed.
+
+\textbf{Limitations.} Corpus quality is uneven (auto-ingestion includes
+off-topic and low-quality papers; counts are indicative). No primary
+stakeholder research was conducted. Cost estimates are illustrative
+frameworks, not empirical TCO studies. The corpus is heavily skewed to
+2025--2026 (85\% of papers), reflecting recent ingestion bias. Author and
+venue metadata is sparse.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lr}
+\toprule
+Corpus stream & Papers \\
+\midrule
+AI \& Language Models & 430 \\
+Employee Well-being & 384 \\
+Open Source & 370 \\
+Adoption \& Change & 263 \\
+Interoperability \& Standards & 254 \\
+Surveys \& Reviews & 253 \\
+Methods & 232 \\
+Evaluation \& Case Studies & 210 \\
+Tooling \& Platforms & 199 \\
+Hybrid \& Remote Work & 189 \\
+Federated \& Privacy-Preserving & 184 \\
+Digital Transformation & 158 \\
+Public Sector \& Education & 157 \\
+Collaboration \& Productivity & 83 \\
+Data Sovereignty & 65 \\
+Security \& Compliance & 48 \\
+Identity \& Access & 41 \\
+Digital Workplace & 27 \\
+SME Adoption & 8 \\
+\midrule
+\textbf{Total} & \textbf{3555} \\
+\bottomrule
+\end{tabular}
+\caption{Corpus streams (frozen snapshot 2026-11-02).}
+\end{table}
+
+\section{The Sovereign Workplace Transition Framework (SWTF)}
+
+\subsection{Why a unified framework is needed}
+
+The DSW literature is fragmented across disciplines: information systems
+focuses on architecture and governance; computer science on protocols and
+security; law on GDPR and procurement; economics on cost and market
+failure; organisational behaviour on change management. Each discipline
+uses different concepts, assumptions, and evaluation criteria. Without a
+unifying framework, the DSW thesis appears as a collection of
+disconnected claims rather than a coherent transition model. Moreover,
+the techno-solutionism critique requires a framework that can question
+whether the problem is technological at all.
+
+\subsection{Theoretical foundations}
+
+The SWTF integrates four theoretical traditions:
+
+\begin{enumerate}[leftmargin=1.5em]
+\item \textbf{Socio-Technical Systems Theory (STST).} Originating in the
+Tavistock Institute's work on coal mining and formalised by Cherns (1976)
+and Bostrom \& Heinen (1977), STST holds that organisations are joint
+optimisations of social and technical systems \cite{Trist1951,Cherns1976,Bostrom1977}.
+For DSW, this means the sovereign workplace is not a software product but a
+configuration of technology, people, processes, and culture; sovereignty and
+capability must be optimised together, not traded off.
+
+\item \textbf{Institutional Theory.} DiMaggio \& Powell \cite{DiMaggio1983} and Scott \cite{Scott2014} explain how
+institutions adopt, legitimise, and sustain practices
+through coercive, mimetic, and normative isomorphism. For DSW, this
+explains why universities adopt proprietary platforms (mimetic
+isomorphism: ``everyone else uses Microsoft'') and why DSW may fail even
+if technically superior: institutional legitimacy, not technical merit,
+drives adoption.
+
+\item \textbf{Technology Affordance Theory.} Gibson \cite{Gibson1979} and Norman \cite{Norman1988} introduced
+affordances as action possibilities; Leonardi \cite{Leonardi2011} and
+Faraj \& Azad \cite{Faraj2012} extended this to digital technology,
+emphasising that affordances are relational. For DSW, sovereignty is not
+a property of a platform but a relationship between the institution and
+its infrastructure.
+
+\item \textbf{Power and Equity Lens.} Feminist STS \cite{Haraway1988,Wajcman2004}, disability studies
+\cite{Shakespeare2014}, and indigenous data sovereignty (CARE principles,
+\cite{Carroll2020}) reveal that technology is never neutral: it encodes power relations, privileges
+certain users, and marginalises others. Equity is a design principle, not
+an afterthought.
+\end{enumerate}
+
+\subsection{Constructs, levels, and cross-cutting principles}
+
+The framework has three analytical constructs.
+
+\textbf{Construct 1: Sovereignty Dimensions (6).} What the institution
+seeks to control:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{clp{6.2cm}}
+\toprule
+\# & Dimension & Definition \\
+\midrule
+S1 & Data sovereignty & Control over where data is stored, who can access it, jurisdiction \\
+S2 & Software sovereignty & Ability to inspect, modify, redistribute the software \\
+S3 & Infrastructure sovereignty & Control over the hosting environment \\
+S4 & Identity sovereignty & Control over authentication, authorisation, identity data \\
+S5 & AI sovereignty & Control over AI models, training data, inference pipelines \\
+S6 & Governance sovereignty & Institutional control over platform decisions and roadmap \\
+\bottomrule
+\end{tabular}
+\caption{Sovereignty dimensions of the SWTF.}
+\end{table}
+
+\textbf{Construct 2: Capability Requirements (6).} What the workplace must
+deliver:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{clp{6.2cm}}
+\toprule
+\# & Requirement & Proprietary benchmark \\
+\midrule
+C1 & Collaboration & Microsoft 365, Google Workspace \\
+C2 & Productivity & Office suite, Gmail \\
+C3 & Security \& compliance & Enterprise security suites \\
+C4 & Interoperability & Standards-based APIs \\
+C5 & Usability & Consumer-grade UX \\
+C6 & Cost-efficiency & Subscription pricing \\
+\bottomrule
+\end{tabular}
+\caption{Capability requirements of the SWTF.}
+\end{table}
+
+\textbf{Construct 3: Analytical Levels (4).} Micro (individual users),
+meso (organisational units and governance), macro (sector, national, and
+international policy), and temporal (transition phases, path
+dependencies, feedback loops).
+
+\textbf{Disciplinary perspectives integrated.} Rather than treating
+disciplines as separate sections, the SWTF integrates them as analytical
+lenses applied through the framework's constructs:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lp{4.6cm}p{4.6cm}}
+\toprule
+Discipline & Primary construct & Lens applied \\
+\midrule
+Information Systems & Socio-technical configuration & Joint optimisation of IT and organisation \\
+Computer Science & Sovereignty dimensions (S1--S6) & Technical feasibility and security \\
+Law & Institutional embeddedness (macro) & Regulatory compliance and rights \\
+Economics & Capability (C6) + institutional & Cost, market failure, incentives \\
+Organisational Behaviour & Socio-technical (social) & Change, culture, resistance \\
+Higher Education Policy & Institutional embeddedness (sector) & Open science, teaching, assessment \\
+Security Engineering & Sovereignty (S1, S3, S4) & Threat model, architecture \\
+HCI/UX & Capability (C5) & Usability, accessibility, onboarding \\
+Public Policy & Institutional embeddedness (macro) & Policy instruments, international \\
+Philosophy of Technology & Techno-solutionism guard & Normative critique \\
+Disability/Feminist/Indigenous & Equity by design & Differential impact \\
+\bottomrule
+\end{tabular}
+\caption{Disciplinary perspectives integrated as SWTF lenses.}
+\end{table}
+
+\textbf{Cross-cutting principles.} (1) \emph{Equity by design}:
+accessibility, gender, indigenous, and digital-divide considerations are
+design principles evaluated for differential impact across user groups.
+(2) \emph{Techno-solutionism guard}: before proposing a technical
+solution, ask whether the problem is technological, whether
+institutional/cultural/political change could address it, and what new
+problems the technology creates. (3) \emph{Adaptive governance}:
+transitions are not linear; feedback loops, rollback triggers, and
+learning mechanisms are built in.
+
+\subsection{Techno-solutionism guard (operationalised)}
+
+Morozov \cite{Morozov2013} and Feenberg \cite{Feenberg2010} warn that framing institutional
+problems as technology problems obscures their social, political, and
+economic dimensions. The SWTF applies a three-question guard to every
+DSW proposal: (1) \emph{Problem diagnosis}---is the problem
+technological, or about power, culture, resources, or governance? (2)
+\emph{Solution proportionality}---does the technology solve the
+diagnosed problem, or create distracting new capabilities? (3)
+\emph{Relocation test}---does the solution relocate control (e.g., from
+Microsoft to institutional IT) without changing the underlying power
+structure? If so, it may be ``sovereignty theatre.'' The DSW is partly
+a genuine technology problem (data location, vendor lock-in, opacity)
+and partly an institutional one (procurement, IT governance, resource
+allocation, cultural dependency on consumer-grade UX). The framework
+flags where institutional change is prerequisite.
+
+\subsection{Equity as a design principle}
+
+Equity is a lens applied to every dimension, not a section. The
+framework incorporates: (a) \emph{Accessibility (disability studies)}:
+WCAG 2.2 AA is a minimum, not a target; sovereign platforms must be
+evaluated for screen-reader compatibility, keyboard navigation,
+cognitive load, and alternative input methods---if less accessible than
+the proprietary counterpart, migration reduces equity. (b)
+\emph{Gender and intersectionality (feminist studies)}: platform design
+encodes gendered assumptions (always-on collaboration norms,
+surveillance of ``productivity''); DSW must be evaluated for
+differential impact on caregivers, part-time staff, and marginalised
+groups. (c) \emph{Indigenous data sovereignty (CARE principles)}: for
+universities with indigenous research partnerships, data sovereignty
+extends to community control; the DSW must support CARE (Collective
+benefit, Authority to control, Responsibility, Ethics) alongside FAIR.
+(d) \emph{Digital divide}: not all users have equal connectivity,
+devices, or digital literacy; sovereign platforms assuming high
+bandwidth or technical sophistication may exclude. An equity audit
+checklist (accessibility, inclusion, gender, intersectionality,
+indigenous, digital divide, language) gates every DSW decision; results
+are public within the governance structure.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llp{5.0cm}}
+\toprule
+Dimension & Question & Pass criteria \\
+\midrule
+Accessibility & Does this pass WCAG 2.2 AA? & Yes, with manual verification \\
+Inclusion & Were disabled users involved in design? & Yes, as co-designers \\
+Gender & Has a gender impact assessment been conducted? & Yes, with mitigation \\
+Intersectionality & Has an intersectional analysis been conducted? & Yes, compounded barriers addressed \\
+Indigenous & Does this respect CARE principles? & Yes, or not applicable \\
+Digital divide & Does this work for low-connectivity, low-spec users? & Yes, with offline capability \\
+Language & Available in all required languages? & Yes, official + English \\
+\bottomrule
+\end{tabular}
+\caption{Equity audit checklist gating every DSW decision.}
+\end{table}
+
+\subsection{Normative framework: the good digital university}
+
+The SWTF is not only analytical but normative: it implies a conception of
+the ``good digital university.'' Five commitments follow from the
+framework's constructs and principles:
+
+\begin{enumerate}[leftmargin=1.5em]
+\item \textbf{Sovereignty as autonomy, not isolation.} The institution
+retains control over data, infrastructure, and software, but exercises
+that control to enable collaboration across institutions rather than to
+build walls.
+\item \textbf{Capability as public good.} Collaboration, productivity,
+and usability are not proprietary features to be purchased but shared
+capabilities to be sustained collectively.
+\item \textbf{Equity as constitutive.} Accessibility, gender,
+indigenous, and digital-divide considerations are not compliance
+checklists but constitutive of what counts as a legitimate digital
+workplace.
+\item \textbf{Transparency over opacity.} Auditability, open standards,
+and community governance replace vendor opacity and lock-in.
+\item \textbf{Adaptive humility.} The institution treats the transition
+as an ongoing experiment with feedback, rollback, and learning, rather
+than a one-off procurement.
+\end{enumerate}
+
+These commitments are operationalised through the techno-solutionism guard
+and the equity audit: a DSW proposal that advances institutional control
+while eroding accessibility or democratic governance fails the normative
+test even if it scores well on sovereignty dimensions.
+
+\section{Stakeholder Landscape}
+
+Twelve university stakeholder groups, analysed through the framework's
+sovereignty dimensions and capability requirements.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lp{2.6cm}p{5.6cm}}
+\toprule
+Stakeholder & Primary (S,C) & Key need / conflict \\
+\midrule
+Leadership & S6, C6 & Strategic control, cost, risk; may over/underestimate migration risk \\
+IT / CIO & S1--S6, C3, C6 & Operational feasibility, security, staffing; resists migration due to skill gaps \\
+Faculty / researchers & S1, S5, C1, C2 & Collaboration, AI, data control; resist if productivity drops \\
+Students & C1, C2, C5 & Familiar tools, mobile, accessibility; accessibility gaps hurt disabled students \\
+Admin staff & C2, C3, C6 & Reliable email, compliance; risk-averse, change-resistant \\
+DPO / legal & S1, S3, S6 & GDPR compliance, audit trails; may demand infeasible sovereignty \\
+External partners & C4, S1 & Cross-institution collaboration; sovereign islands defeat the purpose \\
+Libraries & S1, S4, C4 & Repository integration, preservation; conflicts with migration timelines \\
+HPC centres & S1, S3, S5 & Storage, GPU, pipelines; may complement or conflict with DSW \\
+Procurement / finance & C6, S6 & Transparent pricing, tendering, exit strategies \\
+Student unions & S6, equity & Democratic oversight, data rights \\
+International partners & C4, S1 & Cross-border flows; sovereignty may impede collaboration \\
+\bottomrule
+\end{tabular}
+\caption{University stakeholder groups mapped to SWTF dimensions.}
+\end{table}
+
+\textbf{Power dynamics.} The SWTF's power/equity lens reveals DSW as
+redistribution of power: from vendors to institutions (but concentrating
+power in institutional IT, which may be no more accountable); from
+central IT to departments (risking fragmented governance); from staff to
+students (data rights may strengthen or weaken); and from Global North to
+Global South (European sovereign platforms may not serve Global South
+institutions without adaptation). Explicit power analysis is required at
+each phase, not just technical assessment.
+
+\section{Technology Stack (Three-Tier Classification)}
+
+Each component is rated on sovereignty (S1--S6) and capability (C1--C6).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llp{3.0cm}p{2.4cm}p{1.6cm}}
+\toprule
+Component & Function & Sovereignty & Capability & Maturity \\
+\midrule
+Nextcloud & File storage, sync & S1, S2, S3 & C1, C2 & High \\
+Collabora / OnlyOffice & Document editing & S1, S2 & C2 & High \\
+Keycloak & Identity \& access & S4 & C3 & High \\
+Jitsi / BigBlueButton & Video conferencing & S1, S2, S3 & C1 & Med-High \\
+Matrix / Element & Messaging & S1, S2 & C1 & Medium \\
+openDesk & Integrated suite & S1--S6 & C1--C6 & Medium \\
+\midrule
+Sovereign RAG / LLM & AI assistance & S5 & C2, C1 & Low-Med \\
+Federated learning & Privacy-preserving ML & S1, S5 & C3 & Low-Med \\
+Gaia-X data spaces & Cross-institution sharing & S1, S4, S6 & C4 & Low \\
+OIDC (eduGAIN) & Cross-institution identity & S4 & C4 & Medium \\
+\midrule
+Homomorphic encryption & Privacy-preserving compute & S1 & C3 & Research \\
+Differential privacy & Anonymisation & S1 & C3 & Research \\
+Decentralised identity (DID) & Self-sovereign identity & S4 & C4 & Research \\
+Confidential computing & Trusted execution & S3 & C3 & Research \\
+\bottomrule
+\end{tabular}
+\caption{Technology stack: Tier 1 (available now), Tier 2 (emerging), Tier 3 (research stage).}
+\end{table}
+
+\textbf{Critical gaps.} (1) \emph{Email}: no mature sovereign email
+solution exists---the single biggest capability gap. (2) \emph{Mobile
+experience}: sovereign platforms lag in mobile UX. (3) \emph{AI
+integration}: sovereign AI is 2--3 years behind proprietary (Copilot,
+Gemini). (4) \emph{Accessibility tooling}: screen-reader support and
+cognitive accessibility are underdeveloped in open source. (5)
+\emph{Offline capability}: many sovereign tools require connectivity.
+
+\section{Migration Path: Five Phases}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lp{3.0cm}p{5.4cm}}
+\toprule
+Phase & Objective & SMART criteria (selected) \\
+\midrule
+1. Assess (1--6 mo) & Understand current state & 100\% tool inventory; 80\% data classified; $\ge$60\% survey response \\
+2. Pilot (7--12 mo) & Limited-scope deployment & $\ge$80\% satisfaction; zero critical incidents; $<$5\% ticket increase \\
+3. Federate (13--24 mo) & Cross-institution connection & $\ge$3 institutions; federated identity $\ge$90\% \\
+4. Scale (25--48 mo) & Institution-wide rollout & 100\% units migrated; licences reduced $\ge$80\%; satisfaction $\ge$75\% \\
+5. Sustain (ongoing) & Maintain and evolve & Annual audit (zero critical); $\ge$5 upstream contributions/yr \\
+\bottomrule
+\end{tabular}
+\caption{Five-phase migration model with SMART criteria.}
+\end{table}
+
+\textbf{Phase activities.} Phase 1 inventories digital tools and data,
+classifies data, surveys stakeholder needs, establishes a cost baseline,
+and assesses risk. Phase 2 deploys Nextcloud + Collabora and Keycloak
+SSO in one department, evaluating UX and reliability. Phase 3 joins the
+eduGAIN federation, deploys OIDC, establishes data-sharing agreements,
+and pilots cross-institution collaboration. Phase 4 migrates all units,
+decommissions proprietary tools, establishes support structures, and
+trains staff. Phase 5 sustains via continuous improvement, upstream
+contributions, consortium participation, and regular security audits.
+
+Each phase has rollback triggers (e.g., revert pilot within two weeks if
+satisfaction $<$60\% or critical incidents occur) and a techno-solutionism
+guard check. The timeline assumes institutional readiness, funding, and
+political support; universities with limited IT capacity may need
+2--3$\times$ longer. The model is reframed through the SWTF as an
+\emph{adaptive transition}: feedback loops reshape later phases, equity
+checkpoints gate each phase, and change management (Kotter's 8-step
+model, ADKAR) plus organisational culture analysis are prerequisites
+rather than afterthoughts.
+
+\section{Counter-Evidence and Honest Assessment}
+
+\begin{enumerate}[leftmargin=1.5em]
+\item \textbf{Proprietary platforms may improve research productivity.}
+Some studies show Microsoft 365 / Google Workspace accelerate research
+productivity through better tooling, AI integration, and seamless
+collaboration. The DSW must match or exceed these capabilities to avoid
+productivity loss---the strongest counter-argument to migration.
+\item \textbf{Open-source platforms have lower adoption rates,} suggesting
+usability, support, or ecosystem gaps that will not close automatically.
+\item \textbf{Self-hosted solutions may have higher TCO.} Staffing,
+infrastructure, and operational expertise costs can exceed proprietary
+SaaS for small institutions; evaluation must be on total cost, not licence
+fees.
+\item \textbf{Data sovereignty regulations can impede collaboration.}
+Strict requirements create friction in cross-border research; sovereignty
+must be balanced with interoperability.
+\item \textbf{The corpus itself may be biased:} skewed to 2025--2026 and
+includes auto-ingested, off-topic, low-quality material.
+\end{enumerate}
+
+The SWTF requires engaging with counter-evidence at each phase, not just
+in a dedicated section; counter-evidence is integrated into the
+sovereignty dimensions and capability requirements.
+
+\section{Institutional Embeddedness}
+
+\textbf{Legal and regulatory framework.} GDPR implementation (data
+location, access control, processing agreements) can be satisfied by
+sovereign platforms but requires institutional legal capacity. A key
+distinction is technical sovereignty (control over infrastructure) versus
+legal sovereignty (jurisdictional authority) versus political sovereignty
+(self-determination): the DSW addresses technical sovereignty; legal and
+political sovereignty require institutional and governmental action. EU
+public procurement rules may favour incumbent vendors, so sovereign
+consortia must navigate competitive tendering. Academic freedom is a
+statutory obligation that platform mediation can compromise. The EU AI
+Act imposes requirements on AI-assisted workplace tools that sovereign AI
+must meet.
+
+\textbf{Economic analysis.} Total cost of ownership comprises licence
+fees, infrastructure, staffing, training, migration, and opportunity
+cost; sovereign platforms may have lower licence fees but higher staffing
+costs. Platform markets exhibit network effects favouring incumbents,
+which sovereign platforms must overcome through consortium coordination
+and standardisation. Digital infrastructure has public-good
+characteristics; market failure (vendor lock-in, data extraction,
+switching costs) justifies public investment in sovereign alternatives.
+Upstream contribution incentives must be sustained for the ecosystem to
+survive.
+
+\textbf{Higher-education policy.} Integration with institutional
+repositories, open-access mandates, and FAIR data principles; research
+assessment reform (CoARA/DORA) implies research assessment should not
+depend on proprietary platforms; teaching and learning require EdTech
+integration and student-data rights.
+
+\textbf{Public policy and international dimensions.} National digital
+sovereignty initiatives (France's DINUM, Germany's Sovereign Cloud, EU
+Gaia-X) and policy instruments (funding, procurement preferences,
+standards, regulation) shape institutional options. Sovereignty operates
+at institutional, national, European, and global levels that interact.
+Cross-border data flows and extra-territorial legislation (e.g., the
+CLOUD Act) create geopolitical risk that institutional sovereignty
+alone cannot resolve.
+
+\section{Governance and Sustainability}
+
+\textbf{Consortium model.} A consortium of 5--10 universities can share
+infrastructure costs, development effort (upstream contributions),
+governance voice (platform roadmap influence), and operational risk.
+Precedents: G\'EANT, eduGAIN, CLARIN, DARIAH, European University
+Alliances.
+
+\textbf{Funding mechanisms.} Institutional IT budgets (reallocated from
+proprietary licences), national research infrastructure funding (DFG,
+ANR, UKRI), EU funding (Horizon Europe, Digital Europe Programme), and
+consortium membership fees.
+
+\textbf{Vendor and industry role.} Vendors are not adversaries: commercial
+support contracts for open-source components, industry partnerships for
+AI and specialised tools, and transparent procurement with exit clauses.
+
+\textbf{Governance structure.} Steering committee (leadership + IT +
+faculty + students); technical working group (IT + developers +
+security); user advisory board (faculty + students + admin staff);
+ethics/oversight board (DPO + legal + equity representatives).
+
+\section{Evaluation Framework}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lll}
+\toprule
+Dimension & Metric & Target \\
+\midrule
+S1 Data sovereignty & \% data in sovereign infrastructure & $\ge$80\% by Phase 4 \\
+S2 Software sovereignty & \% open-source components & $\ge$90\% by Phase 4 \\
+S3 Infrastructure sovereignty & \% self-hosted / trusted provider & $\ge$70\% by Phase 4 \\
+S4 Identity sovereignty & Federated identity coverage & $\ge$95\% by Phase 3 \\
+S5 AI sovereignty & \% AI processing on sovereign infra & $\ge$50\% by Phase 5 \\
+S6 Governance sovereignty & Consortium participation & Active by Phase 3 \\
+C1 Collaboration & User satisfaction & $\ge$75\% \\
+C2 Productivity & Task completion time & $\le$ baseline + 10\% \\
+C3 Security & Critical incidents & Zero \\
+C4 Interoperability & Cross-institution functions & $\ge$3 institutions \\
+C5 Usability & SUS score & $\ge$68 \\
+C6 Cost & TCO vs. baseline & $\le$110\% of baseline \\
+\bottomrule
+\end{tabular}
+\caption{Evaluation metrics by SWTF dimension.}
+\end{table}
+
+Success is further evaluated via the DeLone \& McLean IS success model \cite{DeLone2003}
+(system quality, information quality, service quality, use, user
+satisfaction, net benefits). Each phase includes an equity audit
+evaluating differential impact across disability, gender, indigenous, and
+digital-divide dimensions.
+
+\section{Discussion}
+
+\textbf{The sovereignty--capability tension revisited.} Through the SWTF
+lens, the tension is not a binary trade-off but a joint optimisation
+problem: STST holds that the best solution optimises both social and
+technical systems together. The DSW thesis is that the gap is narrowing
+(openDesk, Nextcloud, Collabora) but has not closed. The framework
+requires evaluating each capability requirement against each sovereignty
+dimension, rather than assuming sovereignty implies capability loss or
+vice versa.
+
+\textbf{The role of AI.} AI is both an opportunity and a risk for DSW.
+Sovereign AI (self-hosted LLMs, RAG pipelines) can provide assistance
+without data extraction, but sovereign AI is 2--3 years behind proprietary
+systems (Copilot, Gemini) in capability. The AI sovereignty dimension
+(S5) requires evaluating AI capabilities against data-control
+requirements, and the techno-solutionism guard asks whether AI is the
+right solution or merely creates new dependencies.
+
+\textbf{Well-being implications.} Digital workplace transitions affect
+employee well-being through change fatigue, skill anxiety, productivity
+pressure, and digital surveillance. The equity lens requires evaluating
+migration for differential well-being impact. Counter-measures include
+training, phased rollout, feedback mechanisms, and psychological safety.
+
+\textbf{Limitations (updated).} No primary data: all analysis is
+literature-based. Corpus quality is uneven and skewed to 2025--2026.
+Cost estimates are illustrative. The SWTF is proposed, not empirically
+tested. The techno-solutionism guard is procedural---it asks the right
+questions but cannot guarantee answers. Equity analysis is
+framework-level, with no empirical audit conducted.
+
+\section{Cross-Disciplinary Synthesis}
+
+The framework resolves disciplinary fragmentation by providing shared
+constructs (sovereignty dimensions, capability requirements, analytical
+levels) that all disciplines can use. Each discipline's contribution
+becomes a lens applied through the framework rather than a separate
+section:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+Interaction & Description \\
+\midrule
+IS $\times$ CS & Architecture must serve organisational needs, not just technical ideals \\
+IS $\times$ Law & Governance must comply with regulatory frameworks \\
+IS $\times$ Economics & IT decisions must be economically sustainable \\
+CS $\times$ Law & Technical controls must implement legal requirements \\
+CS $\times$ Economics & Security investments must be cost-justified \\
+Law $\times$ Economics & Compliance costs must be economically viable \\
+All $\times$ Equity & Every decision evaluated for differential impact \\
+\bottomrule
+\end{tabular}
+\caption{Cross-disciplinary interaction matrix.}
+\end{table}
+
+Remaining limitations: the framework is not empirically validated; equity
+analysis is framework-level, not audited; cost estimates are
+illustrative; corpus quality issues persist; and no primary data was
+collected.
+
+\section{Conclusion}
+
+The Digital Sovereign Workplace for universities is not a technology
+procurement decision but a \emph{socio-technical transition}---a
+reconfiguration of institutional relationships with digital
+infrastructure. The Sovereign Workplace Transition Framework (SWTF)
+provides a unified analytical structure integrating socio-technical
+systems theory, institutional theory, technology affordance theory, and a
+power/equity lens. It reframes the DSW from a product question (``which
+platform?'') to a transition question (``how does an institution
+reconfigure its digital relationships?'').
+
+\textbf{Key contributions:} (1) a unified theoretical framework (SWTF)
+integrating four theoretical traditions and eleven disciplinary
+perspectives; (2) six sovereignty dimensions and six capability
+requirements as evaluation axes; (3) a techno-solutionism guard that
+questions whether problems are technological; (4) equity as a design
+principle, not an add-on; (5) a five-phase migration model with SMART
+criteria and rollback; (6) explicit engagement with counter-evidence and
+power dynamics.
+
+The framework is proposed, not validated. Future work must include primary
+stakeholder research, empirical cost studies, equity audits, and
+validation of the framework itself.
+
+\bibliographystyle{plainnat}
+\bibliography{digital-sovereign-workplace-universities}
+
+\end{document}
