@@ -47,14 +47,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Cache pip dependencies
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-validate-${{ hashFiles('**/requirements*.txt') }}
-          restore-keys: |
-            ${{ runner.os }}-pip-
-
 
       - name: Install dependencies (cached)
         run: python3 -m pip install --user --break-system-packages pyyaml requests --quiet
@@ -99,14 +91,6 @@ jobs:
     runs-on: [self-hosted, ci-host]
     steps:
       - uses: actions/checkout@v4
-
-      - name: Cache pip dependencies
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-test-${{ hashFiles('**/requirements*.txt') }}
-          restore-keys: |
-            ${{ runner.os }}-pip-
 
 
       - name: Install dependencies (cached)
