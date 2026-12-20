@@ -1,0 +1,13 @@
+name: Dispatch Ping
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ping.yml'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: [self-hosted, ci-host]
+    timeout-minutes: 10
+    steps:
+      - run: echo "ping dispatched OK $(date -u +%H:%M:%S)"
