@@ -1,34 +1,33 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-11-13  
-**Window:** since 2025-11 — 3308 of 3648 papers
+**Generated:** 2026-12-20  
+**Window:** since 2025-12 — 3253 of 3648 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
 | workplace | 2074 | 2103 | 1.1× |
-| review | 716 | 735 | 1.1× |
-| education | 539 | 545 | 1.1× |
-| survey | 444 | 460 | 1.1× |
-| digital transformation | 415 | 425 | 1.1× |
+| review | 712 | 735 | 1.1× |
+| education | 538 | 545 | 1.1× |
+| survey | 442 | 460 | 1.1× |
+| digital transformation | 414 | 425 | 1.1× |
 | productivity | 368 | 371 | 1.1× |
 | employee well-being | 353 | 353 | 1.1× |
-| hybrid work | 235 | 239 | 1.1× |
+| hybrid work | 234 | 239 | 1.1× |
 | case study | 178 | 185 | 1.1× |
-| remote work | 177 | 180 | 1.1× |
-| identity | 172 | 176 | 1.1× |
+| remote work | 176 | 180 | 1.1× |
+| identity | 171 | 176 | 1.1× |
 | digital workplace | 166 | 173 | 1.1× |
 | employee engagement | 164 | 164 | 1.1× |
 | psychological safety | 130 | 130 | 1.1× |
-| government | 128 | 131 | 1.1× |
+| government | 127 | 131 | 1.1× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `identity-access/method` | 1 | 1 | 100% |
-| `adoption-change/method` | 56 | 56 | 100% |
 | `adoption-change/application` | 17 | 17 | 100% |
 | `digital-workplace/systems` | 1 | 1 | 100% |
 | `data-sovereignty/method` | 1 | 1 | 100% |
@@ -42,5 +41,6 @@
 | `open-source/theory` | 14 | 14 | 100% |
 | `open-source/method` | 2 | 2 | 100% |
 | `public-sector/theory` | 125 | 125 | 100% |
+| `public-sector/method` | 16 | 16 | 100% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

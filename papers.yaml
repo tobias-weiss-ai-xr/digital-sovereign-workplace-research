@@ -107811,8 +107811,8 @@ papers:
     of the survey available at the following publicly accessible web portal: https://
     fairdayswork.researchsoftware.unimelb.edu.au. The Survey affirmed the alarming
     rate at which young workers are underpaid. Overall, we found that 33% of respondents
-    were likely underpaid, receiving $15 per hour or less. At the time of writing,
-    the adult minimum wage is $24.95/hour. 43% had been required to complete additional
+    were likely underpaid, receiving 15 per hour or less. At the time of writing,
+    the adult minimum wage is 24.95/hour. 43% had been required to complete additional
     work outside of their usual responsibilities without pay. Other instances of exploitation
     were shown to be commonplace among young workers: 36% had been forbidden to take
     breaks they were entitled to; 35% had their timesheet hours reduced by their employer;
@@ -110460,25 +110460,25 @@ papers:
     with the slower dynamics relevant to flight control and reinforcement learning.
     We present FlapSim, a modular open-source MuJoCo simulation platform that combines
     robot descriptions, wing geometry, and composable aerodynamic models in a deterministic
-    simulation pipeline. Across $48$ held-out scenarios spanning frequency, gimbal,
+    simulation pipeline. Across 48 held-out scenarios spanning frequency, gimbal,
     wind, frequency-step, gust, and cross-robot flat-plate regimes, we compare five
-    reduced-order configurations operating at $1\,\text{ms}$ with a $50\,μ\text{s}$
-    quasi-steady blade-element reference. The built-in hover cycle-averaged baseline
-    achieves a $67.51\times$ CPU speedup but only $0.6593$ mean wrench fidelity. Combining
-    multirate $21$-substep clock synchronization, three-dimensional linear/quadratic
-    inflow and gust coupling, analytical blade-element geometry scaling, and phase-locked
-    $1f\text{--}6f$ harmonics raises mean fidelity to $0.9646$ at a $65.19\times$
-    speedup in a five-block model. A streamlined four-block model without explicit
-    step-transient lag states achieves $0.9662$ fidelity at a $67.98\times$ speedup.
-    Controlled ablations show that stroke harmonics are particularly important during
-    frequency transitions, improving held-out frequency-step fidelity by $+0.3176$.
-    Transfer-function analysis explains this effect: fixed-window cycle averaging
-    retains harmonic contributions when the wingbeat frequency changes, so within-cycle
-    reconstruction also improves the filtered wrench. Once phase alignment and harmonic
-    synthesis are included, explicit transient lag states provide no additional benefit
-    in this benchmark. These results characterize the accuracy--computation tradeoff
-    of the aerodynamic hierarchy and identify timing, inflow, geometry, and harmonic
-    representation as central considerations for reduced-order flapping-wing simulation.'
+    reduced-order configurations operating at 1\,ms with a 50\,μs quasi-steady blade-element
+    reference. The built-in hover cycle-averaged baseline achieves a 67.51\times CPU
+    speedup but only 0.6593 mean wrench fidelity. Combining multirate 21-substep clock
+    synchronization, three-dimensional linear/quadratic inflow and gust coupling,
+    analytical blade-element geometry scaling, and phase-locked 1f--6f harmonics raises
+    mean fidelity to 0.9646 at a 65.19\times speedup in a five-block model. A streamlined
+    four-block model without explicit step-transient lag states achieves 0.9662 fidelity
+    at a 67.98\times speedup. Controlled ablations show that stroke harmonics are
+    particularly important during frequency transitions, improving held-out frequency-step
+    fidelity by +0.3176. Transfer-function analysis explains this effect: fixed-window
+    cycle averaging retains harmonic contributions when the wingbeat frequency changes,
+    so within-cycle reconstruction also improves the filtered wrench. Once phase alignment
+    and harmonic synthesis are included, explicit transient lag states provide no
+    additional benefit in this benchmark. These results characterize the accuracy--computation
+    tradeoff of the aerodynamic hierarchy and identify timing, inflow, geometry, and
+    harmonic representation as central considerations for reduced-order flapping-wing
+    simulation.'
 - title: 'BMND: Direct Poisson Denoising by N-Dimensional Block Matching and Collaborative
     Filtering'
   date: 2026-09
@@ -110612,10 +110612,9 @@ papers:
     cannot artificially raise the score. Over twelve runs across six open-source applications,
     the pipeline''s structural reproduction is high (completeness \pct{83.3}--\pct{100.0}),
     while on-device behaviour (\pct{4.3}--\pct{63.1}) and UI fidelity (\pct{21.1}--\pct{63.2})
-    remain the primary limits. Scores improve steadily over time: $+0.45$~points per
-    day overall ($R^2=0.44$, $p=0.019$) and $+0.47$ over the model-free subset ($R^2=0.39$,
-    $p=0.029$), with corresponding to fit angles of $+8.4^{\circ}$ and $+11.7^{\circ}$
-    respectively.'
+    remain the primary limits. Scores improve steadily over time: +0.45~points per
+    day overall (R^2=0.44, p=0.019) and +0.47 over the model-free subset (R^2=0.39,
+    p=0.029), with corresponding to fit angles of +8.4^{\circ} and +11.7^{\circ} respectively.'
 - title: 'LocalAgent: Collaborative Agentic Verification for Fine-Grained Instance-Level
     Consistency'
   date: 2026-10
@@ -110653,7 +110652,7 @@ papers:
     on only 12.13% of samples and preserving the general multimodal capabilities of
     the underlying MLLM. The open-source repository is available at https://github.com/Firefly-zoo/LocalAgent-main.
 - title: 'BRAHMS: A cross-platform graphical toolkit for (3+1)D simulation of three-wave
-    mixing in $χ^{(2)}$ nonlinear media, with GPU and CPU backends'
+    mixing in χ^{(2)} nonlinear media, with GPU and CPU backends'
   date: 2026-09
   url: https://arxiv.org/abs/2609.08384
   category: open-source
@@ -110667,7 +110666,7 @@ papers:
   abstract: We present BRAHMS, a cross-platform (Linux/Windows) graphical user interface,
     with GPU (CUDA) and CPU (OpenMP) backends, for the efficient and accurate simulation
     of three-wave mixing processes involving focused and pulsed Gaussian beams. The
-    package solves the coupled $χ^{(2)}$ nonlinear Schrödinger equations, including
+    package solves the coupled χ^{(2)} nonlinear Schrödinger equations, including
     diffraction, dispersion, walk-off, and phase-mismatch effects simultaneously,
     in full (3+1)D. To our knowledge, this is the first open-source package that solves
     the complete second-order (three-wave-mixing) nonlinear-optics problem in (3+1)D
@@ -111285,11 +111284,11 @@ papers:
     consuming only 1.5W (reduction of over 90\% over the unsprung version and up to
     96\% over other similar hexapods). The passive spring compensation extends to
     payloads of up to 3.25kg with no additional torque requirements. The platform
-    enables long-duration deployments on a modest battery budget and costs under \$400,
+    enables long-duration deployments on a modest battery budget and costs under \400,
     making it suitable for large-scale multi-agent experiments. We validate the locomotion
     capabilities of the platform with an RL policy trained in mjlab, including successful
     sim-to-real transfer, despite the complexity of the mechanism. The platform is
-    evaluated on flat and rough terrains, slope up to $15^\circ$ and step obstacles.
+    evaluated on flat and rough terrains, slope up to 15^\circ$ and step obstacles.
     We release all the CAD files, assembling instructions, and full training and deployment
     code along with the model checkpoints at https://erc-bpgc.github.io/SpiderBot/.
 - title: Hybrid QKD-PQC Network Emulation through Automated and Scalable Cloud-Native
@@ -111403,7 +111402,7 @@ papers:
     We open-source RAX as a generalist robot-agent platform in which new robot embodiments
     are integrated through their APIs alone, without teleoperated data collection
     or policy training.'
-- title: '$N_0$-Foundation: Towards the Age of Tactile Intelligence'
+- title: 'N_0-Foundation: Towards the Age of Tactile Intelligence'
   date: 2026-08
   url: https://arxiv.org/abs/2608.29601
   category: open-source
@@ -111414,7 +111413,7 @@ papers:
   venue: ''
   code_url: ''
   project_url: ''
-  abstract: We present $N_0$-Foundation, a paradigm for tactile-enabled embodied manipulation,
+  abstract: We present N_0-Foundation, a paradigm for tactile-enabled embodied manipulation,
     which integrates tactile sensing hardware, large-scale multimodal data, tactile
     representation learning, and standardized evaluation. First, we engineer the infrastructure
     for scalable data collection, including a vision-based tactile sensor, a tactile
@@ -112055,7 +112054,7 @@ papers:
     policies stay programmable, and engineers and agents jointly refine these schedules
     in SyclKittens to build a kernel suite that reaches ~96% of oneDNN in geometric
     mean across GEMM shapes. The suite runs Llama-3.1-8B inference 1.59x faster than
-    torch$.$compile on one GPU and up to 2.91x faster than a matched multi-GPU decode
+    torch.compile on one GPU and up to 2.91x faster than a matched multi-GPU decode
     path on Intel's oneCCL. SyclKittens is open source and available at https://github.com/intel/SyclKittens.
 - title: 'RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning
     Algorithms'
@@ -112345,8 +112344,8 @@ papers:
     F1 points and also shows supremacy on mathematical reasoning, web interaction,
     and code generation. Further analyses demonstrate cross-benchmark transferability,
     training-data efficiency, and cross-executor generalization.
-- title: 'A$^2$Safe: Counterfactual Evidence-Aligned Adaptive Agent Collaboration
-    for Safe and Effective Visual Question Answering'
+- title: 'A^2Safe: Counterfactual Evidence-Aligned Adaptive Agent Collaboration for
+    Safe and Effective Visual Question Answering'
   date: 2026-09
   url: https://arxiv.org/abs/2609.24098
   category: ai-llm
@@ -112366,8 +112365,8 @@ papers:
     methods improve refusal behavior and contextual risk awareness, yet correct safety
     outcomes may still rely on superficial textual or visual correlations, particularly
     when risk emerges from interactions between individually benign image and question
-    content. To address this issue, we propose A$^2$Safe, a counterfactual evidence-aligned
-    adaptive agent collaboration framework for safe and effective VQA. A$^2$Safe organizes
+    content. To address this issue, we propose A^2Safe, a counterfactual evidence-aligned
+    adaptive agent collaboration framework for safe and effective VQA. A^2Safe organizes
     localized visual observations, textual intent, and cross-modal risk relations
     through a Grounded Safety Evidence Board, making the basis of safety decisions
     explicit. Counterfactual safety evidence alignment enforces invariance to safety-irrelevant
@@ -112376,7 +112375,7 @@ papers:
     further supports adaptive collaboration, enabling direct answering when grounded
     evidence is sufficient and invoking policy critique and response revision when
     evidence is risky, uncertain, or conflicting. Under complementary safety-critical
-    and general VQA protocols, A$^2$Safe achieves a 95.72 SIUO safety score, reduces
+    and general VQA protocols, A^2Safe achieves a 95.72 SIUO safety score, reduces
     the benign refusal rate on MOSSBench to 14.67%, and maintains an average general
     VQA score of 78.34 with 27.8% token overhead. These results support counterfactual
     evidence-aligned adaptive collaboration for safe and effective multimodal question
@@ -112598,7 +112597,7 @@ papers:
     retriever architecture, retrieval depth, database composition, number of poisoned
     databases, and generator model. The results indicate that Micro-Collaborative
     Poisoning is not driven by a single dominant poisoned passage, but by the accumulation
-    of weak adversarial signals across retrieved sources. Increasing top-$k$ and poisoning
+    of weak adversarial signals across retrieved sources. Increasing top-k and poisoning
     multiple databases make it more likely that these signals will appear together
     in the retrieved context, while clean database diversity and stronger retrievers
     can reduce their influence. The document-level poisoning visibility analysis further
@@ -112975,8 +112974,8 @@ papers:
     and further uses the same layer as the entry point for autoregressive latent reasoning.
     Experiments on seven benchmarks across two model families and three model scales
     show that, compared with full-layer KV communication, KITE reduces communication
-    volume by 28-36$\times$, achieves up to 3$\times$ end-to-end inference speedup,
-    and improves accuracy by up to 23.3 percentage points.
+    volume by 28-36\times, achieves up to 3\times end-to-end inference speedup, and
+    improves accuracy by up to 23.3 percentage points.
 - title: 'Human and LLM Facilitation in Collaborative Design Meetings: A Computational
     Behavioral Comparison'
   date: 2026-10
@@ -113273,7 +113272,7 @@ papers:
     including IoT gateways, smart-home hubs, and in-vehicle computers, are primarily
     CPU-based. This paper reports that PP is ineffective on CPU-based edge devices
     because the same CPU handles both model computation and communication, which causes
-    severe CPU contention. Our analysis shows that this leads to 5.75$\times$ higher
+    severe CPU contention. Our analysis shows that this leads to 5.75\times higher
     computation stall ratios than on GPU devices on average. Tensor parallelism (TP)
     can alleviate this contention by separating computation and communication, but
     existing TP techniques assume homogeneous devices. On heterogeneous CPU edge devices,
@@ -113284,7 +113283,7 @@ papers:
     profiling with heterogeneity-aware tensor partitioning to reduce the straggler
     bottleneck. Across diverse devices, models, and benchmark tasks, Xronos reduces
     fine-tuning time by 18% (TP) to 56% (PP) and the ratio of device idle time by
-    $\sim$5.9$\times$ over SOTA techniques, while maintaining the accuracy.
+    \sim5.9\times over SOTA techniques, while maintaining the accuracy.
 - title: 'CoMPASS: Collaborative Molecular Property Prediction via Adaptive Small-Large
     Model Synergy'
   date: 2026-08
@@ -113371,14 +113370,14 @@ papers:
     pipeline stalls and network-wide rollbacks, neutralizing collaborative gains.
     To overcome this, we propose AceSpec, an asymmetric edge-cloud collaborative framework.
     AceSpec utilizes un-saturated edge compute to proactively construct a probabilistic
-    state cache, effectively transforming network-wide pipeline flushes into $\mathcal{O}(1)$
+    state cache, effectively transforming network-wide pipeline flushes into \mathcal{O}(1)
     local memory lookups. To preserve bandwidth, it employs an asymmetric communication
     protocol that transmits minimal main-chain indices uplink and compact sparse distributions
     downlink. Furthermore, we introduce a network-aware, Lagrangian-optimized resource
     allocation strategy that dynamically maximizes the local cache hit rate. Evaluations
-    demonstrate that AceSpec achieves up to a 3.52$\times$ throughput speedup and
-    exhibits exceptional bandwidth immunity, sustaining near-peak inference performance
-    even under severely constrained 50 Kbps WAN conditions.
+    demonstrate that AceSpec achieves up to a 3.52\times throughput speedup and exhibits
+    exceptional bandwidth immunity, sustaining near-peak inference performance even
+    under severely constrained 50 Kbps WAN conditions.
 - title: 'Human-AI Collaboration in Requirements Engineering: Evidence of the Negative
     Effect of LLMs on Requirements Inspection'
   date: 2026-08
@@ -114944,18 +114943,18 @@ papers:
     in federated learning by allocating per-matrix clipping budgets proportional to
     parameter count. We show that this recipe breaks for speech large language models
     (speech-LLMs), when the acoustic encoder and the language decoder differ by an
-    order of magnitude in update norm. Single-pool per-layer methods suffer \emph{cross-component
-    budget collapse}, dragging word error rate (WER) far from flat global clipping
+    order of magnitude in update norm. Single-pool per-layer methods suffer cross-component
+    budget collapse, dragging word error rate (WER) far from flat global clipping
     or collapsing training entirely. When the norm imbalance is milder, adaptive single-pool
     methods partially recover, confirming that collapse severity scales with the inter-component
     norm ratio. We empirically diagnose the root cause across six per-layer methods
-    and three speech-LLM architectures. We then propose \emph{$α$-split}, a two-pool
-    allocation that normalises encoder and LLM parameters into independent pools,
-    and show that joint $\ell_2$ sensitivity and the original $(\varepsilon,δ)$-DP
-    guarantee are unchanged. At architecture-calibrated $α$, our method recovers WER
-    utility compared to flat DP, while granting the encoder $4.47{\times}$ tighter
-    per-component noise protection against speaker voice-based gradient-inversion
-    attacks at only $+2.6\%$ LLM noise overhead.
+    and three speech-LLM architectures. We then propose α-split, a two-pool allocation
+    that normalises encoder and LLM parameters into independent pools, and show that
+    joint \ell_2 sensitivity and the original (\varepsilon,δ)-DP guarantee are unchanged.
+    At architecture-calibrated α, our method recovers WER utility compared to flat
+    DP, while granting the encoder 4.47{\times} tighter per-component noise protection
+    against speaker voice-based gradient-inversion attacks at only +2.6\% LLM noise
+    overhead.
 - title: Hybrid Quantum-inspired Kolmogorov-Arnold Networks for Privacy-Aware Federated
     Biosignal Learning
   date: 2026-08
@@ -115010,16 +115009,16 @@ papers:
     can observe the released noisy queries and decide which dataset produced them.
     As concrete demonstrations, we instantiate attacks on two systems employing such
     ``flawed'''' sampling protocols: Orchard (OSDI''20) for DP secure aggregation
-    and DP-BREM$^+$ (USENIX Sec''25) for DP federated learning. We report a near-$100\%$
-    attack success rate on both systems, under any noise scaler $s\geq 2$ used in
-    practice. The leakage we reveal is intrinsic to the scaling operation, and direct
-    repairs either substantially sacrifice utility or add significant precision bits
-    to make the sampling more expensive. To address the security and efficiency issues
-    together, we turn to discrete sampling at the granularity of individual biased
-    bits. We make several optimizations to the sampler and prove its security. Our
-    implementation achieves $4\times \sim 612\times$ speedup over existing secure
-    discrete samplers and orders-of-magnitude speedup over the insecure sample-and-scale
-    paradigm, with negligible utility loss compared to the ideal continuous mechanism.'
+    and DP-BREM^+ (USENIX Sec''25) for DP federated learning. We report a near-100\%
+    attack success rate on both systems, under any noise scaler s\geq 2 used in practice.
+    The leakage we reveal is intrinsic to the scaling operation, and direct repairs
+    either substantially sacrifice utility or add significant precision bits to make
+    the sampling more expensive. To address the security and efficiency issues together,
+    we turn to discrete sampling at the granularity of individual biased bits. We
+    make several optimizations to the sampler and prove its security. Our implementation
+    achieves 4\times \sim 612\times speedup over existing secure discrete samplers
+    and orders-of-magnitude speedup over the insecure sample-and-scale paradigm, with
+    negligible utility loss compared to the ideal continuous mechanism.'
 - title: A Federated Learning Framework for Privacy-Preserving Oral Cancer Screening
     on Smartphones
   date: 2026-08
@@ -115274,7 +115273,7 @@ papers:
     linearized client updates of both the local model and the local distributionally
     robust variable before aggregation at the central server, and we quantify the
     cumulative privacy loss using the moments accountant. We provide per-round sample-level
-    $(ε,δ)$-differential privacy guarantees and an overall composed privacy guarantee
+    (ε,δ)-differential privacy guarantees and an overall composed privacy guarantee
     across all training rounds, together with convergence results and an explicit
     privacy-utility tradeoff. Experiments on simulated industrial fault data and UCI
     benchmark datasets show that our method outperforms differentially private federated
@@ -115381,7 +115380,7 @@ papers:
     formal DP guarantees via adaptive privacy accounting. Experiments on three medical
     imaging datasets across varying FL configurations show that XCal-FL yields more
     accurate and interpretable global models, improving predictive performance by
-    over 10\% and explanation fidelity by up to 5$\times$ over static-noise FL, and
+    over 10\% and explanation fidelity by up to 5\times over static-noise FL, and
     outperforming state-of-the-art adaptive DP methods in fidelity. XCal-FL also achieves
     higher privacy-budget efficiency, turning each unit of cumulative privacy loss
     into larger gains in both accuracy and explanation fidelity. Our analysis further
@@ -115510,7 +115509,7 @@ papers:
     their data private. We evaluate the system on two deployed workloads: monitoring
     nitrogen with living plant sensors in NY for six months and predicting evapotranspiration
     from weather stations in CA for ten months. Our evaluation finds a Dice Similarity
-    Coefficient (DSC) of 0.71 and $R^2$ accuracy of 0.84 for the respective workloads,
+    Coefficient (DSC) of 0.71 and R^2 accuracy of 0.84 for the respective workloads,
     improving the worst single-site model accuracy by 22.4% and 9.1%, respectively,
     while preserving privacy.'
 - title: Federated Learning of AnDE Classifiers
@@ -115526,15 +115525,15 @@ papers:
   venue: ''
   code_url: ''
   project_url: ''
-  abstract: This work presents a federated framework for training Averaged $n$-Dependence
+  abstract: This work presents a federated framework for training Averaged n-Dependence
     Estimators (AnDE) in distributed environments. The proposed method focuses on
     the discriminative setting, where model weights are learned locally and aggregated
-    globally, supporting any dependency order $n$. This design allows federated training
+    globally, supporting any dependency order n. This design allows federated training
     without transmitting semantically meaningful parameters, improving privacy. Additionally,
     generative AnDE models are federated to provide a comparative baseline, with optional
     differential privacy applied to the aggregation of probability tables. Experiments
-    on 12 discrete datasets show that discriminative models with $n \geq 1$ consistently
-    outperform federated Naive Bayes (NB, $n=0$), and that privacy-preserving aggregation
+    on 12 discrete datasets show that discriminative models with n \geq 1 consistently
+    outperform federated Naive Bayes (NB, n=0), and that privacy-preserving aggregation
     is effective with limited accuracy loss. These results establish federated AnDE
     as a viable and privacy-preserving framework, showing that probabilistic models
     remain applicable in modern federated learning settings.
@@ -115658,19 +115657,19 @@ papers:
     produce global models that sacrifice regional performance, while existing personalized
     FL approaches operate at the parameter level and catastrophically collapse on
     modern transformers (below 10\% accuracy on T5) due to tied embeddings and LayerNorm
-    interactions. We introduce RegionFed, an \textit{architecture-robust} federated
-    learning framework that sidesteps this failure by operating entirely at the gradient
-    level. RegionFed uses the $\ell_2$ conflict between regional and global gradients
-    as a unified signal that (i) diagnoses heterogeneity, (ii) routes each region
-    to the cheapest sufficient personalization strategy, and (iii) adaptively controls
-    personalization strength. Because it treats models as differentiable black boxes,
-    RegionFed deploys on T5-Small, T5-3B, RoBERTa, and CNN with zero code changes,
-    providing large gains on transformers (where parameter-level methods collapse)
-    and consistent improvements on CNNs. Across three public datasets (Amazon ESCI,
-    Amazon Reviews, LEAF-FEMNIST) and four architectures, RegionFed-Meta achieves
-    92.27\%, closing the gap to the privacy-violating centralized upper bound (Centralized
-    + Regional Weighting: 92.04\%, $Δ$=0.23pp, within 1$σ$) while providing $(ε{\approx}0.60)$-differential
-    privacy and $\mathcal{O}(1/\sqrt{T})$ convergence.'
+    interactions. We introduce RegionFed, an architecture-robust federated learning
+    framework that sidesteps this failure by operating entirely at the gradient level.
+    RegionFed uses the \ell_2 conflict between regional and global gradients as a
+    unified signal that (i) diagnoses heterogeneity, (ii) routes each region to the
+    cheapest sufficient personalization strategy, and (iii) adaptively controls personalization
+    strength. Because it treats models as differentiable black boxes, RegionFed deploys
+    on T5-Small, T5-3B, RoBERTa, and CNN with zero code changes, providing large gains
+    on transformers (where parameter-level methods collapse) and consistent improvements
+    on CNNs. Across three public datasets (Amazon ESCI, Amazon Reviews, LEAF-FEMNIST)
+    and four architectures, RegionFed-Meta achieves 92.27\%, closing the gap to the
+    privacy-violating centralized upper bound (Centralized + Regional Weighting: 92.04\%,
+    Δ=0.23pp, within 1σ) while providing (ε{\approx}0.60)-differential privacy and
+    \mathcal{O}(1/\sqrt{T}) convergence.'
 - title: Toward provably private learning from federated data
   date: 2026-09
   url: https://arxiv.org/abs/2609.31494
@@ -115917,9 +115916,9 @@ papers:
     from malicious manipulation. To reduce the cost of expensive MPC replay, OPFL
     adopts optimistic verification by post auditing only sampled training steps. Experiments
     on LeNet, BERT, and Qwen show that the boundary generalizes across datasets, input
-    lengths, and GPUs, while achieving $0$\% ASR against model poisoning and PGD-based
-    attacks. On a LeNet workload, at $p=0.01$, OPFL is approximately $98.6\times$
-    faster than full MPC-based FL and $625.5\times$ faster than ZK-based approach.
+    lengths, and GPUs, while achieving 0\% ASR against model poisoning and PGD-based
+    attacks. On a LeNet workload, at p=0.01, OPFL is approximately 98.6\times faster
+    than full MPC-based FL and 625.5\times faster than ZK-based approach.
 - title: Towards Global Federated Genome-Wide Association Meta-Analysis Using GA4GH
     TES
   date: 2026-09
@@ -116197,17 +116196,17 @@ papers:
     be directly shared because of privacy and proprietary constraints. Conventional
     federated learning is insufficient for this setting, as agent capabilities extend
     beyond model parameters to memory, tools, rewards, skills, and structured knowledge.
-    In this paper, we formulate \textbf{Federated Agent Optimization (FAO)}, which
-    studies how distributed agents can collaboratively improve through controlled
-    information exchange while keeping raw data, complete trajectories, and private
-    knowledge local. We define FAO as a multi-objective problem balancing agent utility,
-    privacy leakage, and communication cost, and organize its optimization space across
-    policy, memory, tool use, reward, and structured knowledge and skills. We further
-    characterize how private experience can be abstracted, protected, aggregated,
-    and adapted into transferable capabilities, providing a unified view of how agents
-    can benefit from one another without direct experience sharing. Finally, we identify
-    the key challenges of FAO and outline several promising directions for future
-    research toward trustworthy federated agent systems.
+    In this paper, we formulate Federated Agent Optimization (FAO), which studies
+    how distributed agents can collaboratively improve through controlled information
+    exchange while keeping raw data, complete trajectories, and private knowledge
+    local. We define FAO as a multi-objective problem balancing agent utility, privacy
+    leakage, and communication cost, and organize its optimization space across policy,
+    memory, tool use, reward, and structured knowledge and skills. We further characterize
+    how private experience can be abstracted, protected, aggregated, and adapted into
+    transferable capabilities, providing a unified view of how agents can benefit
+    from one another without direct experience sharing. Finally, we identify the key
+    challenges of FAO and outline several promising directions for future research
+    toward trustworthy federated agent systems.
 - title: Heterogeneity and Subgrouping in Modern Statistics and AI
   date: 2026-10
   url: https://arxiv.org/abs/2610.34660
@@ -116360,17 +116359,16 @@ papers:
     attacker does, returns a wrong checksum. We make this checksum robust to benign
     cross-platform floating-point non-determinism with a quantized fingerprint compared
     under a small tolerance. It flags two distinct active attacks at a true-positive
-    rate of $1.0$ with no false positives on the checksum axis, stable across the
-    fingerprint''s parameters and up to $50$ clients at malicious ratios to $40\%$,
-    for $32\,\mathrm{ms}$ of server work and $4.35\,\mathrm{kB}$ per response. Against
-    a purely passive attacker the only signal is timing, and it is not robust: a cohort-relative
-    test detects only in low-jitter conditions while a false-positive-free per-client
-    baseline is blind, so no configuration delivers both. An attacker that answers
-    the challenge on an untouched copy of the model while tampering with a replica
-    evades the audit entirely. Therefore the checksum is a reliable in-band signal
-    against attackers that do not decouple the audited computation from the attacked
-    one, and it composes with differential privacy, whose accuracy cost we quantify
-    on Texas100, rather than replacing it.'
+    rate of 1.0 with no false positives on the checksum axis, stable across the fingerprint''s
+    parameters and up to 50 clients at malicious ratios to 40\%, for 32\,ms of server
+    work and 4.35\,kB per response. Against a purely passive attacker the only signal
+    is timing, and it is not robust: a cohort-relative test detects only in low-jitter
+    conditions while a false-positive-free per-client baseline is blind, so no configuration
+    delivers both. An attacker that answers the challenge on an untouched copy of
+    the model while tampering with a replica evades the audit entirely. Therefore
+    the checksum is a reliable in-band signal against attackers that do not decouple
+    the audited computation from the attacked one, and it composes with differential
+    privacy, whose accuracy cost we quantify on Texas100, rather than replacing it.'
 - title: 'FedDermaSeg: Federated Learning for Dermatological Image Segmentation'
   date: 2026-10
   url: https://arxiv.org/abs/2610.08574
@@ -116667,12 +116665,12 @@ papers:
     creates open opportunities for different adversaries, such as poisoning attacks,
     Byzantine attacks, and adversarial example attacks. Yet, recent research has disclosed
     that existing poisoning attacks and Byzantine attacks can not achieve satisfactory
-    penetration in realistic FL scenarios caused by strong assumptions, \textit{e.g.,}
-    client selection rate, and the ratio of malicious attackers. In this paper, the
-    transferability of adversarial examples among different client models is analyzed
-    to understand the relation between adversarial examples and clients' data distribution.
-    Moreover, to mitigate the attacks of transferable adversarial examples, we design
-    a defense mechanism stemming from the transferability of model robustness by adversarial
+    penetration in realistic FL scenarios caused by strong assumptions, e.g., client
+    selection rate, and the ratio of malicious attackers. In this paper, the transferability
+    of adversarial examples among different client models is analyzed to understand
+    the relation between adversarial examples and clients' data distribution. Moreover,
+    to mitigate the attacks of transferable adversarial examples, we design a defense
+    mechanism stemming from the transferability of model robustness by adversarial
     training. As a result, through theoretical analysis of transferability, we gain
     insights into adversarial examples and the vulnerability of federated learning
     systems. Our proposed adversarial attack and defense methods are evaluated via
@@ -116835,7 +116833,7 @@ papers:
   abstract: 'Federated learning shares model updates rather than raw data, yet these
     updates can be inverted to reconstruct the clients'' training data. Analytic reconstruction
     attacks, which invert a gradient in closed form, degrade as the batch grows: prior
-    single-round attacks recover only about half of a batch of size $100$ even when
+    single-round attacks recover only about half of a batch of size 100 even when
     the attacker fully controls the network parameters, and known upper bounds limit
     what any such method can recover. We establish a connection between gradient inversion
     and the theory of erasure-correcting codes, and use it to construct attacks that
@@ -116843,11 +116841,11 @@ papers:
     sample''s label, from a single FedSGD round, and certify each recovery without
     ground-truth data. On eight image and tabular benchmarks they outperform prior
     single-round attacks by a wide margin. Even a passive attacker who only observes
-    an honestly trained network recovers $94$--$100\%$ of ImageNet batches at sizes
-    up to $128$, more than prior single-round attacks achieve even with active manipulation
-    of the model, and in the active setting more than $90\%$ is recovered at batch
-    sizes of several hundred. These results show that the privacy leakage of federated
-    learning has been underestimated.'
+    an honestly trained network recovers 94--100\% of ImageNet batches at sizes up
+    to 128, more than prior single-round attacks achieve even with active manipulation
+    of the model, and in the active setting more than 90\% is recovered at batch sizes
+    of several hundred. These results show that the privacy leakage of federated learning
+    has been underestimated.'
 - title: Communication-Efficient Clustered Federated Learning in Non-IID Wireless
     Networks
   date: 2026-10
@@ -117124,24 +117122,23 @@ papers:
     strong reasoning capabilities, but their high inference cost and latency limit
     their use for large-scale data labeling. We study zero-shot text classification
     with semantically meaningful labels and task descriptions, without task-specific
-    labeled examples or classifier feedback. We propose \textbf{SLKR} (Semantic Label
-    Knowledge Retrieval), a label-centric retrieval-augmented generation framework
-    that separates offline knowledge construction from lightweight online inference.
-    Offline, a flagship LLM independently generates label definitions, retrieval keywords,
-    and boundary rules for potentially confusable label pairs, forming a reusable
-    label-knowledge store. Because this construction operates over the label space
-    rather than the input corpus, its one-time flagship cost can be amortized across
-    large-scale inference. Online, hybrid semantic and lexical retrieval first identifies
-    the top-$K$ candidate labels and then selects up to $M$ input-relevant boundary
-    rules connecting candidate-label pairs. A lightweight LLM performs the final classification
-    in a single call using the retrieved definitions and rules. Across three public
-    benchmarks and a real-world multilingual book-classification dataset, SLKR achieves
-    the best results on all four datasets with Qwen3.5-4B and on three of four with
-    Ministral-3-3B, while using compact input contexts and no task-specific labeled
-    examples. Boundary ablations further show that retrieving a small set of input-relevant
-    rules preserves performance close to using all boundaries with substantially less
-    context, supporting efficient reuse of flagship-generated label knowledge for
-    lightweight classification.
+    labeled examples or classifier feedback. We propose SLKR (Semantic Label Knowledge
+    Retrieval), a label-centric retrieval-augmented generation framework that separates
+    offline knowledge construction from lightweight online inference. Offline, a flagship
+    LLM independently generates label definitions, retrieval keywords, and boundary
+    rules for potentially confusable label pairs, forming a reusable label-knowledge
+    store. Because this construction operates over the label space rather than the
+    input corpus, its one-time flagship cost can be amortized across large-scale inference.
+    Online, hybrid semantic and lexical retrieval first identifies the top-K candidate
+    labels and then selects up to M input-relevant boundary rules connecting candidate-label
+    pairs. A lightweight LLM performs the final classification in a single call using
+    the retrieved definitions and rules. Across three public benchmarks and a real-world
+    multilingual book-classification dataset, SLKR achieves the best results on all
+    four datasets with Qwen3.5-4B and on three of four with Ministral-3-3B, while
+    using compact input contexts and no task-specific labeled examples. Boundary ablations
+    further show that retrieving a small set of input-relevant rules preserves performance
+    close to using all boundaries with substantially less context, supporting efficient
+    reuse of flagship-generated label knowledge for lightweight classification.
 - title: 'GRACE: Graph-Grounded Reflective Agent Copilot Engine for Expert-in-the-Loop
     Knowledge Expansion'
   date: 2026-09
@@ -117199,20 +117196,20 @@ papers:
     Generation (RAG) offers a promising way to add structured knowledge to LLMs. However,
     existing fashion KGs are typically restricted to product-level attributes or item
     relations, and fail to capture the broader fashion ecosystem. To bridge these
-    gaps, we propose \textbf{FashionEcoKG}, a comprehensive, domain-wide knowledge
-    graph built with expert-level precision and professionalism. It is constructed
-    through a three-stage agentic pipeline that extracts high-fidelity knowledge cores
-    from authoritative textbooks and strengthens structural connectivity through cross-domain
-    augmentation and generative expansion. To leverage this resource, we further develop
-    \textbf{PG-RAG} (Pruning-Grounding RAG), a training-free framework designed to
-    handle the conceptual density and linguistic noise of fashion queries. Specifically,
-    we introduce a Dual-Granularity Path Re-Ranking (DGPR) module of two stages. The
-    Pruning-based Semantic Ranking (PSR) module distills each query into a skeleton
-    form to improve retrieval recall, while the Grounding-based Agentic Ranking (GAR)
-    performs point-wise scrutiny of candidate paths against the original full query
-    to ensure global relevance. Experiments on a curated fashion QA dataset show that
-    PG-RAG effectively leverages FashionEcoKG to improve retrieval and answer accuracy,
-    outperforming both non-RAG and existing KG-RAG baselines.
+    gaps, we propose FashionEcoKG, a comprehensive, domain-wide knowledge graph built
+    with expert-level precision and professionalism. It is constructed through a three-stage
+    agentic pipeline that extracts high-fidelity knowledge cores from authoritative
+    textbooks and strengthens structural connectivity through cross-domain augmentation
+    and generative expansion. To leverage this resource, we further develop PG-RAG
+    (Pruning-Grounding RAG), a training-free framework designed to handle the conceptual
+    density and linguistic noise of fashion queries. Specifically, we introduce a
+    Dual-Granularity Path Re-Ranking (DGPR) module of two stages. The Pruning-based
+    Semantic Ranking (PSR) module distills each query into a skeleton form to improve
+    retrieval recall, while the Grounding-based Agentic Ranking (GAR) performs point-wise
+    scrutiny of candidate paths against the original full query to ensure global relevance.
+    Experiments on a curated fashion QA dataset show that PG-RAG effectively leverages
+    FashionEcoKG to improve retrieval and answer accuracy, outperforming both non-RAG
+    and existing KG-RAG baselines.
 - title: 'MMKG-R1: Constructing Multimodal Knowledge Graphs via Reinforcement Learning'
   date: 2026-10
   url: https://arxiv.org/abs/2610.19341
@@ -117270,7 +117267,7 @@ papers:
     or on wrong ones, never on both. We then build the two inputs: the model states
     its knowledge as notes, a small policy voices each note with a calibrated confidence,
     a reader answers in two voices, and a selector commits or abstains under a prior
-    $π$ applied as an exact prior shift. With $π$ set to the true share of right contexts,
+    π applied as an exact prior shift. With π set to the true share of right contexts,
     the system is above the best baseline at every mixture of GRACE contexts, by up
     to 26 points. Its overall score is 45.3 and 35.0 (Qwen3.5-35B-A3B, Llama-3.1-8B),
     against 29.4 and 27.5 for the best baseline. On preregistered ClashEval it beats
@@ -117699,7 +117696,7 @@ papers:
     rounds, significantly lowers CAR versus single-shot RAG in 30 of 40 configurations
     (mean 46.4%), with little change in Answer Accuracy (68.5% to 69.3%). Adding query
     rewriting and reranking to hybrid (dense &amp; sparse) retrieval lowers CAR for
-    all 12 models tested. (3) Larger models answer more accurately (Spearman $ρ= +0.60$
+    all 12 models tested. (3) Larger models answer more accurately (Spearman ρ= +0.60
     with total parameters), but neither model size nor release date shows a significant
     association with CAR. (4) Without retrieval, enabling thinking on the same weights
     lowers CAR significantly for 8 of 13 models (by 14% points on average), and the
@@ -117876,8 +117873,8 @@ papers:
     question posed in up to nine forms, including Greek without accents, in capitals
     and in three Latin-script (Greeklish) schemes. With Claude Haiku 4.5 as router
     and answer model, a reconstruction of the platform's tool agent answered 71.6\%
-    of canonical Greek questions correctly and vector RAG 95.3\% (difference $-23.6$
-    percentage points, 95\% CI $-33.1$ to $-15.1$). Letting the router write the vector
+    of canonical Greek questions correctly and vector RAG 95.3\% (difference -23.6
+    percentage points, 95\% CI -33.1 to -15.1). Letting the router write the vector
     query changed nothing, and placing the whole knowledge base of about 26,000 tokens
     in the prompt reached 99.3\%. The tool agent's losses arose in retrieval. Its
     literal searches returned nothing when the router's arguments did not occur verbatim
@@ -118548,15 +118545,15 @@ papers:
     tracking, and narrative synthesis. To systematically address these challenges,
     we introduce Dual-Hypergraph Indexing (DHI), a hierarchical representation framework
     that elevates discrete facts into structured analytical insights. DHI couples
-    a foundational entity-relation factual hypergraph ($H_K$) with an elevated deep-insight
-    hypergraph ($H_D$) via a dual-pathway aggregation algorithm. Specifically, DHI
-    employs: (1) importance-driven hub aggregation via 5-metric topological profiling
-    and adaptive thresholding to capture spatial semantic clusters; and (2) temporal
-    chunk-chain progressive aggregation via sliding-window greedy exploration to track
-    chronological evolutions. Across five benchmarks, DHI achieves state-of-the-art
-    performance, boosting logical coherence by +1.53 on the multidisciplinary Mix
-    benchmark and scoring 85.78\% on complex medical pathology reasoning tasks. DHI
-    provides a robust architecture for next-generation multi-hop RAG.'
+    a foundational entity-relation factual hypergraph (H_K) with an elevated deep-insight
+    hypergraph (H_D) via a dual-pathway aggregation algorithm. Specifically, DHI employs:
+    (1) importance-driven hub aggregation via 5-metric topological profiling and adaptive
+    thresholding to capture spatial semantic clusters; and (2) temporal chunk-chain
+    progressive aggregation via sliding-window greedy exploration to track chronological
+    evolutions. Across five benchmarks, DHI achieves state-of-the-art performance,
+    boosting logical coherence by +1.53 on the multidisciplinary Mix benchmark and
+    scoring 85.78\% on complex medical pathology reasoning tasks. DHI provides a robust
+    architecture for next-generation multi-hop RAG.'
 - title: Constructing Dynamic Master Logic Models as Knowledge Graphs for Complex
     System Diagnostics Using Retrieval-Augmented Large Language Models
   date: 2026-08
@@ -118702,10 +118699,10 @@ papers:
     unifies dense vector search over 4-bit quantised embeddings, BM25 full-text retrieval,
     and knowledge-graph traversal behind a single retrieval API. Quanta makes two
     design commitments, which distinguish it from existing hybrid retrieval stacks.
-    First, signals are combined by \emph{weighted reciprocal rank fusion} rather than
-    by normalising heterogeneous scores onto a shared range, which we argue is ill-posed
-    because such normalisations are query-dependent. Second, the graph is a \emph{candidate
-    expander and not a relevance scorer}: traversal widens the candidate pool, and
+    First, signals are combined by weighted reciprocal rank fusion rather than by
+    normalising heterogeneous scores onto a shared range, which we argue is ill-posed
+    because such normalisations are query-dependent. Second, the graph is a candidate
+    expander and not a relevance scorer: traversal widens the candidate pool, and
     the newly admitted documents are re-scored by the dense indexes under an identifier
     allowlist, so structural adjacency determines what is considered while content
     evidence determines how it ranks.'
@@ -118743,8 +118740,8 @@ papers:
     a curriculum-grounded dataset of 198 items (143 multiple-choice, 55 creative questions)
     spanning all 14 chapters of the NCTB Class 8 science textbook, produced by the
     pipeline and rated by three practicing teachers. TeachMateGPT raises faithfulness
-    (0.68 $\rightarrow$ 0.96) and answer relevancy (0.60 $\rightarrow$ 0.89) over
-    a vanilla RAG baseline.'
+    (0.68 \rightarrow 0.96) and answer relevancy (0.60 \rightarrow 0.89) over a vanilla
+    RAG baseline.'
 - title: 'RECITE: Revising Eligibility Criteria Incorporating Textual Evidence'
   date: 2026-10
   url: https://arxiv.org/abs/2610.41368
@@ -118767,13 +118764,13 @@ papers:
     fifteen LLM configurations under truncated-to-context-window and retrieval-augmented
     generation conditions, on a 3,116-instance sample under an LLM-as-judge protocol
     validated against ten domain experts (judge vs. human quadratic-weighted Cohen's
-    $κ_{qw} = 0.694 \pm 0.096$). The best open-weight model, Gemma 2 9B, achieves
-    $κ_{qw}$-aligned ordinal score $3.0 \pm 0.9$ on a 0--4 scale (normalized 0.742)
-    and the best closed-weight model, GPT-4o, reaches $3.0 \pm 0.8$ (normalized 0.745).
-    Using an agentic literature discovery system, we then identified 44 paper--trial
-    matches across five publications providing trial-design and EC-modification evidence.
-    Our findings suggest that existing clinical knowledge can be operationalized into
-    actionable trial design recommendations.
+    κ_{qw} = 0.694 \pm 0.096). The best open-weight model, Gemma 2 9B, achieves κ_{qw}-aligned
+    ordinal score 3.0 \pm 0.9 on a 0--4 scale (normalized 0.742) and the best closed-weight
+    model, GPT-4o, reaches 3.0 \pm 0.8 (normalized 0.745). Using an agentic literature
+    discovery system, we then identified 44 paper--trial matches across five publications
+    providing trial-design and EC-modification evidence. Our findings suggest that
+    existing clinical knowledge can be operationalized into actionable trial design
+    recommendations.
 - title: 'From Association to Causation: Improving Retrieval Precision of Retrieval-Augmented
     Generation via Causal Relations and an Attention Mechanism'
   date: 2026-08
@@ -119198,17 +119195,16 @@ papers:
     millions of publicly shared skills, existing skill optimization methods largely
     overlook this accumulated knowledge, instead relying solely on expensive agent
     rollouts to iteratively refine skills for a target task. To address this, we propose
-    \textbf{Retrieval-Augmented Skill Optimization (RASO)}, a framework that leverages
-    an external skill corpus as prior knowledge throughout skill optimization. RASO
-    retrieves relevant knowledge from existing skills and adapts it to the target
-    task and harness via Cross-Harness Adaptation, accounting for mismatches in both
-    domain and harness. RASO comprises two complementary stages: \textbf{Retrieval-Augmented
-    Skill Initialization (RASI)} constructs a knowledge-grounded initial skill without
-    requiring agent rollouts, while \textbf{Retrieval-Augmented Skill Update (RASU)}
-    iteratively refines the skill by retrieving external knowledge guided by execution
-    feedback. Across four agent benchmarks and two models, extensive experiments show
-    that RASO consistently outperforms baselines without retrieval-augmented skill
-    initialization and updating.'
+    Retrieval-Augmented Skill Optimization (RASO), a framework that leverages an external
+    skill corpus as prior knowledge throughout skill optimization. RASO retrieves
+    relevant knowledge from existing skills and adapts it to the target task and harness
+    via Cross-Harness Adaptation, accounting for mismatches in both domain and harness.
+    RASO comprises two complementary stages: Retrieval-Augmented Skill Initialization
+    (RASI) constructs a knowledge-grounded initial skill without requiring agent rollouts,
+    while Retrieval-Augmented Skill Update (RASU) iteratively refines the skill by
+    retrieving external knowledge guided by execution feedback. Across four agent
+    benchmarks and two models, extensive experiments show that RASO consistently outperforms
+    baselines without retrieval-augmented skill initialization and updating.'
 - title: 'SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges'
   date: 2026-08
   url: https://arxiv.org/abs/2608.12129
@@ -125809,8 +125805,8 @@ papers:
     online questionnaire, which included self-reported anthropometric parameters.
     Data analysis included descriptive statistics and bivariate analyses (chi-square
     tests or Fisher’s exact tests) to evaluate factors associated with obesity, with
-    the level of significance set at \(\:p<0.05\) . Advanced multivariable modelling
-    was not performed due to sample size constraints. The overall prevalence of obesity
+    the level of significance set at \:p<0.05 . Advanced multivariable modelling was
+    not performed due to sample size constraints. The overall prevalence of obesity
     (BMI ≥ 30 kg/m²) among participants with complete BMI data was 37.7% (81/215).
     Obesity prevalence was higher among females (38.0%) and HCWs aged ≥ 40 years (41.0%).
     Bivariate analysis revealed that having a past medical history was a significant
@@ -127989,20 +127985,19 @@ papers:
     compare four designs (a function-calling single agent, a skill-augmented agent,
     centralized multi-agent orchestration, and a triage swarm; eight arms) across
     13 enterprise SOPs, and introduce a skill-definition quality rubric to build matched
-    high and low-quality skill corpora. Three takeaways emerge. (1)~\textbf{There
-    is no universal best architecture; the right choice is SOP-dependent.} On a given
-    SOP, task success ranges from under $10\%$ on the hardest to near $100\%$ on the
-    easiest; no architecture is statistically separable in aggregate, and added structure
-    only plausibly pays off on complex, branching SOPs (a directional, not yet significant,
-    trend). (2)~\textbf{Added architecture cost must be justified by a task-success
-    gain.} Every coordinated arm (multi-agent or skill-augmented) spends $1.4$--$4.7\times$
-    the tokens and $2.6$--$5.8\times$ the latency of the single agent for gains that
-    are usually small and rarely significant, making the single agent the efficient
-    default; high-quality skills do lift success (to $73.1\%$ from $67.4\%$) while
-    degraded skills fall below it. (3)~\textbf{Implementation quality outweighs the
-    single- versus multi-agent choice.} A plausible multi-agent implementation loses
-    to the single agent, yet a targeted redesign of it becomes the only arm to significantly
-    beat the baseline ($75.6\%$ vs.\ $67.4\%$).'
+    high and low-quality skill corpora. Three takeaways emerge. (1)~There is no universal
+    best architecture; the right choice is SOP-dependent. On a given SOP, task success
+    ranges from under 10\% on the hardest to near 100\% on the easiest; no architecture
+    is statistically separable in aggregate, and added structure only plausibly pays
+    off on complex, branching SOPs (a directional, not yet significant, trend). (2)~Added
+    architecture cost must be justified by a task-success gain. Every coordinated
+    arm (multi-agent or skill-augmented) spends 1.4--4.7\times the tokens and 2.6--5.8\times
+    the latency of the single agent for gains that are usually small and rarely significant,
+    making the single agent the efficient default; high-quality skills do lift success
+    (to 73.1\% from 67.4\%) while degraded skills fall below it. (3)~Implementation
+    quality outweighs the single- versus multi-agent choice. A plausible multi-agent
+    implementation loses to the single agent, yet a targeted redesign of it becomes
+    the only arm to significantly beat the baseline (75.6\% vs.\ 67.4\%).'
 - title: 'PARLEY: Evaluating LLM Collaboration Through Cooperative Asymmetric Puzzles'
   date: 2026-11
   url: https://arxiv.org/abs/2611.14242
@@ -128333,7 +128328,7 @@ papers:
     its estimated standard deviation. Experiments on two datasets with two identifier
     schemes show that both corrections substantially improve catalog coverage and
     exposure evenness. Compared with training on the uncorrected CF reward, our corrections
-    increase the number of distinct items ranked first across users by up to $9.8\times$,
+    increase the number of distinct items ranked first across users by up to 9.8\times,
     while maintaining comparable ranking accuracy. Code is available at https://anonymous.4open.science/r/LLM4Rec-CF-Bias-27EF/.'
 - title: 'COVE: A Task-Adaptive, Code-Based Ensemble for Proactive Verification of
     LLM Outputs'
@@ -128485,7 +128480,7 @@ papers:
     a property specific to user-level DP, where privacy sensitivity depends on how
     client updates are constructed, to empower convergence. ByzULDP achieves the order-optimal
     convergence bound for strongly-convex objectives, with vanishing error terms decaying
-    at the optimal $O(1/T)$ and $O(1/\sqrt{T})$ rates for strongly-convex and non-convex
+    at the optimal O(1/T) and O(1/\sqrt{T}) rates for strongly-convex and non-convex
     objectives, respectively. We corroborate our analysis with numerical experiments
     on real-world datasets across diverse privacy budgets.
 - title: 'Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness
@@ -128789,7 +128784,7 @@ papers:
     queries in a strict black-box setting. Our adaptive dissimilarity threshold calibration
     systematically forces queries into unexplored semantic regions of the target database,
     enabling extraction with fewer queries. Specifically, to extract half of the target
-    knowledge base, our method requires up to 6.77$\times$ fewer queries than existing
+    knowledge base, our method requires up to 6.77\times fewer queries than existing
     approaches. Furthermore, within a fixed query budget, our method recovers up to
     96.9%, outperforming the closest approach by 7.7-19.9%. We further evaluate SNAPRAG
     against active defenses, where it remains the leading attack on four of five defended
@@ -129179,12 +129174,12 @@ papers:
     including retrieval-augmented generation (RAG), can provide access to newly available
     evidence, but retrieved information may be irrelevant, incomplete, or conflicting.
     As a result, external retrieval can in turn degrade the factual accuracy and evidence
-    grounding of LLM outputs. To address this challenge, we propose \textbf{CLEAR},
-    an agentic framework for cross-source evidence adjudication in LLMs in medicine.
-    CLEAR independently generates candidate answers from three complementary pathways---parametric
-    knowledge, locally curated corpora, and dynamically retrieved evidence---reflecting
-    three common sources of information available to LLMs. An aggregation verifier
-    jointly evaluates the candidates, supporting evidence, provenance, and source-quality
+    grounding of LLM outputs. To address this challenge, we propose CLEAR, an agentic
+    framework for cross-source evidence adjudication in LLMs in medicine. CLEAR independently
+    generates candidate answers from three complementary pathways---parametric knowledge,
+    locally curated corpora, and dynamically retrieved evidence---reflecting three
+    common sources of information available to LLMs. An aggregation verifier jointly
+    evaluates the candidates, supporting evidence, provenance, and source-quality
     information to identify agreement and conflict across sources. An adjudication
     module then determines whether the current conclusion should be preserved or revised
     through complementary override-guard and challenge-audit mechanisms, while unresolved

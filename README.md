@@ -172,22 +172,22 @@ Sources: **arXiv** 1396 (38%).
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| ai-llm | **468** | 458 | ████████████ |
-| open-source | **396** | 249 | ██████████░░ |
+| ai-llm | **468** | 437 | ████████████ |
+| open-source | **396** | 239 | ██████████░░ |
 | employee-wellbeing | **384** | 384 | ██████████░░ |
-| adoption-change | **264** | 264 | ███████░░░░░ |
-| interoperability | **256** | 162 | ███████░░░░░ |
+| adoption-change | **264** | 263 | ███████░░░░░ |
+| interoperability | **256** | 155 | ███████░░░░░ |
 | survey | **253** | 253 | ██████░░░░░░ |
 | method | **232** | 232 | ██████░░░░░░ |
 | evaluation | **210** | 208 | █████░░░░░░░ |
-| tooling | **199** | 199 | █████░░░░░░░ |
-| hybrid-work | **194** | 186 | █████░░░░░░░ |
-| federated-privacy | **192** | 192 | █████░░░░░░░ |
-| digital-transformation | **160** | 152 | ████░░░░░░░░ |
+| tooling | **199** | 198 | █████░░░░░░░ |
+| hybrid-work | **194** | 185 | █████░░░░░░░ |
+| federated-privacy | **192** | 181 | █████░░░░░░░ |
+| digital-transformation | **160** | 151 | ████░░░░░░░░ |
 | public-sector | **157** | 157 | ████░░░░░░░░ |
 | collaboration | **83** | 77 | ██░░░░░░░░░░ |
 | data-sovereignty | **70** | 50 | ██░░░░░░░░░░ |
-| security-compliance | **49** | 28 | █░░░░░░░░░░░ |
+| security-compliance | **49** | 26 | █░░░░░░░░░░░ |
 | identity-access | **41** | 41 | █░░░░░░░░░░░ |
 | digital-workplace | **32** | 8 | █░░░░░░░░░░░ |
 | sme-adoption | **8** | 8 | █░░░░░░░░░░░ |
@@ -219,38 +219,38 @@ Sources: **arXiv** 1396 (38%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Digital Transformation | 160 | 12.7/mo | 95% | 15195 |
-| Ai Llm | 468 | 38.2/mo | 98% | 7631 |
-| Hybrid Work | 194 | 15.5/mo | 96% | 6196 |
+| Adoption Change | 264 | 21.9/mo | 100% | 26300 |
+| Tooling | 199 | 16.5/mo | 100% | 19800 |
+| Digital Transformation | 160 | 12.6/mo | 94% | 7544 |
+| Hybrid Work | 194 | 15.4/mo | 95% | 4620 |
+| Federated Privacy | 192 | 15.1/mo | 94% | 1640 |
+| Ai Llm | 468 | 36.4/mo | 93% | 1612 |
 | Collaboration | 83 | 6.4/mo | 93% | 1533 |
 | Data Sovereignty | 70 | 4.2/mo | 71% | 1221 |
-| Open Source | 396 | 20.8/mo | 63% | 309 |
-| Interoperability | 256 | 13.5/mo | 63% | 202 |
-| Security Compliance | 49 | 2.3/mo | 57% | 172 |
+| Open Source | 396 | 19.9/mo | 60% | 267 |
+| Interoperability | 256 | 12.9/mo | 60% | 167 |
+| Security Compliance | 49 | 2.2/mo | 53% | 139 |
 | Digital Workplace | 32 | 0.7/mo | 25% | 125 |
-| Adoption Change | 264 | 22.0/mo | 100% | 100 |
 | Employee Wellbeing | 384 | 32.0/mo | 100% | 100 |
-| Federated Privacy | 192 | 16.0/mo | 100% | 100 |
 | Identity Access | 41 | 3.4/mo | 100% | 100 |
 | Method | 232 | 19.3/mo | 100% | 100 |
 | Public Sector | 157 | 13.1/mo | 100% | 100 |
 | Sme Adoption | 8 | 0.7/mo | 100% | 100 |
 | Survey | 253 | 21.1/mo | 100% | 100 |
-| Tooling | 199 | 16.6/mo | 100% | 100 |
 | Evaluation | 210 | 17.3/mo | 99% | 99 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| employee well-being | 353 | 1.1 |
-| employee engagement | 164 | 1.1 |
-| psychological safety | 130 | 1.1 |
-| occupational health | 89 | 1.1 |
-| change management | 30 | 1.1 |
-| retrieval augmented | 20 | 1.1 |
-| self-hosted | 8 | 1.1 |
-| workplace | 2074 | 1.09 |
+| employee well-being | 353 | 1.12 |
+| employee engagement | 164 | 1.12 |
+| psychological safety | 130 | 1.12 |
+| occupational health | 89 | 1.12 |
+| self-hosted | 8 | 1.12 |
+| workplace | 2074 | 1.11 |
+| education | 538 | 1.11 |
+| productivity | 368 | 1.11 |
 
 ### Top venues
 
@@ -277,7 +277,7 @@ Sources: **arXiv** 1396 (38%).
 | `identity-access/application` | 1 |
 | `public-sector/development` | 1 |
 
-*Generated 2026-11 by `scripts/standard_stats.py`.*
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 

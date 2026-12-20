@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-11-13  
+**Generated:** 2026-12-20  
 **Corpus:** 3,648 papers across 19 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -29,18 +29,18 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Digital Transformation | 160 | 152 | 1 | +15100% | 95% | 12.7 |
-| Ai Llm | 468 | 458 | 6 | +7533% | 98% | 38.2 |
-| Hybrid Work | 194 | 186 | 3 | +6100% | 96% | 15.5 |
+| Adoption Change | 264 | 263 | 1 | +26200% | 100% | 21.9 |
+| Tooling | 199 | 198 | 1 | +19700% | 100% | 16.5 |
+| Digital Transformation | 160 | 151 | 2 | +7450% | 94% | 12.6 |
+| Hybrid Work | 194 | 185 | 4 | +4525% | 95% | 15.4 |
+| Federated Privacy | 192 | 181 | 11 | +1546% | 94% | 15.1 |
+| Ai Llm | 468 | 437 | 27 | +1518% | 93% | 36.4 |
 | Collaboration | 83 | 77 | 5 | +1440% | 93% | 6.4 |
 | Data Sovereignty | 70 | 50 | 4 | +1150% | 71% | 4.2 |
-| Open Source | 396 | 249 | 72 | +246% | 63% | 20.8 |
-| Interoperability | 256 | 162 | 68 | +138% | 63% | 13.5 |
-| Security Compliance | 49 | 28 | 13 | +115% | 57% | 2.3 |
+| Open Source | 396 | 239 | 78 | +206% | 60% | 19.9 |
+| Interoperability | 256 | 155 | 75 | +107% | 60% | 12.9 |
+| Security Compliance | 49 | 26 | 14 | +86% | 53% | 2.2 |
 | Digital Workplace | 32 | 8 | 4 | +100% | 25% | 0.7 |
-| Adoption Change | 264 | 264 | 0 | — | 100% | 22.0 |
-| Employee Wellbeing | 384 | 384 | 0 | — | 100% | 32.0 |
-| Federated Privacy | 192 | 192 | 0 | — | 100% | 16.0 |
 
 ---
 

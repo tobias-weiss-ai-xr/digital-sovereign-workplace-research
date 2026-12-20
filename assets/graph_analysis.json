@@ -12,12 +12,12 @@
     "id": "adoption-change",
     "name": "Adoption Change",
     "total": 264,
-    "recent": 264,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 22.0,
-    "score": 100.0
+    "recent": 263,
+    "prior": 1,
+    "growth_pct": 26200.0,
+    "recent_share": 0.996,
+    "papers_per_month": 21.9,
+    "score": 26299.6
    }
   },
   {
@@ -35,12 +35,12 @@
     "id": "ai-llm",
     "name": "Ai Llm",
     "total": 468,
-    "recent": 458,
-    "prior": 6,
-    "growth_pct": 7533.3,
-    "recent_share": 0.979,
-    "papers_per_month": 38.2,
-    "score": 7631.2
+    "recent": 437,
+    "prior": 27,
+    "growth_pct": 1518.5,
+    "recent_share": 0.934,
+    "papers_per_month": 36.4,
+    "score": 1611.9
    }
   },
   {
@@ -107,12 +107,12 @@
     "id": "digital-transformation",
     "name": "Digital Transformation",
     "total": 160,
-    "recent": 152,
-    "prior": 1,
-    "growth_pct": 15100.0,
-    "recent_share": 0.95,
-    "papers_per_month": 12.7,
-    "score": 15195.0
+    "recent": 151,
+    "prior": 2,
+    "growth_pct": 7450.0,
+    "recent_share": 0.944,
+    "papers_per_month": 12.6,
+    "score": 7544.4
    }
   },
   {
@@ -194,12 +194,12 @@
     "id": "federated-privacy",
     "name": "Federated Privacy",
     "total": 192,
-    "recent": 192,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 16.0,
-    "score": 100.0
+    "recent": 181,
+    "prior": 11,
+    "growth_pct": 1545.5,
+    "recent_share": 0.943,
+    "papers_per_month": 15.1,
+    "score": 1639.8
    }
   },
   {
@@ -216,12 +216,12 @@
     "id": "hybrid-work",
     "name": "Hybrid Work",
     "total": 194,
-    "recent": 186,
-    "prior": 3,
-    "growth_pct": 6100.0,
-    "recent_share": 0.959,
-    "papers_per_month": 15.5,
-    "score": 6195.9
+    "recent": 185,
+    "prior": 4,
+    "growth_pct": 4525.0,
+    "recent_share": 0.954,
+    "papers_per_month": 15.4,
+    "score": 4620.4
    }
   },
   {
@@ -258,12 +258,12 @@
     "id": "interoperability",
     "name": "Interoperability",
     "total": 256,
-    "recent": 162,
-    "prior": 68,
-    "growth_pct": 138.2,
-    "recent_share": 0.633,
-    "papers_per_month": 13.5,
-    "score": 201.5
+    "recent": 155,
+    "prior": 75,
+    "growth_pct": 106.7,
+    "recent_share": 0.605,
+    "papers_per_month": 12.9,
+    "score": 167.2
    }
   },
   {
@@ -305,12 +305,12 @@
     "id": "open-source",
     "name": "Open Source",
     "total": 396,
-    "recent": 249,
-    "prior": 72,
-    "growth_pct": 245.8,
-    "recent_share": 0.629,
-    "papers_per_month": 20.8,
-    "score": 308.7
+    "recent": 239,
+    "prior": 78,
+    "growth_pct": 206.4,
+    "recent_share": 0.604,
+    "papers_per_month": 19.9,
+    "score": 266.8
    }
   },
   {
@@ -346,12 +346,12 @@
     "id": "security-compliance",
     "name": "Security Compliance",
     "total": 49,
-    "recent": 28,
-    "prior": 13,
-    "growth_pct": 115.4,
-    "recent_share": 0.571,
-    "papers_per_month": 2.3,
-    "score": 172.5
+    "recent": 26,
+    "prior": 14,
+    "growth_pct": 85.7,
+    "recent_share": 0.531,
+    "papers_per_month": 2.2,
+    "score": 138.8
    }
   },
   {
@@ -404,12 +404,12 @@
     "id": "tooling",
     "name": "Tooling",
     "total": 199,
-    "recent": 199,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 16.6,
-    "score": 100.0
+    "recent": 198,
+    "prior": 1,
+    "growth_pct": 19700.0,
+    "recent_share": 0.995,
+    "papers_per_month": 16.5,
+    "score": 19799.5
    }
   }
  ],
@@ -18764,106 +18764,106 @@
    "keyword": "employee well-being",
    "recent": 353,
    "total": 353,
-   "burst_score": 1.1,
-   "recent_share": 0.1067
+   "burst_score": 1.12,
+   "recent_share": 0.1085
   },
   {
    "keyword": "employee engagement",
    "recent": 164,
    "total": 164,
-   "burst_score": 1.1,
-   "recent_share": 0.0496
+   "burst_score": 1.12,
+   "recent_share": 0.0504
   },
   {
    "keyword": "psychological safety",
    "recent": 130,
    "total": 130,
-   "burst_score": 1.1,
-   "recent_share": 0.0393
+   "burst_score": 1.12,
+   "recent_share": 0.04
   },
   {
    "keyword": "occupational health",
    "recent": 89,
    "total": 89,
-   "burst_score": 1.1,
-   "recent_share": 0.0269
-  },
-  {
-   "keyword": "change management",
-   "recent": 30,
-   "total": 30,
-   "burst_score": 1.1,
-   "recent_share": 0.0091
-  },
-  {
-   "keyword": "retrieval augmented",
-   "recent": 20,
-   "total": 20,
-   "burst_score": 1.1,
-   "recent_share": 0.006
+   "burst_score": 1.12,
+   "recent_share": 0.0274
   },
   {
    "keyword": "self-hosted",
    "recent": 8,
    "total": 8,
-   "burst_score": 1.1,
-   "recent_share": 0.0024
+   "burst_score": 1.12,
+   "recent_share": 0.0025
   },
   {
    "keyword": "workplace",
    "recent": 2074,
    "total": 2103,
-   "burst_score": 1.09,
-   "recent_share": 0.627
+   "burst_score": 1.11,
+   "recent_share": 0.6376
   },
   {
    "keyword": "education",
-   "recent": 539,
+   "recent": 538,
    "total": 545,
-   "burst_score": 1.09,
-   "recent_share": 0.1629
+   "burst_score": 1.11,
+   "recent_share": 0.1654
   },
   {
    "keyword": "productivity",
    "recent": 368,
    "total": 371,
-   "burst_score": 1.09,
-   "recent_share": 0.1112
-  },
-  {
-   "keyword": "digital transformation",
-   "recent": 415,
-   "total": 425,
-   "burst_score": 1.08,
-   "recent_share": 0.1255
+   "burst_score": 1.11,
+   "recent_share": 0.1131
   },
   {
    "keyword": "hybrid work",
-   "recent": 235,
+   "recent": 234,
    "total": 239,
-   "burst_score": 1.08,
-   "recent_share": 0.071
+   "burst_score": 1.1,
+   "recent_share": 0.0719
   },
   {
    "keyword": "remote work",
-   "recent": 177,
+   "recent": 176,
    "total": 180,
-   "burst_score": 1.08,
-   "recent_share": 0.0535
+   "burst_score": 1.1,
+   "recent_share": 0.0541
+  },
+  {
+   "keyword": "public sector",
+   "recent": 85,
+   "total": 87,
+   "burst_score": 1.1,
+   "recent_share": 0.0261
+  },
+  {
+   "keyword": "review",
+   "recent": 712,
+   "total": 735,
+   "burst_score": 1.09,
+   "recent_share": 0.2189
+  },
+  {
+   "keyword": "digital transformation",
+   "recent": 414,
+   "total": 425,
+   "burst_score": 1.09,
+   "recent_share": 0.1273
   },
   {
    "keyword": "identity",
-   "recent": 172,
+   "recent": 171,
    "total": 176,
-   "burst_score": 1.08,
-   "recent_share": 0.052
+   "burst_score": 1.09,
+   "recent_share": 0.0526
   },
   {
    "keyword": "government",
-   "recent": 128,
+   "recent": 127,
    "total": 131,
-   "burst_score": 1.08,
-   "recent_share": 0.0387
+   "burst_score": 1.09,
+   "recent_share": 0.039
   }
  ]
 }
