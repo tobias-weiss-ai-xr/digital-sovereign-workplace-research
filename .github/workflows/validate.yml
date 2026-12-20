@@ -1,3 +1,4 @@
+# CI runner re-registered 2026-12-20 (ci-host fleet)
 permissions:
   contents: write  # generated-outputs heal pushes artifacts
 
