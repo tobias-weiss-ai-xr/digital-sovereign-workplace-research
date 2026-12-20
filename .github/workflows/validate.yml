@@ -159,3 +159,5 @@ jobs:
 # re-trigger 2: runner ci-host online since 11:06Z
 
 # ci: runner re-provisioned cache-free 2026-12-20
+
+# ci: trigger post-pages-enable 2026-12-20
