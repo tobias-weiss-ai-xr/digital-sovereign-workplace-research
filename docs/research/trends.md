@@ -1,46 +1,46 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-28  
-**Window:** since 2025-12 — 3253 of 3648 papers
+**Generated:** 2026-12-29  
+**Window:** since 2025-12 — 4001 of 5464 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| workplace | 2074 | 2103 | 1.1× |
-| review | 712 | 735 | 1.1× |
-| education | 538 | 545 | 1.1× |
-| survey | 442 | 460 | 1.1× |
-| digital transformation | 414 | 425 | 1.1× |
-| productivity | 368 | 371 | 1.1× |
-| employee well-being | 353 | 353 | 1.1× |
-| hybrid work | 234 | 239 | 1.1× |
-| case study | 178 | 185 | 1.1× |
-| remote work | 176 | 180 | 1.1× |
-| identity | 171 | 176 | 1.1× |
-| digital workplace | 166 | 173 | 1.1× |
-| employee engagement | 164 | 164 | 1.1× |
-| psychological safety | 130 | 130 | 1.1× |
-| government | 127 | 131 | 1.1× |
+| psychological safety | 166 | 188 | 1.2× |
+| autonomous agent | 95 | 111 | 1.2× |
+| federation | 29 | 34 | 1.2× |
+| retrieval augmented | 19 | 22 | 1.2× |
+| self-hosted | 8 | 9 | 1.2× |
+| education | 632 | 779 | 1.1× |
+| evaluation | 586 | 721 | 1.1× |
+| language model | 428 | 526 | 1.1× |
+| architecture | 400 | 505 | 1.1× |
+| federated learning | 220 | 286 | 1.1× |
+| occupational health | 103 | 123 | 1.1× |
+| workplace | 2711 | 3669 | 1.0× |
+| platform | 955 | 1329 | 1.0× |
+| review | 884 | 1150 | 1.0× |
+| collaboration | 751 | 1065 | 1.0× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `identity-access/method` | 1 | 1 | 100% |
-| `adoption-change/application` | 17 | 17 | 100% |
-| `digital-workplace/systems` | 1 | 1 | 100% |
-| `data-sovereignty/method` | 1 | 1 | 100% |
-| `collaboration/method` | 7 | 7 | 100% |
-| `collaboration/theory` | 53 | 53 | 100% |
-| `collaboration/application` | 2 | 2 | 100% |
-| `identity-access/systems` | 3 | 3 | 100% |
-| `identity-access/theory` | 36 | 36 | 100% |
-| `identity-access/application` | 1 | 1 | 100% |
-| `interoperability/theory` | 27 | 27 | 100% |
-| `open-source/theory` | 14 | 14 | 100% |
-| `open-source/method` | 2 | 2 | 100% |
-| `public-sector/theory` | 125 | 125 | 100% |
-| `public-sector/method` | 16 | 16 | 100% |
+| `digital-workplace/systems` | 3 | 3 | 100% |
+| `public-sector/application` | 12 | 12 | 100% |
+| `public-sector/development` | 1 | 1 | 100% |
+| `sme-adoption/evaluation` | 1 | 1 | 100% |
+| `adoption-change/mechanism` | 2 | 2 | 100% |
+| `adoption-change/evaluation` | 2 | 2 | 100% |
+| `evaluation/survey` | 1 | 1 | 100% |
+| `method/evaluation` | 2 | 2 | 100% |
+| `method/systems` | 1 | 1 | 100% |
+| `tooling/evaluation` | 2 | 2 | 100% |
+| `hybrid-work/evaluation` | 2 | 2 | 100% |
+| `employee-wellbeing/development` | 4 | 4 | 100% |
+| `security-compliance/method` | 1 | 1 | 100% |
+| `evaluation/development` | 1 | 1 | 100% |
+| `survey/evaluation` | 2 | 2 | 100% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

@@ -3,71 +3,92 @@
   {
    "id": "adoption-change",
    "name": "Adoption & Change",
-   "count": 264,
+   "count": 436,
    "trajectory": {
-    "2025": 1,
-    "2026": 263
+    "2024": 35,
+    "2025": 73,
+    "2026": 328
    },
    "momentum": {
     "id": "adoption-change",
     "name": "Adoption Change",
-    "total": 264,
-    "recent": 263,
-    "prior": 1,
-    "growth_pct": 26200.0,
-    "recent_share": 0.996,
-    "papers_per_month": 21.9,
-    "score": 26299.6
+    "total": 436,
+    "recent": 335,
+    "prior": 68,
+    "growth_pct": 392.6,
+    "recent_share": 0.768,
+    "papers_per_month": 27.9,
+    "score": 469.4
    }
   },
   {
    "id": "ai-llm",
    "name": "AI & Language Models",
-   "count": 468,
+   "count": 492,
    "trajectory": {
     "2019": 1,
     "2023": 1,
-    "2024": 2,
-    "2025": 44,
-    "2026": 420
+    "2024": 5,
+    "2025": 57,
+    "2026": 428
    },
    "momentum": {
     "id": "ai-llm",
     "name": "Ai Llm",
-    "total": 468,
-    "recent": 437,
-    "prior": 27,
-    "growth_pct": 1518.5,
-    "recent_share": 0.934,
-    "papers_per_month": 36.4,
-    "score": 1611.9
+    "total": 492,
+    "recent": 447,
+    "prior": 38,
+    "growth_pct": 1076.3,
+    "recent_share": 0.909,
+    "papers_per_month": 37.2,
+    "score": 1167.2
+   }
+  },
+  {
+   "id": "architecture",
+   "name": "Architecture & Infrastructure",
+   "count": 1,
+   "trajectory": {
+    "2026": 1
+   },
+   "momentum": {
+    "id": "architecture",
+    "name": "Architecture",
+    "total": 1,
+    "recent": 1,
+    "prior": 0,
+    "growth_pct": null,
+    "recent_share": 1.0,
+    "papers_per_month": 0.1,
+    "score": 100.0
    }
   },
   {
    "id": "collaboration",
    "name": "Collaboration & Productivity",
-   "count": 83,
+   "count": 246,
    "trajectory": {
     "2023": 1,
-    "2025": 7,
-    "2026": 75
+    "2024": 13,
+    "2025": 87,
+    "2026": 145
    },
    "momentum": {
     "id": "collaboration",
     "name": "Collaboration",
-    "total": 83,
-    "recent": 77,
-    "prior": 5,
-    "growth_pct": 1440.0,
-    "recent_share": 0.928,
-    "papers_per_month": 6.4,
-    "score": 1532.8
+    "total": 246,
+    "recent": 161,
+    "prior": 74,
+    "growth_pct": 117.6,
+    "recent_share": 0.654,
+    "papers_per_month": 13.4,
+    "score": 183.0
    }
   },
   {
    "id": "data-sovereignty",
    "name": "Data Sovereignty",
-   "count": 70,
+   "count": 95,
    "trajectory": {
     "2013": 1,
     "2014": 1,
@@ -75,50 +96,50 @@
     "2017": 5,
     "2020": 3,
     "2023": 2,
-    "2024": 1,
-    "2025": 6,
-    "2026": 48
+    "2024": 3,
+    "2025": 12,
+    "2026": 65
    },
    "momentum": {
     "id": "data-sovereignty",
     "name": "Data Sovereignty",
-    "total": 70,
-    "recent": 50,
-    "prior": 4,
-    "growth_pct": 1150.0,
-    "recent_share": 0.714,
-    "papers_per_month": 4.2,
-    "score": 1221.4
+    "total": 95,
+    "recent": 67,
+    "prior": 10,
+    "growth_pct": 570.0,
+    "recent_share": 0.705,
+    "papers_per_month": 5.6,
+    "score": 640.5
    }
   },
   {
    "id": "digital-transformation",
    "name": "Digital Transformation",
-   "count": 160,
+   "count": 251,
    "trajectory": {
     "2003": 1,
     "2020": 2,
     "2022": 3,
-    "2024": 1,
-    "2025": 7,
-    "2026": 146
+    "2024": 24,
+    "2025": 45,
+    "2026": 176
    },
    "momentum": {
     "id": "digital-transformation",
     "name": "Digital Transformation",
-    "total": 160,
-    "recent": 151,
-    "prior": 2,
-    "growth_pct": 7450.0,
-    "recent_share": 0.944,
-    "papers_per_month": 12.6,
-    "score": 7544.4
+    "total": 251,
+    "recent": 186,
+    "prior": 38,
+    "growth_pct": 389.5,
+    "recent_share": 0.741,
+    "papers_per_month": 15.5,
+    "score": 463.6
    }
   },
   {
    "id": "digital-workplace",
    "name": "Digital Workplace",
-   "count": 32,
+   "count": 38,
    "trajectory": {
     "2013": 1,
     "2018": 4,
@@ -127,168 +148,175 @@
     "2022": 2,
     "2023": 4,
     "2024": 4,
-    "2025": 4,
-    "2026": 8
+    "2025": 6,
+    "2026": 12
    },
    "momentum": {
     "id": "digital-workplace",
     "name": "Digital Workplace",
-    "total": 32,
-    "recent": 8,
-    "prior": 4,
-    "growth_pct": 100.0,
-    "recent_share": 0.25,
-    "papers_per_month": 0.7,
-    "score": 125.0
+    "total": 38,
+    "recent": 13,
+    "prior": 5,
+    "growth_pct": 160.0,
+    "recent_share": 0.342,
+    "papers_per_month": 1.1,
+    "score": 194.2
    }
   },
   {
    "id": "employee-wellbeing",
    "name": "Employee Well-being",
-   "count": 384,
+   "count": 545,
    "trajectory": {
-    "2025": 2,
-    "2026": 382
+    "2024": 43,
+    "2025": 76,
+    "2026": 426
    },
    "momentum": {
     "id": "employee-wellbeing",
     "name": "Employee Wellbeing",
-    "total": 384,
-    "recent": 384,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 32.0,
-    "score": 100.0
+    "total": 545,
+    "recent": 435,
+    "prior": 73,
+    "growth_pct": 495.9,
+    "recent_share": 0.798,
+    "papers_per_month": 36.2,
+    "score": 575.7
    }
   },
   {
    "id": "evaluation",
    "name": "Evaluation & Case Studies",
-   "count": 210,
+   "count": 398,
    "trajectory": {
-    "2024": 2,
-    "2026": 208
+    "2024": 38,
+    "2025": 92,
+    "2026": 268
    },
    "momentum": {
     "id": "evaluation",
     "name": "Evaluation",
-    "total": 210,
-    "recent": 208,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.99,
-    "papers_per_month": 17.3,
-    "score": 99.0
+    "total": 398,
+    "recent": 276,
+    "prior": 89,
+    "growth_pct": 210.1,
+    "recent_share": 0.693,
+    "papers_per_month": 23.0,
+    "score": 279.4
    }
   },
   {
    "id": "federated-privacy",
    "name": "Federated & Privacy-Preserving",
-   "count": 192,
+   "count": 228,
    "trajectory": {
-    "2025": 22,
-    "2026": 170
+    "2024": 9,
+    "2025": 39,
+    "2026": 180
    },
    "momentum": {
     "id": "federated-privacy",
     "name": "Federated Privacy",
-    "total": 192,
-    "recent": 181,
-    "prior": 11,
-    "growth_pct": 1545.5,
-    "recent_share": 0.943,
-    "papers_per_month": 15.1,
-    "score": 1639.8
+    "total": 228,
+    "recent": 193,
+    "prior": 26,
+    "growth_pct": 642.3,
+    "recent_share": 0.846,
+    "papers_per_month": 16.1,
+    "score": 726.9
    }
   },
   {
    "id": "hybrid-work",
    "name": "Hybrid & Remote Work",
-   "count": 194,
+   "count": 370,
    "trajectory": {
     "2017": 3,
-    "2024": 2,
-    "2025": 7,
-    "2026": 182
+    "2024": 36,
+    "2025": 93,
+    "2026": 238
    },
    "momentum": {
     "id": "hybrid-work",
     "name": "Hybrid Work",
-    "total": 194,
-    "recent": 185,
-    "prior": 4,
-    "growth_pct": 4525.0,
-    "recent_share": 0.954,
-    "papers_per_month": 15.4,
-    "score": 4620.4
+    "total": 370,
+    "recent": 250,
+    "prior": 83,
+    "growth_pct": 201.2,
+    "recent_share": 0.676,
+    "papers_per_month": 20.8,
+    "score": 268.8
    }
   },
   {
    "id": "identity-access",
    "name": "Identity & Access",
-   "count": 41,
+   "count": 151,
    "trajectory": {
-    "2026": 41
+    "2024": 22,
+    "2025": 45,
+    "2026": 84
    },
    "momentum": {
     "id": "identity-access",
     "name": "Identity Access",
-    "total": 41,
-    "recent": 41,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 3.4,
-    "score": 100.0
+    "total": 151,
+    "recent": 91,
+    "prior": 40,
+    "growth_pct": 127.5,
+    "recent_share": 0.603,
+    "papers_per_month": 7.6,
+    "score": 187.8
    }
   },
   {
    "id": "interoperability",
    "name": "Interoperability & Standards",
-   "count": 256,
+   "count": 309,
    "trajectory": {
     "2022": 2,
     "2023": 8,
-    "2024": 19,
-    "2025": 82,
-    "2026": 145
+    "2024": 26,
+    "2025": 99,
+    "2026": 174
    },
    "momentum": {
     "id": "interoperability",
     "name": "Interoperability",
-    "total": 256,
-    "recent": 155,
-    "prior": 75,
-    "growth_pct": 106.7,
-    "recent_share": 0.605,
-    "papers_per_month": 12.9,
-    "score": 167.2
+    "total": 309,
+    "recent": 184,
+    "prior": 93,
+    "growth_pct": 97.8,
+    "recent_share": 0.595,
+    "papers_per_month": 15.3,
+    "score": 157.3
    }
   },
   {
    "id": "method",
    "name": "Methods",
-   "count": 232,
+   "count": 371,
    "trajectory": {
-    "2026": 232
+    "2024": 41,
+    "2025": 60,
+    "2026": 270
    },
    "momentum": {
     "id": "method",
     "name": "Method",
-    "total": 232,
-    "recent": 232,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 19.3,
-    "score": 100.0
+    "total": 371,
+    "recent": 276,
+    "prior": 58,
+    "growth_pct": 375.9,
+    "recent_share": 0.744,
+    "papers_per_month": 23.0,
+    "score": 450.3
    }
   },
   {
    "id": "open-source",
    "name": "Open Source",
-   "count": 396,
+   "count": 432,
    "trajectory": {
     "2005": 1,
     "2007": 2,
@@ -297,119 +325,126 @@
     "2019": 1,
     "2022": 4,
     "2023": 31,
-    "2024": 42,
-    "2025": 82,
-    "2026": 231
+    "2024": 52,
+    "2025": 95,
+    "2026": 244
    },
    "momentum": {
     "id": "open-source",
     "name": "Open Source",
-    "total": 396,
-    "recent": 239,
-    "prior": 78,
-    "growth_pct": 206.4,
-    "recent_share": 0.604,
-    "papers_per_month": 19.9,
-    "score": 266.8
+    "total": 432,
+    "recent": 252,
+    "prior": 92,
+    "growth_pct": 173.9,
+    "recent_share": 0.583,
+    "papers_per_month": 21.0,
+    "score": 232.2
    }
   },
   {
    "id": "public-sector",
    "name": "Public Sector & Education",
-   "count": 157,
+   "count": 315,
    "trajectory": {
-    "2026": 157
+    "2024": 16,
+    "2025": 80,
+    "2026": 219
    },
    "momentum": {
     "id": "public-sector",
     "name": "Public Sector",
-    "total": 157,
-    "recent": 157,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 13.1,
-    "score": 100.0
+    "total": 315,
+    "recent": 232,
+    "prior": 70,
+    "growth_pct": 231.4,
+    "recent_share": 0.737,
+    "papers_per_month": 19.3,
+    "score": 305.1
    }
   },
   {
    "id": "security-compliance",
    "name": "Security & Compliance",
-   "count": 49,
+   "count": 53,
    "trajectory": {
     "2023": 3,
     "2024": 6,
-    "2025": 14,
+    "2025": 18,
     "2026": 26
    },
    "momentum": {
     "id": "security-compliance",
     "name": "Security Compliance",
-    "total": 49,
+    "total": 53,
     "recent": 26,
-    "prior": 14,
-    "growth_pct": 85.7,
-    "recent_share": 0.531,
+    "prior": 18,
+    "growth_pct": 44.4,
+    "recent_share": 0.491,
     "papers_per_month": 2.2,
-    "score": 138.8
+    "score": 93.5
    }
   },
   {
    "id": "sme-adoption",
    "name": "SME Adoption",
-   "count": 8,
+   "count": 40,
    "trajectory": {
-    "2026": 8
+    "2024": 8,
+    "2025": 13,
+    "2026": 19
    },
    "momentum": {
     "id": "sme-adoption",
     "name": "Sme Adoption",
-    "total": 8,
-    "recent": 8,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.7,
-    "score": 100.0
+    "total": 40,
+    "recent": 21,
+    "prior": 12,
+    "growth_pct": 75.0,
+    "recent_share": 0.525,
+    "papers_per_month": 1.8,
+    "score": 127.5
    }
   },
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 253,
+   "count": 387,
    "trajectory": {
-    "2026": 253
+    "2024": 21,
+    "2025": 62,
+    "2026": 304
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 253,
-    "recent": 253,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 21.1,
-    "score": 100.0
+    "total": 387,
+    "recent": 317,
+    "prior": 49,
+    "growth_pct": 546.9,
+    "recent_share": 0.819,
+    "papers_per_month": 26.4,
+    "score": 628.8
    }
   },
   {
    "id": "tooling",
    "name": "Tooling & Platforms",
-   "count": 199,
+   "count": 306,
    "trajectory": {
-    "2025": 2,
-    "2026": 197
+    "2024": 31,
+    "2025": 47,
+    "2026": 228
    },
    "momentum": {
     "id": "tooling",
     "name": "Tooling",
-    "total": 199,
-    "recent": 198,
-    "prior": 1,
-    "growth_pct": 19700.0,
-    "recent_share": 0.995,
-    "papers_per_month": 16.5,
-    "score": 19799.5
+    "total": 306,
+    "recent": 238,
+    "prior": 42,
+    "growth_pct": 466.7,
+    "recent_share": 0.778,
+    "papers_per_month": 19.8,
+    "score": 544.5
    }
   }
  ],
@@ -417,42 +452,42 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 950
+   "count": 1006
   },
   {
    "id": "development",
    "name": "Development",
-   "count": 9
+   "count": 13
   },
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 21
+   "count": 30
   },
   {
    "id": "mechanism",
    "name": "Mechanism",
-   "count": 6
+   "count": 15
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 574
+   "count": 899
   },
   {
    "id": "survey",
    "name": "Survey",
-   "count": 40
+   "count": 90
   },
   {
    "id": "systems",
    "name": "Systems",
-   "count": 411
+   "count": 517
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1637
+   "count": 2894
   }
  ],
  "timeline": [
@@ -943,6 +978,21 @@
   ],
   [
    "2024-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-01",
    "ai-llm",
    "application"
   ],
@@ -950,10 +1000,50 @@
    "2024-01",
    "ai-llm",
    "application"
+  ],
+  [
+   "2024-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "digital-transformation",
+   "theory"
   ],
   [
    "2024-01",
    "digital-workplace",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "identity-access",
    "theory"
   ],
   [
@@ -963,32 +1053,187 @@
   ],
   [
    "2024-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-01",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2024-01",
+   "security-compliance",
+   "application"
+  ],
+  [
+   "2024-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-02",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "data-sovereignty",
+   "application"
+  ],
+  [
+   "2024-02",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-02",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2024-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2024-02",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "method",
+   "method"
+  ],
+  [
+   "2024-02",
+   "method",
+   "method"
+  ],
+  [
+   "2024-02",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-02",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-02",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-02",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-02",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-02",
+   "open-source",
+   "systems"
+  ],
+  [
+   "2024-02",
    "security-compliance",
    "application"
   ],
   [
    "2024-02",
-   "open-source",
-   "application"
+   "tooling",
+   "method"
   ],
   [
    "2024-02",
-   "open-source",
-   "application"
+   "tooling",
+   "method"
   ],
   [
-   "2024-02",
-   "open-source",
-   "application"
+   "2024-03",
+   "adoption-change",
+   "theory"
   ],
   [
-   "2024-02",
-   "open-source",
-   "application"
+   "2024-03",
+   "adoption-change",
+   "theory"
   ],
   [
-   "2024-02",
-   "security-compliance",
+   "2024-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "digital-transformation",
    "application"
   ],
   [
@@ -998,6 +1243,51 @@
   ],
   [
    "2024-03",
+   "digital-transformation",
+   "survey"
+  ],
+  [
+   "2024-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "evaluation",
+   "mechanism"
+  ],
+  [
+   "2024-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-03",
    "hybrid-work",
    "application"
   ],
@@ -1005,6 +1295,51 @@
    "2024-03",
    "hybrid-work",
    "application"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "systems"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "identity-access",
+   "systems"
+  ],
+  [
+   "2024-03",
+   "identity-access",
+   "theory"
   ],
   [
    "2024-03",
@@ -1013,6 +1348,21 @@
   ],
   [
    "2024-03",
+   "method",
+   "method"
+  ],
+  [
+   "2024-03",
+   "method",
+   "method"
+  ],
+  [
+   "2024-03",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-03",
    "open-source",
    "application"
   ],
@@ -1020,11 +1370,66 @@
    "2024-03",
    "open-source",
    "application"
+  ],
+  [
+   "2024-03",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2024-03",
+   "public-sector",
+   "theory"
   ],
   [
    "2024-03",
    "security-compliance",
    "application"
+  ],
+  [
+   "2024-03",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2024-03",
+   "survey",
+   "survey"
+  ],
+  [
+   "2024-03",
+   "survey",
+   "systems"
+  ],
+  [
+   "2024-03",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-03",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-03",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-04",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "collaboration",
+   "method"
   ],
   [
    "2024-04",
@@ -1033,8 +1438,53 @@
   ],
   [
    "2024-04",
-   "open-source",
-   "application"
+   "digital-transformation",
+   "mechanism"
+  ],
+  [
+   "2024-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "method",
+   "theory"
   ],
   [
    "2024-04",
@@ -1052,14 +1502,179 @@
    "application"
   ],
   [
+   "2024-04",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-04",
+   "open-source",
+   "method"
+  ],
+  [
+   "2024-04",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2024-04",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "survey",
+   "method"
+  ],
+  [
+   "2024-04",
+   "survey",
+   "survey"
+  ],
+  [
+   "2024-04",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-04",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-04",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-04",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "adoption-change",
+   "survey"
+  ],
+  [
+   "2024-05",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2024-05",
+   "digital-transformation",
+   "systems"
+  ],
+  [
+   "2024-05",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-05",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-05",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2024-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "identity-access",
+   "application"
+  ],
+  [
+   "2024-05",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "identity-access",
+   "theory"
+  ],
+  [
    "2024-05",
    "interoperability",
    "systems"
   ],
   [
    "2024-05",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "method",
+   "method"
+  ],
+  [
+   "2024-05",
+   "method",
+   "method"
+  ],
+  [
+   "2024-05",
+   "method",
+   "method"
+  ],
+  [
+   "2024-05",
+   "method",
+   "theory"
   ],
   [
    "2024-05",
@@ -1085,6 +1700,146 @@
    "2024-05",
    "open-source",
    "application"
+  ],
+  [
+   "2024-05",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-05",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2024-05",
+   "survey",
+   "survey"
+  ],
+  [
+   "2024-05",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-05",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-05",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-05",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-06",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2024-06",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2024-06",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-06",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-06",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2024-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "identity-access",
+   "theory"
   ],
   [
    "2024-06",
@@ -1103,8 +1858,18 @@
   ],
   [
    "2024-06",
-   "open-source",
-   "application"
+   "method",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "method",
+   "theory"
   ],
   [
    "2024-06",
@@ -1130,10 +1895,95 @@
    "2024-06",
    "open-source",
    "application"
+  ],
+  [
+   "2024-06",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-06",
+   "open-source",
+   "method"
+  ],
+  [
+   "2024-06",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2024-06",
+   "sme-adoption",
+   "application"
+  ],
+  [
+   "2024-06",
+   "survey",
+   "method"
+  ],
+  [
+   "2024-06",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-06",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "tooling",
+   "theory"
   ],
   [
    "2024-07",
-   "digital-workplace",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2024-07",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "digital-transformation",
    "theory"
   ],
   [
@@ -1145,6 +1995,41 @@
    "2024-07",
    "digital-workplace",
    "theory"
+  ],
+  [
+   "2024-07",
+   "digital-workplace",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-07",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-07",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "evaluation",
+   "application"
   ],
   [
    "2024-07",
@@ -1158,8 +2043,78 @@
   ],
   [
    "2024-07",
-   "interoperability",
-   "systems"
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "identity-access",
+   "theory"
   ],
   [
    "2024-07",
@@ -1190,6 +2145,46 @@
    "2024-07",
    "interoperability",
    "systems"
+  ],
+  [
+   "2024-07",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2024-07",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "method",
+   "method"
+  ],
+  [
+   "2024-07",
+   "method",
+   "method"
+  ],
+  [
+   "2024-07",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "method",
+   "theory"
   ],
   [
    "2024-07",
@@ -1210,11 +2205,126 @@
    "2024-07",
    "open-source",
    "application"
+  ],
+  [
+   "2024-07",
+   "open-source",
+   "method"
+  ],
+  [
+   "2024-07",
+   "public-sector",
+   "method"
   ],
   [
    "2024-07",
    "security-compliance",
    "application"
+  ],
+  [
+   "2024-07",
+   "sme-adoption",
+   "method"
+  ],
+  [
+   "2024-07",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-07",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2024-08",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "digital-transformation",
+   "application"
+  ],
+  [
+   "2024-08",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2024-08",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-08",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-08",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-08",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "identity-access",
+   "application"
+  ],
+  [
+   "2024-08",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "identity-access",
+   "theory"
   ],
   [
    "2024-08",
@@ -1222,9 +2332,119 @@
    "systems"
   ],
   [
-   "2024-09",
+   "2024-08",
+   "method",
+   "method"
+  ],
+  [
+   "2024-08",
+   "method",
+   "method"
+  ],
+  [
+   "2024-08",
+   "method",
+   "method"
+  ],
+  [
+   "2024-08",
+   "method",
+   "method"
+  ],
+  [
+   "2024-08",
    "open-source",
+   "theory"
+  ],
+  [
+   "2024-08",
+   "survey",
+   "method"
+  ],
+  [
+   "2024-08",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2024-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-09",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-09",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "evaluation",
    "application"
+  ],
+  [
+   "2024-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2024-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "method",
+   "theory"
   ],
   [
    "2024-09",
@@ -1240,6 +2460,31 @@
    "2024-09",
    "open-source",
    "application"
+  ],
+  [
+   "2024-09",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-09",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "public-sector",
+   "theory"
   ],
   [
    "2024-09",
@@ -1247,6 +2492,141 @@
    "application"
   ],
   [
+   "2024-09",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-09",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-09",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2024-10",
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2024-10",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2024-10",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2024-10",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-10",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2024-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "identity-access",
+   "theory"
+  ],
+  [
    "2024-10",
    "interoperability",
    "systems"
@@ -1258,8 +2638,33 @@
   ],
   [
    "2024-10",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "method",
+   "method"
+  ],
+  [
+   "2024-10",
+   "method",
+   "method"
+  ],
+  [
+   "2024-10",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "method",
+   "theory"
   ],
   [
    "2024-10",
@@ -1275,6 +2680,191 @@
    "2024-10",
    "open-source",
    "application"
+  ],
+  [
+   "2024-10",
+   "open-source",
+   "application"
+  ],
+  [
+   "2024-10",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2024-10",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2024-10",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2024-10",
+   "survey",
+   "method"
+  ],
+  [
+   "2024-10",
+   "survey",
+   "method"
+  ],
+  [
+   "2024-10",
+   "survey",
+   "method"
+  ],
+  [
+   "2024-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-10",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-10",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-10",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-10",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2024-11",
+   "digital-transformation",
+   "evaluation"
+  ],
+  [
+   "2024-11",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "employee-wellbeing",
+   "application"
+  ],
+  [
+   "2024-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "method",
+   "method"
+  ],
+  [
+   "2024-11",
+   "method",
+   "method"
+  ],
+  [
+   "2024-11",
+   "method",
+   "method"
+  ],
+  [
+   "2024-11",
+   "method",
+   "theory"
   ],
   [
    "2024-11",
@@ -1302,6 +2892,146 @@
    "application"
   ],
   [
+   "2024-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-11",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-11",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-11",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2024-12",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2024-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2024-12",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-12",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2024-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "identity-access",
+   "survey"
+  ],
+  [
+   "2024-12",
+   "identity-access",
+   "theory"
+  ],
+  [
    "2024-12",
    "interoperability",
    "systems"
@@ -1318,8 +3048,28 @@
   ],
   [
    "2024-12",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "method",
+   "method"
+  ],
+  [
+   "2024-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "method",
+   "theory"
   ],
   [
    "2024-12",
@@ -1337,9 +3087,119 @@
    "application"
   ],
   [
-   "2025-01",
-   "ai-llm",
+   "2024-12",
+   "open-source",
    "application"
+  ],
+  [
+   "2024-12",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2024-12",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2024-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-12",
+   "tooling",
+   "method"
+  ],
+  [
+   "2024-12",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2024-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2024-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "adoption-change",
+   "theory"
   ],
   [
    "2025-01",
@@ -1365,6 +3225,111 @@
    "2025-01",
    "ai-llm",
    "application"
+  ],
+  [
+   "2025-01",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2025-01",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "mechanism"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "collaboration",
+   "theory"
   ],
   [
    "2025-01",
@@ -1378,7 +3343,27 @@
   ],
   [
    "2025-01",
-   "digital-workplace",
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "digital-transformation",
    "theory"
   ],
   [
@@ -1390,6 +3375,226 @@
    "2025-01",
    "digital-workplace",
    "theory"
+  ],
+  [
+   "2025-01",
+   "digital-workplace",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "application"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "mechanism"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2025-01",
+   "federated-privacy",
+   "method"
   ],
   [
    "2025-01",
@@ -1408,6 +3613,131 @@
   ],
   [
    "2025-01",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-01",
    "interoperability",
    "systems"
   ],
@@ -1443,8 +3773,63 @@
   ],
   [
    "2025-01",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "method",
+   "method"
+  ],
+  [
+   "2025-01",
+   "method",
+   "method"
+  ],
+  [
+   "2025-01",
+   "method",
+   "method"
+  ],
+  [
+   "2025-01",
+   "method",
+   "method"
+  ],
+  [
+   "2025-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "method",
+   "theory"
   ],
   [
    "2025-01",
@@ -1477,9 +3862,299 @@
    "application"
   ],
   [
-   "2025-02",
+   "2025-01",
    "open-source",
    "application"
+  ],
+  [
+   "2025-01",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-01",
+   "open-source",
+   "method"
+  ],
+  [
+   "2025-01",
+   "open-source",
+   "method"
+  ],
+  [
+   "2025-01",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "security-compliance",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "security-compliance",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "security-compliance",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-02",
+   "adoption-change",
+   "survey"
+  ],
+  [
+   "2025-02",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-02",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2025-02",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "method",
+   "method"
+  ],
+  [
+   "2025-02",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "method",
+   "theory"
   ],
   [
    "2025-02",
@@ -1520,11 +4195,91 @@
    "2025-02",
    "open-source",
    "application"
+  ],
+  [
+   "2025-02",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-02",
+   "open-source",
+   "method"
   ],
   [
    "2025-02",
    "security-compliance",
    "application"
+  ],
+  [
+   "2025-02",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-02",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-02",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-02",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-02",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-03",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "ai-llm",
+   "theory"
   ],
   [
    "2025-03",
@@ -1533,7 +4288,182 @@
   ],
   [
    "2025-03",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-03",
    "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "systems"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-03",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "identity-access",
    "theory"
   ],
   [
@@ -1568,8 +4498,28 @@
   ],
   [
    "2025-03",
-   "open-source",
-   "application"
+   "method",
+   "method"
+  ],
+  [
+   "2025-03",
+   "method",
+   "method"
+  ],
+  [
+   "2025-03",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "method",
+   "theory"
   ],
   [
    "2025-03",
@@ -1595,11 +4545,101 @@
    "2025-03",
    "open-source",
    "application"
+  ],
+  [
+   "2025-03",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-03",
+   "open-source",
+   "systems"
+  ],
+  [
+   "2025-03",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-03",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2025-03",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "public-sector",
+   "theory"
   ],
   [
    "2025-03",
    "security-compliance",
    "application"
+  ],
+  [
+   "2025-03",
+   "sme-adoption",
+   "method"
+  ],
+  [
+   "2025-03",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "survey",
+   "application"
+  ],
+  [
+   "2025-03",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-03",
+   "survey",
+   "survey"
+  ],
+  [
+   "2025-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "tooling",
+   "method"
+  ],
+  [
+   "2025-03",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-03",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "adoption-change",
+   "theory"
   ],
   [
    "2025-04",
@@ -1613,8 +4653,163 @@
   ],
   [
    "2025-04",
-   "interoperability",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2025-04",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-04",
+   "evaluation",
    "systems"
+  ],
+  [
+   "2025-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "application"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "interoperability",
+   "method"
   ],
   [
    "2025-04",
@@ -1643,8 +4838,33 @@
   ],
   [
    "2025-04",
-   "open-source",
-   "application"
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-04",
+   "method",
+   "method"
+  ],
+  [
+   "2025-04",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "method",
+   "theory"
   ],
   [
    "2025-04",
@@ -1672,9 +4892,209 @@
    "application"
   ],
   [
+   "2025-04",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-04",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2025-04",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2025-04",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "survey",
+   "survey"
+  ],
+  [
+   "2025-04",
+   "survey",
+   "survey"
+  ],
+  [
+   "2025-04",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-05",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-05",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-05",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2025-05",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-05",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-05",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "identity-access",
+   "theory"
+  ],
+  [
    "2025-05",
    "interoperability",
-   "systems"
+   "method"
   ],
   [
    "2025-05",
@@ -1730,6 +5150,46 @@
    "2025-05",
    "interoperability",
    "systems"
+  ],
+  [
+   "2025-05",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-05",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "method",
+   "method"
+  ],
+  [
+   "2025-05",
+   "method",
+   "method"
+  ],
+  [
+   "2025-05",
+   "method",
+   "method"
+  ],
+  [
+   "2025-05",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "method",
+   "theory"
   ],
   [
    "2025-05",
@@ -1775,6 +5235,36 @@
    "2025-05",
    "open-source",
    "application"
+  ],
+  [
+   "2025-05",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2025-05",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "public-sector",
+   "theory"
   ],
   [
    "2025-05",
@@ -1782,9 +5272,269 @@
    "application"
   ],
   [
+   "2025-05",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-05",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-05",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-05",
+   "tooling",
+   "theory"
+  ],
+  [
    "2025-06",
-   "interoperability",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
    "systems"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "application"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "development"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "evaluation"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "systems"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "identity-access",
+   "theory"
   ],
   [
    "2025-06",
@@ -1820,6 +5570,46 @@
    "2025-06",
    "interoperability",
    "systems"
+  ],
+  [
+   "2025-06",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-06",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "method",
+   "method"
+  ],
+  [
+   "2025-06",
+   "method",
+   "method"
+  ],
+  [
+   "2025-06",
+   "method",
+   "method"
+  ],
+  [
+   "2025-06",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "method",
+   "theory"
   ],
   [
    "2025-06",
@@ -1828,6 +5618,46 @@
   ],
   [
    "2025-06",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-06",
    "security-compliance",
    "application"
   ],
@@ -1835,6 +5665,81 @@
    "2025-06",
    "security-compliance",
    "application"
+  ],
+  [
+   "2025-06",
+   "survey",
+   "survey"
+  ],
+  [
+   "2025-06",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "tooling",
+   "application"
+  ],
+  [
+   "2025-06",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-06",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-07",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-07",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "collaboration",
+   "application"
+  ],
+  [
+   "2025-07",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2025-07",
+   "collaboration",
+   "method"
   ],
   [
    "2025-07",
@@ -1848,6 +5753,161 @@
   ],
   [
    "2025-07",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "digital-transformation",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-07",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-07",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "identity-access",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-07",
    "interoperability",
    "systems"
   ],
@@ -1868,8 +5928,18 @@
   ],
   [
    "2025-07",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "method",
+   "method"
   ],
   [
    "2025-07",
@@ -1885,6 +5955,61 @@
    "2025-07",
    "open-source",
    "application"
+  ],
+  [
+   "2025-07",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-07",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "public-sector",
+   "theory"
   ],
   [
    "2025-07",
@@ -1895,6 +6020,126 @@
    "2025-07",
    "security-compliance",
    "application"
+  ],
+  [
+   "2025-07",
+   "sme-adoption",
+   "method"
+  ],
+  [
+   "2025-07",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-07",
+   "survey",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "tooling",
+   "method"
+  ],
+  [
+   "2025-07",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-07",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-07",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-08",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "data-sovereignty",
+   "theory"
   ],
   [
    "2025-08",
@@ -1908,8 +6153,78 @@
   ],
   [
    "2025-08",
-   "interoperability",
-   "systems"
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2025-08",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "identity-access",
+   "theory"
   ],
   [
    "2025-08",
@@ -1938,8 +6253,33 @@
   ],
   [
    "2025-08",
-   "open-source",
-   "application"
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-08",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "method",
+   "method"
+  ],
+  [
+   "2025-08",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "method",
+   "theory"
   ],
   [
    "2025-08",
@@ -1970,6 +6310,56 @@
    "2025-08",
    "open-source",
    "application"
+  ],
+  [
+   "2025-08",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-08",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "public-sector",
+   "theory"
   ],
   [
    "2025-08",
@@ -1987,6 +6377,236 @@
    "application"
   ],
   [
+   "2025-08",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-08",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-08",
+   "tooling",
+   "method"
+  ],
+  [
+   "2025-09",
+   "adoption-change",
+   "development"
+  ],
+  [
+   "2025-09",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-09",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-09",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "mechanism"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "identity-access",
+   "mechanism"
+  ],
+  [
+   "2025-09",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "interoperability",
+   "method"
+  ],
+  [
    "2025-09",
    "interoperability",
    "systems"
@@ -2018,8 +6638,28 @@
   ],
   [
    "2025-09",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "method",
+   "method"
+  ],
+  [
+   "2025-09",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "method",
+   "theory"
   ],
   [
    "2025-09",
@@ -2065,6 +6705,211 @@
    "2025-09",
    "open-source",
    "application"
+  ],
+  [
+   "2025-09",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-09",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "sme-adoption",
+   "method"
+  ],
+  [
+   "2025-09",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-09",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "data-sovereignty",
+   "method"
+  ],
+  [
+   "2025-10",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "digital-transformation",
+   "development"
+  ],
+  [
+   "2025-10",
+   "digital-transformation",
+   "survey"
+  ],
+  [
+   "2025-10",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "digital-transformation",
+   "theory"
   ],
   [
    "2025-10",
@@ -2073,8 +6918,93 @@
   ],
   [
    "2025-10",
-   "interoperability",
-   "systems"
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2025-10",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "hybrid-work",
+   "theory"
   ],
   [
    "2025-10",
@@ -2120,6 +7050,46 @@
    "2025-10",
    "interoperability",
    "systems"
+  ],
+  [
+   "2025-10",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-10",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "method",
+   "method"
+  ],
+  [
+   "2025-10",
+   "method",
+   "method"
+  ],
+  [
+   "2025-10",
+   "method",
+   "method"
+  ],
+  [
+   "2025-10",
+   "method",
+   "method"
+  ],
+  [
+   "2025-10",
+   "method",
+   "theory"
   ],
   [
    "2025-10",
@@ -2145,6 +7115,31 @@
    "2025-10",
    "open-source",
    "application"
+  ],
+  [
+   "2025-10",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-10",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-10",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "public-sector",
+   "theory"
   ],
   [
    "2025-10",
@@ -2155,6 +7150,61 @@
    "2025-10",
    "security-compliance",
    "application"
+  ],
+  [
+   "2025-10",
+   "security-compliance",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "tooling",
+   "method"
+  ],
+  [
+   "2025-10",
+   "tooling",
+   "method"
+  ],
+  [
+   "2025-10",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "tooling",
+   "theory"
   ],
   [
    "2025-11",
@@ -2163,6 +7213,21 @@
   ],
   [
    "2025-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-11",
    "ai-llm",
    "application"
   ],
@@ -2265,6 +7330,76 @@
    "2025-11",
    "ai-llm",
    "systems"
+  ],
+  [
+   "2025-11",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "data-sovereignty",
+   "theory"
   ],
   [
    "2025-11",
@@ -2273,8 +7408,63 @@
   ],
   [
    "2025-11",
-   "federated-privacy",
+   "digital-workplace",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "employee-wellbeing",
    "method"
+  ],
+  [
+   "2025-11",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2025-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "systems"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "evaluation",
+   "theory"
   ],
   [
    "2025-11",
@@ -2325,6 +7515,21 @@
    "2025-11",
    "federated-privacy",
    "method"
+  ],
+  [
+   "2025-11",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2025-11",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "federated-privacy",
+   "theory"
   ],
   [
    "2025-11",
@@ -2333,8 +7538,33 @@
   ],
   [
    "2025-11",
-   "interoperability",
-   "systems"
+   "hybrid-work",
+   "survey"
+  ],
+  [
+   "2025-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "identity-access",
+   "theory"
   ],
   [
    "2025-11",
@@ -2368,8 +7598,48 @@
   ],
   [
    "2025-11",
-   "open-source",
-   "application"
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-11",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "method",
+   "method"
+  ],
+  [
+   "2025-11",
+   "method",
+   "method"
+  ],
+  [
+   "2025-11",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "method",
+   "theory"
   ],
   [
    "2025-11",
@@ -2415,6 +7685,66 @@
    "2025-11",
    "open-source",
    "application"
+  ],
+  [
+   "2025-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2025-11",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "mechanism"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "public-sector",
+   "theory"
   ],
   [
    "2025-11",
@@ -2425,6 +7755,36 @@
    "2025-11",
    "security-compliance",
    "application"
+  ],
+  [
+   "2025-11",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "tooling",
+   "method"
   ],
   [
    "2025-11",
@@ -2432,6 +7792,56 @@
    "systems"
   ],
   [
+   "2025-11",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-11",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-11",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
    "2025-12",
    "ai-llm",
    "application"
@@ -2515,6 +7925,26 @@
    "2025-12",
    "ai-llm",
    "systems"
+  ],
+  [
+   "2025-12",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "method"
   ],
   [
    "2025-12",
@@ -2525,6 +7955,66 @@
    "2025-12",
    "collaboration",
    "systems"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "collaboration",
+   "theory"
   ],
   [
    "2025-12",
@@ -2560,6 +8050,36 @@
    "2025-12",
    "digital-transformation",
    "application"
+  ],
+  [
+   "2025-12",
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2025-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "digital-workplace",
+   "theory"
   ],
   [
    "2025-12",
@@ -2573,8 +8093,78 @@
   ],
   [
    "2025-12",
-   "federated-privacy",
+   "employee-wellbeing",
    "method"
+  ],
+  [
+   "2025-12",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2025-12",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2025-12",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2025-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "evaluation",
+   "theory"
   ],
   [
    "2025-12",
@@ -2625,6 +8215,21 @@
    "2025-12",
    "federated-privacy",
    "method"
+  ],
+  [
+   "2025-12",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2025-12",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "federated-privacy",
+   "theory"
   ],
   [
    "2025-12",
@@ -2643,8 +8248,83 @@
   ],
   [
    "2025-12",
-   "interoperability",
-   "systems"
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "identity-access",
+   "theory"
   ],
   [
    "2025-12",
@@ -2690,6 +8370,41 @@
    "2025-12",
    "interoperability",
    "systems"
+  ],
+  [
+   "2025-12",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2025-12",
+   "method",
+   "method"
+  ],
+  [
+   "2025-12",
+   "method",
+   "method"
+  ],
+  [
+   "2025-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "method",
+   "theory"
   ],
   [
    "2025-12",
@@ -2730,6 +8445,156 @@
    "2025-12",
    "open-source",
    "application"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "application"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "sme-adoption",
+   "method"
+  ],
+  [
+   "2025-12",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "application"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "method"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "survey"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "systems"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "method"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "method"
   ],
   [
    "2025-12",
@@ -2737,9 +8602,39 @@
    "systems"
   ],
   [
-   "2026-01",
-   "adoption-change",
-   "application"
+   "2025-12",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "tooling",
+   "theory"
   ],
   [
    "2026-01",
@@ -2795,6 +8690,76 @@
    "2026-01",
    "adoption-change",
    "application"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "adoption-change",
+   "theory"
   ],
   [
    "2026-01",
@@ -2940,6 +8905,36 @@
    "2026-01",
    "ai-llm",
    "systems"
+  ],
+  [
+   "2026-01",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "method"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "method"
   ],
   [
    "2026-01",
@@ -2948,6 +8943,111 @@
   ],
   [
    "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "application"
+  ],
+  [
+   "2026-01",
    "data-sovereignty",
    "application"
   ],
@@ -2959,7 +9059,27 @@
   [
    "2026-01",
    "data-sovereignty",
-   "application"
+   "method"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "data-sovereignty",
+   "theory"
   ],
   [
    "2026-01",
@@ -2978,6 +9098,51 @@
   ],
   [
    "2026-01",
+   "digital-transformation",
+   "mechanism"
+  ],
+  [
+   "2026-01",
+   "digital-transformation",
+   "method"
+  ],
+  [
+   "2026-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "digital-workplace",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "digital-workplace",
+   "systems"
+  ],
+  [
+   "2026-01",
    "digital-workplace",
    "theory"
   ],
@@ -2998,8 +9163,158 @@
   ],
   [
    "2026-01",
-   "federated-privacy",
+   "digital-workplace",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "application"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
    "method"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "evaluation",
+   "theory"
   ],
   [
    "2026-01",
@@ -3035,6 +9350,26 @@
    "2026-01",
    "federated-privacy",
    "method"
+  ],
+  [
+   "2026-01",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-01",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "federated-privacy",
+   "theory"
   ],
   [
    "2026-01",
@@ -3048,8 +9383,168 @@
   ],
   [
    "2026-01",
-   "interoperability",
-   "systems"
+   "hybrid-work",
+   "mechanism"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "evaluation"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "survey"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "identity-access",
+   "theory"
   ],
   [
    "2026-01",
@@ -3113,8 +9608,98 @@
   ],
   [
    "2026-01",
-   "open-source",
-   "application"
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "method"
+  ],
+  [
+   "2026-01",
+   "method",
+   "method"
+  ],
+  [
+   "2026-01",
+   "method",
+   "method"
+  ],
+  [
+   "2026-01",
+   "method",
+   "method"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "method",
+   "theory"
   ],
   [
    "2026-01",
@@ -3180,6 +9765,81 @@
    "2026-01",
    "open-source",
    "application"
+  ],
+  [
+   "2026-01",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-01",
+   "open-source",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-01",
@@ -3190,6 +9850,196 @@
    "2026-01",
    "security-compliance",
    "application"
+  ],
+  [
+   "2026-01",
+   "sme-adoption",
+   "method"
+  ],
+  [
+   "2026-01",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "development"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "method"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2026-02",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "adoption-change",
+   "theory"
   ],
   [
    "2026-02",
@@ -3254,12 +10104,52 @@
   [
    "2026-02",
    "collaboration",
+   "method"
+  ],
+  [
+   "2026-02",
+   "collaboration",
    "systems"
   ],
   [
    "2026-02",
    "collaboration",
    "systems"
+  ],
+  [
+   "2026-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "data-sovereignty",
+   "theory"
   ],
   [
    "2026-02",
@@ -3280,6 +10170,11 @@
    "2026-02",
    "digital-transformation",
    "application"
+  ],
+  [
+   "2026-02",
+   "digital-transformation",
+   "method"
   ],
   [
    "2026-02",
@@ -3288,6 +10183,41 @@
   ],
   [
    "2026-02",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2026-02",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-02",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-02",
    "federated-privacy",
    "method"
   ],
@@ -3338,8 +10268,43 @@
   ],
   [
    "2026-02",
-   "interoperability",
-   "systems"
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "hybrid-work",
+   "theory"
   ],
   [
    "2026-02",
@@ -3383,8 +10348,13 @@
   ],
   [
    "2026-02",
-   "open-source",
-   "application"
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2026-02",
+   "method",
+   "theory"
   ],
   [
    "2026-02",
@@ -3440,6 +10410,36 @@
    "2026-02",
    "open-source",
    "application"
+  ],
+  [
+   "2026-02",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-02",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-02",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-02",
@@ -3460,6 +10460,41 @@
    "2026-02",
    "security-compliance",
    "application"
+  ],
+  [
+   "2026-02",
+   "sme-adoption",
+   "survey"
+  ],
+  [
+   "2026-02",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-02",
+   "tooling",
+   "systems"
   ],
   [
    "2026-02",
@@ -3468,6 +10503,46 @@
   ],
   [
    "2026-03",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-03",
    "ai-llm",
    "application"
   ],
@@ -3590,6 +10665,116 @@
    "2026-03",
    "ai-llm",
    "systems"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "data-sovereignty",
+   "method"
+  ],
+  [
+   "2026-03",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "data-sovereignty",
+   "theory"
   ],
   [
    "2026-03",
@@ -3628,6 +10813,81 @@
   ],
   [
    "2026-03",
+   "digital-transformation",
+   "application"
+  ],
+  [
+   "2026-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2026-03",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2026-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-03",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-03",
    "federated-privacy",
    "method"
   ],
@@ -3688,8 +10948,63 @@
   ],
   [
    "2026-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-03",
    "interoperability",
-   "systems"
+   "method"
   ],
   [
    "2026-03",
@@ -3745,6 +11060,51 @@
    "2026-03",
    "interoperability",
    "systems"
+  ],
+  [
+   "2026-03",
+   "interoperability",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "method",
+   "method"
+  ],
+  [
+   "2026-03",
+   "method",
+   "method"
+  ],
+  [
+   "2026-03",
+   "method",
+   "method"
+  ],
+  [
+   "2026-03",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "method",
+   "theory"
   ],
   [
    "2026-03",
@@ -3800,6 +11160,26 @@
    "2026-03",
    "open-source",
    "application"
+  ],
+  [
+   "2026-03",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-03",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-03",
@@ -3810,6 +11190,61 @@
    "2026-03",
    "security-compliance",
    "application"
+  ],
+  [
+   "2026-03",
+   "sme-adoption",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-03",
+   "survey",
+   "theory"
   ],
   [
    "2026-03",
@@ -3817,6 +11252,61 @@
    "systems"
   ],
   [
+   "2026-03",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "adoption-change",
+   "theory"
+  ],
+  [
    "2026-04",
    "ai-llm",
    "application"
@@ -3940,6 +11430,46 @@
    "2026-04",
    "ai-llm",
    "systems"
+  ],
+  [
+   "2026-04",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "collaboration",
+   "theory"
   ],
   [
    "2026-04",
@@ -3949,6 +11479,56 @@
   [
    "2026-04",
    "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "digital-workplace",
    "theory"
   ],
   [
@@ -3958,6 +11538,106 @@
   ],
   [
    "2026-04",
+   "employee-wellbeing",
+   "application"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "application"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-04",
    "federated-privacy",
    "method"
   ],
@@ -4023,6 +11703,61 @@
   ],
   [
    "2026-04",
+   "hybrid-work",
+   "method"
+  ],
+  [
+   "2026-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "identity-access",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-04",
    "interoperability",
    "systems"
   ],
@@ -4073,8 +11808,33 @@
   ],
   [
    "2026-04",
-   "open-source",
-   "application"
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "method",
+   "method"
+  ],
+  [
+   "2026-04",
+   "method",
+   "method"
+  ],
+  [
+   "2026-04",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "method",
+   "theory"
   ],
   [
    "2026-04",
@@ -4170,6 +11930,51 @@
    "2026-04",
    "open-source",
    "application"
+  ],
+  [
+   "2026-04",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-04",
+   "open-source",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-04",
@@ -4185,6 +11990,51 @@
    "2026-04",
    "security-compliance",
    "application"
+  ],
+  [
+   "2026-04",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-04",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "tooling",
+   "application"
+  ],
+  [
+   "2026-04",
+   "tooling",
+   "method"
+  ],
+  [
+   "2026-04",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "tooling",
+   "systems"
   ],
   [
    "2026-04",
@@ -4220,6 +12070,16 @@
    "2026-05",
    "adoption-change",
    "systems"
+  ],
+  [
+   "2026-05",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-05",
+   "adoption-change",
+   "theory"
   ],
   [
    "2026-05",
@@ -4450,6 +12310,16 @@
    "2026-05",
    "collaboration",
    "method"
+  ],
+  [
+   "2026-05",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-05",
+   "collaboration",
+   "theory"
   ],
   [
    "2026-05",
@@ -4663,6 +12533,11 @@
   ],
   [
    "2026-05",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-05",
    "evaluation",
    "method"
   ],
@@ -4805,6 +12680,11 @@
    "2026-05",
    "evaluation",
    "theory"
+  ],
+  [
+   "2026-05",
+   "federated-privacy",
+   "method"
   ],
   [
    "2026-05",
@@ -5088,6 +12968,16 @@
   ],
   [
    "2026-05",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-05",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-05",
    "method",
    "method"
   ],
@@ -5280,6 +13170,11 @@
    "2026-05",
    "public-sector",
    "survey"
+  ],
+  [
+   "2026-05",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-05",
@@ -5584,6 +13479,11 @@
   [
    "2026-06",
    "adoption-change",
+   "method"
+  ],
+  [
+   "2026-06",
+   "adoption-change",
    "survey"
   ],
   [
@@ -5604,6 +13504,16 @@
   [
    "2026-06",
    "adoption-change",
+   "systems"
+  ],
+  [
+   "2026-06",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-06",
+   "adoption-change",
    "theory"
   ],
   [
@@ -5880,6 +13790,16 @@
    "2026-06",
    "collaboration",
    "systems"
+  ],
+  [
+   "2026-06",
+   "collaboration",
+   "systems"
+  ],
+  [
+   "2026-06",
+   "collaboration",
+   "theory"
   ],
   [
    "2026-06",
@@ -5940,6 +13860,11 @@
    "2026-06",
    "digital-transformation",
    "application"
+  ],
+  [
+   "2026-06",
+   "digital-transformation",
+   "method"
   ],
   [
    "2026-06",
@@ -6089,7 +14014,17 @@
   [
    "2026-06",
    "employee-wellbeing",
+   "method"
+  ],
+  [
+   "2026-06",
+   "employee-wellbeing",
    "survey"
+  ],
+  [
+   "2026-06",
+   "employee-wellbeing",
+   "theory"
   ],
   [
    "2026-06",
@@ -6484,6 +14419,11 @@
   [
    "2026-06",
    "hybrid-work",
+   "method"
+  ],
+  [
+   "2026-06",
+   "hybrid-work",
    "survey"
   ],
   [
@@ -6603,6 +14543,16 @@
   ],
   [
    "2026-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-06",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-06",
    "identity-access",
    "method"
   ],
@@ -6668,6 +14618,11 @@
   ],
   [
    "2026-06",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-06",
    "interoperability",
    "systems"
   ],
@@ -6713,6 +14668,11 @@
   ],
   [
    "2026-06",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-06",
    "method",
    "method"
   ],
@@ -6759,6 +14719,11 @@
   [
    "2026-06",
    "method",
+   "method"
+  ],
+  [
+   "2026-06",
+   "method",
    "theory"
   ],
   [
@@ -6935,6 +14900,11 @@
    "2026-06",
    "open-source",
    "application"
+  ],
+  [
+   "2026-06",
+   "open-source",
+   "theory"
   ],
   [
    "2026-06",
@@ -6955,6 +14925,11 @@
    "2026-06",
    "public-sector",
    "method"
+  ],
+  [
+   "2026-06",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-06",
@@ -7558,6 +15533,11 @@
   ],
   [
    "2026-07",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-07",
    "ai-llm",
    "application"
   ],
@@ -8188,8 +16168,13 @@
   ],
   [
    "2026-07",
-   "federated-privacy",
-   "method"
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-07",
+   "evaluation",
+   "theory"
   ],
   [
    "2026-07",
@@ -8230,6 +16215,21 @@
    "2026-07",
    "federated-privacy",
    "method"
+  ],
+  [
+   "2026-07",
+   "federated-privacy",
+   "method"
+  ],
+  [
+   "2026-07",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-07",
+   "federated-privacy",
+   "theory"
   ],
   [
    "2026-07",
@@ -8548,6 +16548,11 @@
   ],
   [
    "2026-07",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-07",
    "open-source",
    "application"
   ],
@@ -8603,6 +16608,16 @@
   ],
   [
    "2026-07",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-07",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-07",
    "public-sector",
    "application"
   ],
@@ -8610,6 +16625,11 @@
    "2026-07",
    "public-sector",
    "application"
+  ],
+  [
+   "2026-07",
+   "public-sector",
+   "method"
   ],
   [
    "2026-07",
@@ -8814,6 +16834,11 @@
   [
    "2026-07",
    "survey",
+   "survey"
+  ],
+  [
+   "2026-07",
+   "survey",
    "systems"
   ],
   [
@@ -9000,6 +17025,16 @@
    "2026-07",
    "tooling",
    "systems"
+  ],
+  [
+   "2026-07",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-07",
+   "tooling",
+   "theory"
   ],
   [
    "2026-07",
@@ -9769,6 +17804,21 @@
   [
    "2026-08",
    "collaboration",
+   "systems"
+  ],
+  [
+   "2026-08",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "collaboration",
    "theory"
   ],
   [
@@ -9810,6 +17860,11 @@
    "2026-08",
    "data-sovereignty",
    "method"
+  ],
+  [
+   "2026-08",
+   "data-sovereignty",
+   "theory"
   ],
   [
    "2026-08",
@@ -10248,6 +18303,16 @@
   ],
   [
    "2026-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-08",
    "evaluation",
    "development"
   ],
@@ -10398,6 +18463,16 @@
   ],
   [
    "2026-08",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-08",
    "federated-privacy",
    "method"
   ],
@@ -10648,6 +18723,11 @@
   ],
   [
    "2026-08",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-08",
    "interoperability",
    "systems"
   ],
@@ -10743,6 +18823,21 @@
   ],
   [
    "2026-08",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-08",
    "method",
    "method"
   ],
@@ -10834,6 +18929,11 @@
   [
    "2026-08",
    "method",
+   "method"
+  ],
+  [
+   "2026-08",
+   "method",
    "theory"
   ],
   [
@@ -11110,6 +19210,16 @@
    "2026-08",
    "open-source",
    "theory"
+  ],
+  [
+   "2026-08",
+   "public-sector",
+   "evaluation"
+  ],
+  [
+   "2026-08",
+   "public-sector",
+   "method"
   ],
   [
    "2026-08",
@@ -11310,6 +19420,21 @@
    "2026-08",
    "survey",
    "survey"
+  ],
+  [
+   "2026-08",
+   "survey",
+   "systems"
+  ],
+  [
+   "2026-08",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "survey",
+   "theory"
   ],
   [
    "2026-08",
@@ -11744,7 +19869,7 @@
   [
    "2026-09",
    "adoption-change",
-   "systems"
+   "method"
   ],
   [
    "2026-09",
@@ -11754,502 +19879,497 @@
   [
    "2026-09",
    "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "adoption-change",
-   "theory"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
-   "application"
-  ],
-  [
-   "2026-09",
-   "ai-llm",
    "systems"
   ],
   [
    "2026-09",
-   "ai-llm",
-   "systems"
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "adoption-change",
+   "theory"
   ],
   [
    "2026-09",
    "ai-llm",
-   "systems"
+   "application"
   ],
   [
    "2026-09",
    "ai-llm",
-   "systems"
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "application"
   ],
   [
    "2026-09",
@@ -12289,12 +20409,37 @@
   [
    "2026-09",
    "ai-llm",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-llm",
    "theory"
   ],
   [
    "2026-09",
    "ai-llm",
    "theory"
+  ],
+  [
+   "2026-09",
+   "collaboration",
+   "application"
   ],
   [
    "2026-09",
@@ -12455,6 +20600,16 @@
    "2026-09",
    "digital-transformation",
    "survey"
+  ],
+  [
+   "2026-09",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "digital-transformation",
+   "theory"
   ],
   [
    "2026-09",
@@ -13048,6 +21203,21 @@
   ],
   [
    "2026-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-09",
    "federated-privacy",
    "method"
   ],
@@ -13270,6 +21440,11 @@
    "2026-09",
    "hybrid-work",
    "application"
+  ],
+  [
+   "2026-09",
+   "hybrid-work",
+   "method"
   ],
   [
    "2026-09",
@@ -13440,6 +21615,21 @@
    "2026-09",
    "identity-access",
    "systems"
+  ],
+  [
+   "2026-09",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "identity-access",
+   "theory"
   ],
   [
    "2026-09",
@@ -14089,7 +22279,7 @@
   [
    "2026-09",
    "public-sector",
-   "method"
+   "evaluation"
   ],
   [
    "2026-09",
@@ -14100,6 +22290,21 @@
    "2026-09",
    "public-sector",
    "method"
+  ],
+  [
+   "2026-09",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-09",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2026-09",
+   "public-sector",
+   "survey"
   ],
   [
    "2026-09",
@@ -14473,6 +22678,16 @@
   ],
   [
    "2026-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-09",
    "tooling",
    "application"
   ],
@@ -14938,6 +23153,11 @@
   ],
   [
    "2026-10",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-10",
    "ai-llm",
    "application"
   ],
@@ -15300,6 +23520,11 @@
    "2026-10",
    "collaboration",
    "systems"
+  ],
+  [
+   "2026-10",
+   "collaboration",
+   "theory"
   ],
   [
    "2026-10",
@@ -15410,6 +23635,11 @@
    "2026-10",
    "digital-transformation",
    "survey"
+  ],
+  [
+   "2026-10",
+   "digital-transformation",
+   "theory"
   ],
   [
    "2026-10",
@@ -16393,6 +24623,16 @@
   ],
   [
    "2026-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-10",
    "evaluation",
    "application"
   ],
@@ -16793,6 +25033,11 @@
   ],
   [
    "2026-10",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-10",
    "hybrid-work",
    "application"
   ],
@@ -16940,6 +25185,21 @@
    "2026-10",
    "hybrid-work",
    "theory"
+  ],
+  [
+   "2026-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "identity-access",
+   "application"
   ],
   [
    "2026-10",
@@ -17594,6 +25854,11 @@
   [
    "2026-10",
    "public-sector",
+   "method"
+  ],
+  [
+   "2026-10",
+   "public-sector",
    "survey"
   ],
   [
@@ -17610,6 +25875,26 @@
    "2026-10",
    "public-sector",
    "systems"
+  ],
+  [
+   "2026-10",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-10",
@@ -18073,6 +26358,26 @@
   ],
   [
    "2026-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-10",
    "tooling",
    "evaluation"
   ],
@@ -18292,9 +26597,94 @@
    "theory"
   ],
   [
+   "2026-10",
+   "tooling",
+   "theory"
+  ],
+  [
    "2026-11",
-   "ai-llm",
+   "adoption-change",
    "application"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "application"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "method"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "adoption-change",
+   "theory"
   ],
   [
    "2026-11",
@@ -18425,6 +26815,46 @@
    "2026-11",
    "ai-llm",
    "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "application"
+  ],
+  [
+   "2026-11",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "collaboration",
+   "theory"
   ],
   [
    "2026-11",
@@ -18468,6 +26898,26 @@
   ],
   [
    "2026-11",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "employee-wellbeing",
+   "survey"
+  ],
+  [
+   "2026-11",
    "employee-wellbeing",
    "survey"
   ],
@@ -18479,6 +26929,46 @@
   [
    "2026-11",
    "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "evaluation",
    "theory"
   ],
   [
@@ -18528,6 +27018,21 @@
   ],
   [
    "2026-11",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "application"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "evaluation"
+  ],
+  [
+   "2026-11",
    "hybrid-work",
    "theory"
   ],
@@ -18535,6 +27040,96 @@
    "2026-11",
    "hybrid-work",
    "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "identity-access",
+   "method"
+  ],
+  [
+   "2026-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "method"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "method"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "method"
   ],
   [
    "2026-11",
@@ -18548,6 +27143,31 @@
   ],
   [
    "2026-11",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "method",
+   "method"
+  ],
+  [
+   "2026-11",
    "method",
    "theory"
   ],
@@ -18558,8 +27178,18 @@
   ],
   [
    "2026-11",
-   "open-source",
-   "application"
+   "method",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "method",
+   "theory"
   ],
   [
    "2026-11",
@@ -18665,6 +27295,96 @@
    "2026-11",
    "open-source",
    "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "application"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "evaluation"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "application"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "application"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "public-sector",
+   "theory"
   ],
   [
    "2026-11",
@@ -18679,6 +27399,16 @@
   [
    "2026-11",
    "sme-adoption",
+   "method"
+  ],
+  [
+   "2026-11",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "sme-adoption",
    "theory"
   ],
   [
@@ -18689,181 +27419,566 @@
   [
    "2026-11",
    "survey",
+   "method"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "method"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "survey",
    "theory"
   ],
   [
    "2026-11",
    "tooling",
    "systems"
+  ],
+  [
+   "2026-11",
+   "tooling",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-llm",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "architecture",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "collaboration",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "data-sovereignty",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "data-sovereignty",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "method"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "federated-privacy",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "hybrid-work",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "identity-access",
+   "survey"
+  ],
+  [
+   "2026-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "identity-access",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "method"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "method",
+   "method"
+  ],
+  [
+   "2026-12",
+   "method",
+   "method"
+  ],
+  [
+   "2026-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "method",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "open-source",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "open-source",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "application"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "method"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "survey"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "sme-adoption",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "tooling",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "tooling",
+   "theory"
   ]
  ],
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 230
+   "papers": 323
   },
   {
    "name": "Routledge eBooks",
-   "papers": 39
+   "papers": 67
+  },
+  {
+   "name": "SSRN Electronic Journal",
+   "papers": 50
   },
   {
    "name": "Academy of Management Proceedings",
-   "papers": 30
+   "papers": 48
   },
   {
    "name": "IGI Global eBooks",
-   "papers": 22
-  },
-  {
-   "name": "Frontiers in Psychology",
-   "papers": 19
+   "papers": 46
   },
   {
    "name": "Iterative International Publishers eBooks",
-   "papers": 19
+   "papers": 31
   },
   {
-   "name": "Advances in computational intelligence and robotics book series",
-   "papers": 18
+   "name": "Frontiers in Psychology",
+   "papers": 30
   },
   {
-   "name": "Research Square",
-   "papers": 17
-  },
-  {
-   "name": "Frontiers in Public Health",
-   "papers": 17
-  },
-  {
-   "name": "International Journal For Multidisciplinary Research",
-   "papers": 17
-  },
-  {
-   "name": "Figshare",
-   "papers": 15
-  },
-  {
-   "name": "Emerald Group Publishing Limited eBooks",
-   "papers": 15
-  },
-  {
-   "name": "Journal of Business Insight and Innovation",
-   "papers": 13
+   "name": "Springer eBooks",
+   "papers": 27
   },
   {
    "name": "Open Science Framework",
-   "papers": 13
+   "papers": 27
   },
   {
-   "name": "CRC Press eBooks",
-   "papers": 11
+   "name": "Emerald Group Publishing Limited eBooks",
+   "papers": 24
+  },
+  {
+   "name": "Figshare",
+   "papers": 23
+  },
+  {
+   "name": "Advances in computational intelligence and robotics book series",
+   "papers": 23
+  },
+  {
+   "name": "International Journal For Multidisciplinary Research",
+   "papers": 23
+  },
+  {
+   "name": "Frontiers in Public Health",
+   "papers": 20
+  },
+  {
+   "name": "Research Square",
+   "papers": 19
   }
  ],
  "keyword_bursts": [
   {
-   "keyword": "employee well-being",
-   "recent": 353,
-   "total": 353,
-   "burst_score": 1.12,
-   "recent_share": 0.1085
-  },
-  {
-   "keyword": "employee engagement",
-   "recent": 164,
-   "total": 164,
-   "burst_score": 1.12,
-   "recent_share": 0.0504
-  },
-  {
    "keyword": "psychological safety",
-   "recent": 130,
-   "total": 130,
-   "burst_score": 1.12,
-   "recent_share": 0.04
-  },
-  {
-   "keyword": "occupational health",
-   "recent": 89,
-   "total": 89,
-   "burst_score": 1.12,
-   "recent_share": 0.0274
+   "recent": 166,
+   "total": 188,
+   "burst_score": 1.21,
+   "recent_share": 0.0415
   },
   {
    "keyword": "self-hosted",
    "recent": 8,
-   "total": 8,
-   "burst_score": 1.12,
-   "recent_share": 0.0025
+   "total": 9,
+   "burst_score": 1.21,
+   "recent_share": 0.002
   },
   {
-   "keyword": "workplace",
-   "recent": 2074,
-   "total": 2103,
-   "burst_score": 1.11,
-   "recent_share": 0.6376
+   "keyword": "retrieval augmented",
+   "recent": 19,
+   "total": 22,
+   "burst_score": 1.18,
+   "recent_share": 0.0047
+  },
+  {
+   "keyword": "autonomous agent",
+   "recent": 95,
+   "total": 111,
+   "burst_score": 1.17,
+   "recent_share": 0.0237
+  },
+  {
+   "keyword": "federation",
+   "recent": 29,
+   "total": 34,
+   "burst_score": 1.16,
+   "recent_share": 0.0072
+  },
+  {
+   "keyword": "occupational health",
+   "recent": 103,
+   "total": 123,
+   "burst_score": 1.14,
+   "recent_share": 0.0257
   },
   {
    "keyword": "education",
-   "recent": 538,
-   "total": 545,
+   "recent": 632,
+   "total": 779,
    "burst_score": 1.11,
-   "recent_share": 0.1654
+   "recent_share": 0.158
   },
   {
-   "keyword": "productivity",
-   "recent": 368,
-   "total": 371,
+   "keyword": "evaluation",
+   "recent": 586,
+   "total": 721,
    "burst_score": 1.11,
-   "recent_share": 0.1131
+   "recent_share": 0.1465
   },
   {
-   "keyword": "hybrid work",
-   "recent": 234,
-   "total": 239,
-   "burst_score": 1.1,
-   "recent_share": 0.0719
+   "keyword": "language model",
+   "recent": 428,
+   "total": 526,
+   "burst_score": 1.11,
+   "recent_share": 0.107
   },
   {
-   "keyword": "remote work",
-   "recent": 176,
-   "total": 180,
-   "burst_score": 1.1,
-   "recent_share": 0.0541
-  },
-  {
-   "keyword": "public sector",
-   "recent": 85,
-   "total": 87,
-   "burst_score": 1.1,
-   "recent_share": 0.0261
+   "keyword": "architecture",
+   "recent": 400,
+   "total": 505,
+   "burst_score": 1.08,
+   "recent_share": 0.1
   },
   {
    "keyword": "review",
-   "recent": 712,
-   "total": 735,
-   "burst_score": 1.09,
-   "recent_share": 0.2189
+   "recent": 884,
+   "total": 1150,
+   "burst_score": 1.05,
+   "recent_share": 0.2209
   },
   {
-   "keyword": "digital transformation",
-   "recent": 414,
-   "total": 425,
-   "burst_score": 1.09,
-   "recent_share": 0.1273
+   "keyword": "federated learning",
+   "recent": 220,
+   "total": 286,
+   "burst_score": 1.05,
+   "recent_share": 0.055
   },
   {
-   "keyword": "identity",
-   "recent": 171,
-   "total": 176,
-   "burst_score": 1.09,
-   "recent_share": 0.0526
+   "keyword": "employee well-being",
+   "recent": 456,
+   "total": 601,
+   "burst_score": 1.04,
+   "recent_share": 0.114
   },
   {
-   "keyword": "government",
-   "recent": 127,
-   "total": 131,
-   "burst_score": 1.09,
-   "recent_share": 0.039
+   "keyword": "survey",
+   "recent": 569,
+   "total": 755,
+   "burst_score": 1.03,
+   "recent_share": 0.1422
+  },
+  {
+   "keyword": "privacy",
+   "recent": 473,
+   "total": 627,
+   "burst_score": 1.03,
+   "recent_share": 0.1182
   }
  ]
 }

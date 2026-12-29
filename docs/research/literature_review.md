@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 3,648 papers across 19 categories
+**Generated:** 2026-12-29  
+**Corpus:** 5,464 papers across 20 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Language Models | 468 |
-| 2 | Open Source | 396 |
-| 3 | Employee Well-being | 384 |
-| 4 | Adoption & Change | 264 |
-| 5 | Interoperability & Standards | 256 |
-| 6 | Surveys & Reviews | 253 |
-| 7 | Methods | 232 |
-| 8 | Evaluation & Case Studies | 210 |
+| 1 | Employee Well-being | 545 |
+| 2 | AI & Language Models | 492 |
+| 3 | Adoption & Change | 436 |
+| 4 | Open Source | 432 |
+| 5 | Evaluation & Case Studies | 398 |
+| 6 | Surveys & Reviews | 387 |
+| 7 | Methods | 371 |
+| 8 | Hybrid & Remote Work | 370 |
 
 **Time span:** 2003–2026 (median year 2018)
-**Dominant aspects:** Theory (1637), Application (950), Methods (574)
+**Dominant aspects:** Theory (2894), Application (1006), Methods (899)
 
 ---
 
@@ -29,18 +29,18 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Adoption Change | 264 | 263 | 1 | +26200% | 100% | 21.9 |
-| Tooling | 199 | 198 | 1 | +19700% | 100% | 16.5 |
-| Digital Transformation | 160 | 151 | 2 | +7450% | 94% | 12.6 |
-| Hybrid Work | 194 | 185 | 4 | +4525% | 95% | 15.4 |
-| Federated Privacy | 192 | 181 | 11 | +1546% | 94% | 15.1 |
-| Ai Llm | 468 | 437 | 27 | +1518% | 93% | 36.4 |
-| Collaboration | 83 | 77 | 5 | +1440% | 93% | 6.4 |
-| Data Sovereignty | 70 | 50 | 4 | +1150% | 71% | 4.2 |
-| Open Source | 396 | 239 | 78 | +206% | 60% | 19.9 |
-| Interoperability | 256 | 155 | 75 | +107% | 60% | 12.9 |
-| Security Compliance | 49 | 26 | 14 | +86% | 53% | 2.2 |
-| Digital Workplace | 32 | 8 | 4 | +100% | 25% | 0.7 |
+| Ai Llm | 492 | 447 | 38 | +1076% | 91% | 37.2 |
+| Federated Privacy | 228 | 193 | 26 | +642% | 85% | 16.1 |
+| Data Sovereignty | 95 | 67 | 10 | +570% | 70% | 5.6 |
+| Survey | 387 | 317 | 49 | +547% | 82% | 26.4 |
+| Employee Wellbeing | 545 | 435 | 73 | +496% | 80% | 36.2 |
+| Tooling | 306 | 238 | 42 | +467% | 78% | 19.8 |
+| Adoption Change | 436 | 335 | 68 | +393% | 77% | 27.9 |
+| Digital Transformation | 251 | 186 | 38 | +390% | 74% | 15.5 |
+| Method | 371 | 276 | 58 | +376% | 74% | 23.0 |
+| Public Sector | 315 | 232 | 70 | +231% | 74% | 19.3 |
+| Evaluation | 398 | 276 | 89 | +210% | 69% | 23.0 |
+| Hybrid Work | 370 | 250 | 83 | +201% | 68% | 20.8 |
 
 ---
 
@@ -48,203 +48,215 @@
 
 | Cell | Papers |
 |------|--------:|
-| `identity-access/method` | 1 |
-| `digital-workplace/systems` | 1 |
-| `data-sovereignty/method` | 1 |
-| `identity-access/application` | 1 |
 | `public-sector/development` | 1 |
-| `sme-adoption/method` | 1 |
 | `sme-adoption/evaluation` | 1 |
-| `sme-adoption/application` | 1 |
+| `evaluation/survey` | 1 |
+| `method/systems` | 1 |
+| `security-compliance/method` | 1 |
+| `evaluation/development` | 1 |
+| `hybrid-work/development` | 1 |
+| `method/development` | 1 |
 
 ---
 
 
 ## Category Insights
 
-### AI & Language Models (`ai-llm`)
-
-**Corpus size:** 468 papers
-
-**Recent papers:**
-
-- [2026-11] AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL — https://arxiv.org/abs/2611.13183
-- [2026-11] MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks — https://arxiv.org/abs/2611.01728
-- [2026-11] Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across Enterprise-Style SOP — https://arxiv.org/abs/2611.12953
-
----
-
-### Open Source (`open-source`)
-
-**Corpus size:** 396 papers
-
-**Recent papers:**
-
-- [2026-11] SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Softw — https://arxiv.org/abs/2611.15443
-- [2026-11] TripleGrader: A Web-Based Platform Supporting Collaborative Triple Annotation with Quality Grad — https://arxiv.org/abs/2611.10317
-- [2026-11] Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural Robotics Research a — https://arxiv.org/abs/2611.10235
-
----
-
 ### Employee Well-being (`employee-wellbeing`)
 
-**Corpus size:** 384 papers
+**Corpus size:** 545 papers
 
 **Recent papers:**
 
-- [2026-11] The Impact of Psychological Safety on Employees Well-being and Innovation in the Educational Se — https://doi.org/10.67785/pjpp.9.413
-- [2026-11] Workplace physical activity, psychological well-being and organizational climate among physical — https://doi.org/10.55040/0wxag041
-- [2026-11] Experiences of employees Impacted by the toxic behaviours of leaders and colleagues: a phenomen — https://centaur.reading.ac.uk/129768/1/Mohan_thesis.pdf
+- [2026-12] Workplace Inclusion and Employee Well-Being Among Gen Z Employees — https://doi.org/10.84144/ijeee.vol.1.issue.01.003
+- [2026-12] Emotional Intelligence and Workplace well-being: Implications for Employee Retention — https://doi.org/10.64643/jatir.141524
+- [2026-12] Artificial Intelligence and Employees’ Psychological Well-being in the Workplace: A Systematic  — https://doi.org/10.12928/jehcp.vi.33010
+
+---
+
+### AI & Language Models (`ai-llm`)
+
+**Corpus size:** 492 papers
+
+**Recent papers:**
+
+- [2026-12] Cooperation Bench: Tools Are Easy, People Are Hard — https://arxiv.org/abs/2612.15271
+- [2026-11] AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL — https://arxiv.org/abs/2611.13183
+- [2026-11] MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks — https://arxiv.org/abs/2611.01728
 
 ---
 
 ### Adoption & Change (`adoption-change`)
 
-**Corpus size:** 264 papers
+**Corpus size:** 436 papers
 
 **Recent papers:**
 
-- [2026-10] Digital Skills Are Not Enough: Digital–Human Capability Profiles and Employee Resilience in the — https://doi.org/10.3390/merits6040031
-- [2026-10] THE IMPACT OF DIGITAL WORKPLACE, DIGITAL FATIGUE, DIGITAL MINIMALISM ON EMPLOYEE PRODUCTIVITY I — https://doi.org/10.5281/zenodo.23120060
-- [2026-10] AI-ENABLED HUMAN RESOURCE MANAGEMENT PRACTICES AND EMPLOYEE PERFORMANCE: THE MEDIATING ROLE OF  — https://doi.org/10.62441/actainnovations.vi.2137
+- [2026-12] Digital Leadership and Employee Performance in the Era of Workplace Transformation: Examining t — https://doi.org/10.59261/inkubis.v8i4.599
+- [2026-12] Digital Workplace and Employee Well-Being: A Systematic Review of the Relationship Between Digi — https://doi.org/10.55041/ijcope.ngtdac.004
+- [2026-12] HUMAN RESOURCE MANAGEMENT AND HUMAN CAPITAL PLANNING IN THE DIGITAL ECONOMY: EVIDENCE FROM UZBE — https://www.arabianjournalofscience.com/index.php/ajsi/article/view/1762
 
 ---
 
-### Interoperability & Standards (`interoperability`)
+### Open Source (`open-source`)
 
-**Corpus size:** 256 papers
-
-**Recent papers:**
-
-- [2026-11] Semantic Interoperability in Federated Digital Twin Systems: A Systematic Review Through the Le — https://arxiv.org/abs/2611.02125
-- [2026-11] Testing Conversation Preservation Across LLM APIs: A Rule-Based Oracle for Detecting Silent Inf — https://arxiv.org/abs/2611.15543
-- [2026-10] Towards End-to-End Privacy-Preserving AI for Real-Time ECG Monitoring — https://arxiv.org/abs/2610.25094
-
----
-
-### Surveys & Reviews (`survey`)
-
-**Corpus size:** 253 papers
+**Corpus size:** 432 papers
 
 **Recent papers:**
 
-- [2026-11] Digital Transformation and the Ageing Workforce in the UK — https://doi.org/10.4324/9781003643043-23
-- [2026-11] Human-Centered AI for Maritime Safety Culture — https://doi.org/10.2118/235967-ms
-- [2026-10] Innovative Job Performance in Digitally Enabled Workplaces: A Systematic Review and Bibliometri — https://doi.org/10.62794/ijober.v4i4.545
-
----
-
-### Methods (`method`)
-
-**Corpus size:** 232 papers
-
-**Recent papers:**
-
-- [2026-11] Privacy Concern, Cognitive Trust and Employee Well-Being in Digital Workplace Information Syste — https://doi.org/10.33168/jliss.2026.1107
-- [2026-11] Problem-based learning as innovation in basic accounting education: Achieving deep learning — https://doaj.org/article/90b7936f0f7d4bdb82b4db9dafa32b3b
-- [2026-10] INSTRUCTIONAL DESIGN OF A WORKPLACE-ORIENTED GENERAL AIGC COURSE IN THE ERA OF DIGITAL INTELLIG — https://doi.org/10.61784/erhd3064
+- [2026-12] Summary of: Conformity Handbook: Legislator, Regulator & CEO; British Columbia (BC), Canada - F — https://doi.org/10.5281/zenodo.25167583
+- [2026-12] Management Information Systems (Sistemas de Información Gerencial) — https://doi.org/10.5281/zenodo.25336808
+- [2026-11] SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Softw — https://arxiv.org/abs/2611.15443
 
 ---
 
 ### Evaluation & Case Studies (`evaluation`)
 
-**Corpus size:** 210 papers
+**Corpus size:** 398 papers
 
 **Recent papers:**
 
-- [2026-11] Fostering professional readiness among tourism students through contextualized English language — https://doi.org/10.5281/zenodo.23864345
-- [2026-10] The ecosystemic workplace: Erotic content creation and the spatial transformation of digital la — https://doi.org/10.1177/29768624261492473
-- [2026-10] The Influence of Digital Transformation on Employee Productivity and Workplace Efficiency in Mo — https://doi.org/10.36948/ijfmr.2026.v08i05.88987
+- [2026-12] Development of a health promotion model for working-age population in workplaces through digita — https://doi.org/10.1016/j.glohj.2026.12.006
+- [2026-12] Local Authority Employees’ Experience of the Digitally Transformed Workplace: A Lynchian Analys — https://doi.org/10.31235/osf.io/yk3rp_v1
+- [2026-12] Digital workplace accessibility and remote work as instruments of labour inclusion of persons w — https://doi.org/10.52326/ies.2026.2.01
 
 ---
 
-### Tooling & Platforms (`tooling`)
+### Surveys & Reviews (`survey`)
 
-**Corpus size:** 199 papers
+**Corpus size:** 387 papers
 
 **Recent papers:**
 
-- [2026-11] MIHealth+Enterprise-Wide Risk Reduction Through Quantified Occupational Health Insight — https://doi.org/10.2118/236295-ms
-- [2026-10] Crowd Discrimination in the Digital Workplace: How AI and Platforms Translate Public Bias into  — https://doi.org/10.25172/smulr.79.3.8
-- [2026-10] Rethinking Continuance Intentions in the AI-Augmented Digital Workplace — https://doi.org/10.1080/08874417.2026.2745888
+- [2026-12] CYBERSECURITY AWARENESS AND HUMAN RESOURCE POLICIES IN THE ERA OF DIGITAL WORKPLACES: A CRITICA — https://doi.org/10.5281/zenodo.24858683
+- [2026-12] MOBILE DIGITAL DEVICE USE, WORKPLACE DISTRACTIONS, AND OCCUPATIONAL SAFETY: A SCOPING REVIEW — https://doi.org/10.53806/iamsph.v7i2.1748
+- [2026-12] The Digital Training Alignment Cycle (DTAC): A Critical Integrative Review of Emerging Workplac — https://doi.org/10.21803/penamer.19.41.1211
+
+---
+
+### Methods (`method`)
+
+**Corpus size:** 371 papers
+
+**Recent papers:**
+
+- [2026-12] How Digital Leadership Impacts Employee Performance in the Virtual Workplace of Dongguan Rural  — https://so01.tci-thaijo.org/index.php/bahcuojs/article/view/285302
+- [2026-12] The Impact of Generational Differences in Digital Skills on Workplace Collaboration, Leadership — https://doi.org/10.5281/zenodo.25155453
+- [2026-12] Pilot randomized evaluation of a remotely supported, EMDR ‐informed digital adjunct for workpla — https://doi.org/10.1111/papt.70125
 
 ---
 
 ### Hybrid & Remote Work (`hybrid-work`)
 
-**Corpus size:** 194 papers
+**Corpus size:** 370 papers
 
 **Recent papers:**
 
+- [2026-12] Ethical leadership in public relations in a remote/hybrid work environment — https://doi.org/10.1108/ccij-08-2026-0412
+- [2026-12] Personality driven workforce design in hybrid and remote organizations — https://doi.org/10.1108/shr-11-2026-0151
 - [2026-11] Enhancing Employee Performance through Remote Working, Workforce Diversity Management, and Hybr — https://doi.org/10.32479/irmm.24565
-- [2026-11] Changing Workplaces and Women's Mental Health: Challenges, Risks and Supportive Pathways — https://doi.org/10.5281/zenodo.23852979
-- [2026-10] Experiencing Remote, Hybrid and In‐Office Work in the Canadian Public Sector: Evidence from a 9 — https://doi.org/10.1111/capa.70075
-
----
-
-### Federated & Privacy-Preserving (`federated-privacy`)
-
-**Corpus size:** 192 papers
-
-**Recent papers:**
-
-- [2026-11] Optimal Byzantine-resilient Federated Learning with User-level Differential Privacy — https://arxiv.org/abs/2611.10898
-- [2026-11] Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff — https://arxiv.org/abs/2611.16065
-- [2026-11] Privacy-Preserving ECG-HRV Emotion Classification for Mood Swing Detection using Federated Lear — https://arxiv.org/abs/2611.01853
-
----
-
-### Digital Transformation (`digital-transformation`)
-
-**Corpus size:** 160 papers
-
-**Recent papers:**
-
-- [2026-11] Digital Transformation for Older Workers — https://doi.org/10.4324/9781003643043-18
-- [2026-11] Digital Transformation and the Ageing Workforce in Italy — https://doi.org/10.4324/9781003643043-11
-- [2026-11] Digital Inclusion, Inequalities, and Health among Older Workers in Norway — https://doi.org/10.4324/9781003643043-15
 
 ---
 
 ### Public Sector & Education (`public-sector`)
 
-**Corpus size:** 157 papers
+**Corpus size:** 315 papers
 
 **Recent papers:**
 
-- [2026-11] Remote Work Interruptions: The Role of Self-Efficacy on Job Performance — https://doi.org/10.26437/3jdd3x50
-- [2026-10] E-HRM as a behavioural enabler of public sector digital transformation — https://malque.pub/ojs/index.php/mr/article/view/21533
-- [2026-10] Digital financial reporting and modern digital audit technologies in the public sector: prospec — https://doi.org/10.66556/2663-0117.52.topolenko-n
+- [2026-12] The Fragility of Trust in Digital Workplace Surveillance: Interpersonal and Governance Perspect — https://doi.org/10.24908/ekgzqd31
+- [2026-12] Governing Generative AI in the Malaysian Public-Sector Workplace: A Framework for Responsible U — https://doi.org/10.51244/ijrsi.2026.1312000065
+- [2026-12] Security Management and Technological Innovation in the Nigerian Public Service: Implications f — https://doi.org/10.70382/ajbdmr.v14i7.0124
+
+---
+
+### Interoperability & Standards (`interoperability`)
+
+**Corpus size:** 309 papers
+
+**Recent papers:**
+
+- [2026-12] INTEGRATING 5S AND E-KANBAN FOR HOSPITAL PHARMACY INVENTORY AND INTEROPERABILITY READINESS — https://doi.org/10.30574/wjarr.2026.32.3.3081
+- [2026-12] Proactive Digital Surveillance of Occupational Health Hazards and Employer Compliance, Clinical — https://doi.org/10.6084/m9.figshare.35438359
+- [2026-12] Digital Health Transformation for Maritime and Offshore Workers: A Conceptual Framework for Car — https://doi.org/10.1093/eurheartjsupp/suag128.009
+
+---
+
+### Tooling & Platforms (`tooling`)
+
+**Corpus size:** 306 papers
+
+**Recent papers:**
+
+- [2026-12] Internal social media and work engagement in the digital workplace: the mediating role of four  — https://doi.org/10.1142/s3082896126500073
+- [2026-12] More Tools, Less Traction: Why Only One in Five Employees Has a Good Digital Workplace Experien — https://doi.org/10.70175/hclreview.2020.42.1.5
+- [2026-11] MIHealth+Enterprise-Wide Risk Reduction Through Quantified Occupational Health Insight — https://doi.org/10.2118/236295-ms
+
+---
+
+### Digital Transformation (`digital-transformation`)
+
+**Corpus size:** 251 papers
+
+**Recent papers:**
+
+- [2026-12] Measuring Workplace Automation Susceptibility during Digital Transformation: A Longitudinal Ana — https://doi.org/10.61688/ajpbs.v7i2.584
+- [2026-12] How Digital Leadership Builds Sustainable Workplace Happiness through Digital Communication (SD — https://doi.org/10.1051/e3sconf/202676700026
+- [2026-11] Digital Transformation for Older Workers — https://doi.org/10.4324/9781003643043-18
 
 ---
 
 ### Collaboration & Productivity (`collaboration`)
 
-**Corpus size:** 83 papers
+**Corpus size:** 246 papers
 
 **Recent papers:**
 
-- [2026-10] Layered narrative sovereignty: communicative authority and hybrid infrastructures in Mexican In — https://doi.org/10.3389/fcomm.2026.1995028
-- [2026-10] Mapping Quantum Supply Chains: Towards European technology sovereignty in an emerging industry — https://resolver.tno.nl/uuid:3d252c89-f22b-4c24-8c54-724dc2222005
-- [2026-10] Data Sherpa: An AI-Powered Assistant for Scientific Collaboration Knowledge Management — https://doi.org/10.5281/zenodo.22804318
+- [2026-12] Africa’s Continental Immunization Strategy 2026–2030: A Policy Framework for Resilient Immuniza — https://doi.org/10.20944/preprints202612.0436.v1
+- [2026-12] Cloud-Enabled Research Data Management: Enhancing Storage, Accessibility, and Research Efficien — https://doi.org/10.64643/jatir.141592
+- [2026-12] Opportunities for Russia–China–India Cooperation in Energy and Logistics: Scientific and Techno — https://doi.org/10.1177/00094455261515029
+
+---
+
+### Federated & Privacy-Preserving (`federated-privacy`)
+
+**Corpus size:** 228 papers
+
+**Recent papers:**
+
+- [2026-12] MSARNet: a privacy-preserving multimodal deep tabular network for federated physiological fatig — https://doi.org/10.3389/frai.2026.1952954
+- [2026-12] Artificial Intelligence-Assisted Health-Aware Recommender Systems: A Comparative Analysis of Re — https://doi.org/10.32628/cseit2612678
+- [2026-11] Optimal Byzantine-resilient Federated Learning with User-level Differential Privacy — https://arxiv.org/abs/2611.10898
+
+---
+
+### Identity & Access (`identity-access`)
+
+**Corpus size:** 151 papers
+
+**Recent papers:**
+
+- [2026-12] Secure Authorization for Enterprise Applications through AI-Driven Identity Intelligence and Cl — https://ijhit.info/index.php/ijhit/article/view/544
+- [2026-12] Whistleblower Reporting Software — https://doi.org/10.5281/zenodo.25192847
+- [2026-12] Long Covid‐related Cognitive Impairment in the UK: Patient Experiences and Treatment Expectatio — https://doi.org/10.1002/alz71968_006552
 
 ---
 
 ### Data Sovereignty (`data-sovereignty`)
 
-**Corpus size:** 70 papers
+**Corpus size:** 95 papers
 
 **Recent papers:**
 
-- [2026-11] Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks — https://arxiv.org/abs/2611.14272
-- [2026-10] Towards a Cloud Fog Edge System for Smart Building — https://arxiv.org/abs/2610.01647
-- [2026-10] FLAI Protocol: Decentralized Federated Learning with On-Chain Rewards and sPEG-Based Contributi — https://arxiv.org/abs/2610.17546
+- [2026-12] Outsourced Survival, Enclosed Realities, and Protocol Sovereignty: Thermodynamic Delegation, As — https://doi.org/10.5281/zenodo.25605089
+- [2026-12] McIntire School Expansion Project Execution Plan and Risk Assessment; Sensors, Systems, and Sov — https://doi.org/10.18130/xxs0-ea17
+- [2026-12] The Commodification of Organizational Data: Assumptions, Typology, Economic Value, and Stakes o — https://doi.org/10.5281/zenodo.25254230
 
 ---
 
 ### Security & Compliance (`security-compliance`)
 
-**Corpus size:** 49 papers
+**Corpus size:** 53 papers
 
 **Recent papers:**
 
@@ -254,21 +266,21 @@
 
 ---
 
-### Identity & Access (`identity-access`)
+### SME Adoption (`sme-adoption`)
 
-**Corpus size:** 41 papers
+**Corpus size:** 40 papers
 
 **Recent papers:**
 
-- [2026-10] Understanding Workplace Needs and Constraints of Professionals with Chronic Illness — https://doi.org/10.1145/3797867.3841209
-- [2026-10] Editorial: Rethinking the role of social media in learning — https://doi.org/10.3389/feduc.2026.2015852
-- [2026-10] Role of Leadership in Fostering Perceived Diversity and Inclusion Among University Staff: Evide — https://doi.org/10.54878/zcb3ss29
+- [2026-12] Mechanisms for Adapting Relations of Production in the Digital Transformation of Manufacturing  — https://doi.org/10.63313/economics.8021
+- [2026-11] Unlocking Innovative Work Behavior through Artificial Intelligence Capability: The Mediating Ro — https://doi.org/10.32479/irmm.24782
+- [2026-11] Generational AI divide in Indonesian small and medium enterprises — https://doi.org/10.4324/9781003590903-7
 
 ---
 
 ### Digital Workplace (`digital-workplace`)
 
-**Corpus size:** 32 papers
+**Corpus size:** 38 papers
 
 **Recent papers:**
 
@@ -278,15 +290,13 @@
 
 ---
 
-### SME Adoption (`sme-adoption`)
+### Architecture & Infrastructure (`architecture`)
 
-**Corpus size:** 8 papers
+**Corpus size:** 1 papers
 
 **Recent papers:**
 
-- [2026-11] Unlocking Innovative Work Behavior through Artificial Intelligence Capability: The Mediating Ro — https://doi.org/10.32479/irmm.24782
-- [2026-10] The impact and benefits of AI use in workplace tasks and firm-level value — https://doi.org/10.5281/zenodo.23385666
-- [2026-10] Navigating the Infrastructure-Innovation Gap — https://doi.org/10.4018/979-8-2600-0955-0.ch011
+- [2026-12] Pause, Understand, Respond: A Practical Behavioral Framework for Emotional Resilience, Personal — https://doi.org/10.5281/zenodo.25648840
 
 ---
 
