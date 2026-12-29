@@ -7,23 +7,32 @@
   - [Method](#method)
   - [Theory](#theory)
   - [Application](#application)
+  - [Systems](#systems)
 - [📚 Collaboration & Productivity](#collaboration-&-productivity)
   - [Method](#method)
   - [Theory](#theory)
   - [Application](#application)
   - [Systems](#systems)
+  - [Development](#development)
+  - [Mechanism](#mechanism)
 - [📚 Identity & Access](#identity-&-access)
   - [Method](#method)
   - [Theory](#theory)
   - [Application](#application)
+  - [Survey](#survey)
   - [Systems](#systems)
+  - [Evaluation](#evaluation)
+  - [Mechanism](#mechanism)
 - [📚 Interoperability & Standards](#interoperability-&-standards)
+  - [Method](#method)
   - [Theory](#theory)
   - [Systems](#systems)
 - [📚 Open Source](#open-source)
   - [Method](#method)
   - [Theory](#theory)
   - [Application](#application)
+  - [Systems](#systems)
+  - [Evaluation](#evaluation)
 - [📚 Public Sector & Education](#public-sector-&-education)
   - [Method](#method)
   - [Theory](#theory)
@@ -32,13 +41,17 @@
   - [Systems](#systems)
   - [Development](#development)
   - [Evaluation](#evaluation)
+  - [Mechanism](#mechanism)
 - [📚 SME Adoption](#sme-adoption)
   - [Method](#method)
   - [Theory](#theory)
   - [Application](#application)
+  - [Survey](#survey)
+  - [Systems](#systems)
   - [Evaluation](#evaluation)
 - [📚 Security & Compliance](#security-&-compliance)
   - [Method](#method)
+  - [Theory](#theory)
   - [Application](#application)
 - [📚 Adoption & Change](#adoption-&-change)
   - [Method](#method)
@@ -50,6 +63,7 @@
   - [Evaluation](#evaluation)
   - [Mechanism](#mechanism)
 - [📚 Architecture & Infrastructure](#architecture-&-infrastructure)
+  - [Theory](#theory)
 - [📚 Evaluation & Case Studies](#evaluation-&-case-studies)
   - [Method](#method)
   - [Theory](#theory)
@@ -58,12 +72,14 @@
   - [Systems](#systems)
   - [Development](#development)
   - [Evaluation](#evaluation)
+  - [Mechanism](#mechanism)
 - [📚 Surveys & Reviews](#surveys-&-reviews)
   - [Method](#method)
   - [Theory](#theory)
   - [Application](#application)
   - [Survey](#survey)
   - [Systems](#systems)
+  - [Development](#development)
   - [Evaluation](#evaluation)
 - [📚 Methods](#methods)
   - [Method](#method)
@@ -85,6 +101,7 @@
   - [Systems](#systems)
   - [Development](#development)
   - [Evaluation](#evaluation)
+  - [Mechanism](#mechanism)
 - [📚 Employee Well-being](#employee-well-being)
   - [Method](#method)
   - [Theory](#theory)
@@ -99,6 +116,8 @@
   - [Theory](#theory)
   - [Application](#application)
   - [Survey](#survey)
+  - [Systems](#systems)
+  - [Development](#development)
   - [Evaluation](#evaluation)
   - [Mechanism](#mechanism)
 - [📚 AI & Language Models](#ai-&-language-models)
@@ -118,13 +137,17 @@
 - [2026] **Judicial Interpretation And The Development Of International Law: A Study Of Emerging Norms And Standards** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23368520)]
 - [2026] **AGNES NUMPSA COURT CASE SOON ROI EU** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23056800)]
 - [2026] **Toward Sovereign Personal Artificial Intelligence: Applying the (B)+(F)=Nf Framework to Unified Personal AI, Shared Emotional Memory, and Witnessing Objects** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20451821)]
+- [2026] **Economic Sovereignty and the Question of Post-Deployment Training** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19388139)]
 - [2026] **Struggles for Recognition in the Digitalizing Workplace** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-34028-3_3)]
 - [2026] **Inversion of the Sovereign Human: Youth, Agency and the Pathology of Managed Societies** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.32143636)]
 - [2026] **Who Governs Sovereign Software? Funding Instruments and Administrative Authority in France and Germany** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7253718)]
 - [2026] **Sovereign AI Management: The Case of «Siaivo» and Ukraine’s National Digital Governance Model** *Business Inform* [[paper](https://doi.org/10.32983/2222-4459-2026-8-497-510)]
+- [2026] **HR-Technologies in the Human Resource Management System of Small Business in the Construction Industry Under Digitalisation** *Journal of Lviv Polytechnic National University Series of Economics and Management Issues* [[paper](https://doi.org/10.23939/semi2026.02.293)]
 
 ##### 2025
 
+- [2025] **Effects of Covid-19 on Digitalisation of Workspace in Nigeria** *Social work & society* [[paper](https://ejournals.bib.uni-wuppertal.de/sws/article/view/1488)]
+- [2025] **STRUCTURED COMPLEMENTARITY CIVIC AI: Alignment Theory for Civic Problem Solving, Civic Data Archiving, Civic Infrastructure Defense, and Democracy's Survival - Vol. II of Non-Agentic Civic AI - Illuminating America's Civic Digital Field** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23428395)]
 - [2025] **3D Heterogeneous technologies for Digital secured &amp; sovereign solutions** [[paper](https://doi.org/10.70675/20d92b0az7007z4612z9207za3fbbb28313a)]
 - [2025] **The Digital Sovereign: India's Strategic Evolution in the Global Trade Order – Structural Transformations, Regulatory Architecture, and Economic Statecraft (2025)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18451140)]
 - [2025] **Geopolitical Pressures and Digital Sovereignity: Indonesia’s Strategic Response to US-China Data Hegemony** *Jurnal Hubungan Internasional* [[paper](https://doi.org/10.20473/jhi.v18i2.76019)]
@@ -178,6 +201,8 @@
 ##### 2026
 
 - [2026] **Resisting Through Dependence: Microsoft 365 And Digital Sovereignty In France** *Journal of the Association for Information Systems* [[paper](https://aisel.aisnet.org/treos_ecis2026/69)]
+- [2026] **Digital Jurisprudence by Design: The Digital Warrant, Neuro-Symbolic Compliance Architecture, and Evidentiary Non-Repudiation in Transnational AI-Assisted Legal Practice** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6457879)]
+- [2026] **Entrepreneurial Ecosystem Expertocracy Digitalization: AI-Amplified Credit Risk & Uncertainty Rating Techno-Managerialism** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7706402)]
 
 [⬆ Back to top](#paper-list)
 
@@ -188,6 +213,12 @@
 ##### 2026
 
 - [2026] **Inspirational leadership and its role in enhancing strategic sovereigntyAn analytical study of the opinions of a sample of administrative leaders at AlAin Iraqi Private University.** *Al-Furat Journal of Innovations in Management Sciences* [[paper](https://afjims.atu.edu.iq/index.php/ms/article/view/119)]
+- [2026] **Privacy of the Senses: Surveillance, Consent, and Autonomy** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003737063-18)]
+- [2026] **From Lab to Field: Facilitating Cooperative Work with Interruption Management Systems in Praxis** *European Society for Socially Embedded Technologies (EUSSETDL)* [[paper](https://doi.org/10.48340/ecscw2026_124)]
+
+##### 2025
+
+- [2025] **Exploring the Management Dimensions of Robotics-Enabled Organizations** *Robotics Xplore* [[paper](https://roboticsxplore.com/rx/article/view/18)]
 
 [⬆ Back to top](#paper-list)
 
@@ -195,6 +226,9 @@
 
 ##### 2026
 
+- [2026] **Outsourced Survival, Enclosed Realities, and Protocol Sovereignty: Thermodynamic Delegation, Asymmetric Information Extraction, and Exit Topology in Generalist Social Collectives** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25605089)]
+- [2026] **McIntire School Expansion Project Execution Plan and Risk Assessment; Sensors, Systems, and Sovereignty: The Contested Boundaries of Autonomy in Hyperconnected Work Environments** *Libra* [[paper](https://doi.org/10.18130/xxs0-ea17)]
+- [2026] **The Relational Thermostat: A Restorative Framework for Equilibrium and Repair in the Digitally Mediated Indian Workplace** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25641660)]
 - [2026] **Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks** [[paper](https://arxiv.org/abs/2611.14272)]
 - [2026] **Towards a Cloud Fog Edge System for Smart Building** [[paper](https://arxiv.org/abs/2610.01647)]
 - [2026] **FLAI Protocol: Decentralized Federated Learning with On-Chain Rewards and sPEG-Based Contribution Scoring** [[paper](https://arxiv.org/abs/2610.17546)]
@@ -211,6 +245,7 @@
 - [2026] **From compliance to innovation: Reframing occupational noise-induced hearing loss prevention in Africa through health equity and the Fourth Industrial Revolution** *South African Journal of Communication Disorders* [[paper](https://doi.org/10.4102/sajcd.v73i1.1182)]
 - [2026] **Editorial: Legal and ethical reforms for neurotechnological advancements in the global south: perspective and challenges** *Frontiers in Human Neuroscience* [[paper](https://doi.org/10.3389/fnhum.2026.1985765)]
 - [2026] **Open Source as Enabler for Smart Data Ecosystems – How collaboration shapes sovereignty and interoperability across industrial applications** *Industry 4.0 Science* [[paper](https://doi.org/10.30844/i4se.26.4.1)]
+- [2026] **Inclusive AI Education Supporting Neurodivergent Learners** *ASEE Annual Conference & Exposition* [[paper](https://doi.org/10.18260/1-2--59960)]
 - [2026] **Harnessing the Wisdom of LLM Crowds through Complementarity-Driven Iterative Collaboration** [[paper](https://arxiv.org/abs/2607.29087)]
 - [2026] **zk-ScalHard: Scalable and Hardware-Rooted Privacy-Preserving Authentication for Secure OTA Updates in Zonal SDVs** [[paper](https://arxiv.org/abs/2607.07371)]
 - [2026] **Inference Economics of Enterprise Coding Agents: A Case Study of Cloud vs. On-Premise LLMs** [[paper](https://arxiv.org/abs/2607.13080)]
@@ -229,27 +264,43 @@
 - [2026] **THE NEW PARADIGM OF EDUCATION IN VOCATIONAL TRAINING UNDER DIGITAL TRANSFORMATION: GLOBAL EXPERIENCE AND THE CHINESE PATH** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21218100)]
 - [2026] **QoS-Aware Token Scheduling and Private Data Valuation for Multi-Modal Agentic Networks** [[paper](https://arxiv.org/abs/2606.15573)]
 - [2026] **Structural Dissolution: How Artificial Intelligence Dismantles Coordination Architecture and Reconfigures the Political Economy of Production** [[paper](https://arxiv.org/abs/2604.27435)]
+- [2026] **Digital shadow AI risk theory (DART): A framework for managing data disclosure and privacy risks of AI tools at work** *Technological Forecasting and Social Change* [[paper](https://doi.org/10.1016/j.techfore.2026.124697)]
 - [2026] **Take the Train: Africa at the Crossroad of Modern AI** [[paper](https://arxiv.org/abs/2603.21795)]
 - [2026] **Scalable Cross-Facility Federated Learning for Scientific Foundation Models on Multiple Supercomputers** [[paper](https://arxiv.org/abs/2603.19544)]
 - [2026] **SuperLocalMemory V3: Information-Geometric Foundations for Zero-LLM Enterprise Agent Memory** [[paper](https://arxiv.org/abs/2603.14588)]
 - [2026] **Berta: an open-source, modular tool for AI-enabled clinical documentation** [[paper](https://arxiv.org/abs/2603.23513)]
 - [2026] **Privacy-Preserving Federated Fraud Detection in Payment Transactions with NVIDIA FLARE** [[paper](https://arxiv.org/abs/2603.13617)]
 - [2026] **Aceso: Latency-Aware Geo-Distribution of Microservices for Cost-Effective Carbon Reduction** [[paper](https://arxiv.org/abs/2603.10768)]
+- [2026] **Digital Platforms, Data Sovereignty, and Corporate Power: Rethinking Governance in the Platform Economy** *Scholedge International Journal of Business Policy & Governance* [[paper](https://doi.org/10.19085/sijbpg130102)]
+- [2026] **Annual research & development report: 2025/2026 project: DRC-RSA engineering equivalency & mis integration//,,,rural system development** [[paper](https://doi.org/10.7490/f1000research.1120520.1)]
+- [2026] **Annual research & development report: 2025/2026 project: DRC-RSA engineering equivalency & MIS integration//,,,rural system development , volume:6** [[paper](https://doi.org/10.7490/f1000research.1120525.1)]
+- [2026] **Toward an AI Personalization Index: A 157-Day Single-User Case Study** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19341929)]
 - [2026] **Quecto-V1: Empirical Analysis of 8-bit Quantized Small Language Models for On-Device Legal Retrieval** [[paper](https://arxiv.org/abs/2602.16640)]
 - [2026] **From Static Repositories to Agentic Knowledge Webs: ResearchTwin and the S-Index for Federated Human-AI Research Discovery** [[paper](https://arxiv.org/abs/2603.00080)]
 - [2026] **FedAvg-Based CTMC Hazard Model for Federated Bridge Deterioration Assessment** [[paper](https://arxiv.org/abs/2602.20194)]
+- [2026] **Datafied Selves at Work: Ethical Boundaries of Surveillance in People Analytics** *Journal of Business Ethics* [[paper](https://doi.org/10.1007/s10551-026-06272-1)]
 - [2026] **MemTrust: A Zero-Trust Architecture for Unified AI Memory System** [[paper](https://arxiv.org/abs/2601.07004)]
+- [2026] **From Data Sovereignty to Data Justice: Migrant Workers, Digital Governance, and Relational Rights in Malaysia** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6777362)]
+- [2026] **Biopolitics, Algorithmic Governance, and the Digital Regulation of Bodies** *Human Behavior and Emerging Technologies* [[paper](https://doi.org/10.1155/hbe2/6421026)]
+- [2026] **Innovative Infrastructure for Decent Work and Economic Growth: Integrating Smart Technologies in Automotive Manufacturing** *International Conference on Recent Trends in Computer Science and Technology (ICRTCST)* [[paper](https://doi.org/10.1109/icrtcst68392.2026.11545399)]
+- [2026] **How Do Technology Professionals Engage in Distributed Work? An Activity Systems Analysis in Corporate and Educational Organizations** *Lancaster EPrints (Lancaster University)* [[paper](https://eprints.lancs.ac.uk/id/eprint/236822/1/2026loganphd.pdf)]
 
 ##### 2025
 
 - [2025] **RAGdb: A Zero-Dependency, Embeddable Architecture for Multimodal Retrieval-Augmented Generation on the Edge** [[paper](https://arxiv.org/abs/2602.22217)]
+- [2025] **Zoom in! Assessing Digital Responsibility in the Company** *CSR, sustainability, ethics & governance* [[paper](https://doi.org/10.1007/978-3-662-72054-7_3)]
+- [2025] **8000009 WAge: an age-sensitive approach to linking physical and psychosocial well-being at work** *Occupational and Environmental Medicine* [[paper](https://doi.org/10.1136/oemed-2025-epicohabstracts.72)]
+- [2025] **ภาวะผู้นำในการบริหารงานประธานคณะกรรมการปฏิรูปกิจการพระพุทธศาสนาจังหวัดลำพูน ฝ่ายการปกครองของพระครูสิริสุตานุยุต** *MCU Haripunchai Review* [[paper](https://so04.tci-thaijo.org/index.php/jmhr/article/view/aa-0008)]
+- [2025] **A Privacy-Preserving and Biometric-Aware Tasks Reallocation Strategy in Industry 5.0** *IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)* [[paper](https://doi.org/10.1109/etfa65518.2025.11205765)]
 - [2025] **Generative AI as a Geopolitical Factor in Industry 5.0: Sovereignty, Access, and Control** [[paper](https://arxiv.org/abs/2508.00973)]
 - [2025] **Integrating Feature Attention and Temporal Modeling for Collaborative Financial Risk Assessment** [[paper](https://arxiv.org/abs/2508.09399)]
+- [2025] **Editorial: Integrated marine biosphere research: ocean sustainability, under global change, for the benefit of society** *Frontiers in Marine Science* [[paper](https://doi.org/10.3389/fmars.2025.1684348)]
 - [2025] **Sometimes Painful but Certainly Promising: Feasibility and Trade-offs of Language Model Inference at the Edge** [[paper](https://arxiv.org/abs/2503.09114)]
 - [2025] **Exploring Potential Prompt Injection Attacks in Federated Military LLMs and Their Mitigation** [[paper](https://arxiv.org/abs/2501.18416)]
 
 ##### 2024
 
+- [2024] **Caste and Economic Inequality in Contemporary India: Analyzing Structural Barriers to Social Mobility** *Authorea* [[paper](https://doi.org/10.22541/au.172979333.37724617/v2)]
 - [2024] **Federated Computing -- Survey on Building Blocks, Extensions and Systems** [[paper](https://arxiv.org/abs/2404.02779)]
 
 ##### 2023
@@ -291,6 +342,10 @@
 
 - [2025] **Demonstration Trials of AI/ML Edge+Cloud Suite (CRADA Final Report)** [[paper](https://doi.org/10.2172/3017673)]
 
+##### 2024
+
+- [2024] **“Take It to the Lord”: Religion and Responses to Racial Discrimination in the Workplace** *Sociology of Race and Ethnicity* [[paper](https://doi.org/10.1177/23326492241231766)]
+
 ##### 2017
 
 - [2017] **Virtualization and Private Cloud with VMware Cloud Suite** [[paper](https://doi.org/10.1201/9781315225777)]
@@ -298,6 +353,14 @@
 - [2017] **Bibliography** *Virtualization and Private Cloud with VMware Cloud Suite* [[paper](https://doi.org/10.1201/9781315225777-16)]
 - [2017] **vCloud Director** *Virtualization and Private Cloud with VMware Cloud Suite* [[paper](https://doi.org/10.1201/9781315225777-12)]
 - [2017] **Front Matter** *Virtualization and Private Cloud with VMware Cloud Suite* [[paper](https://doi.org/10.1201/9781315225777-1)]
+
+[⬆ Back to top](#paper-list)
+
+#### Systems
+
+##### 2026
+
+- [2026] **The Commodification of Organizational Data: Assumptions, Typology, Economic Value, and Stakes of an Emerging Market** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25254230)]
 
 [⬆ Back to top](#paper-list)
 
@@ -314,6 +377,27 @@
 - [2026] **NLZiet and NPO’s tiered VoD strategy: Balancing universal access and platform sovereignty** *Convergence The International Journal of Research into New Media Technologies* [[paper](https://doi.org/10.1177/13548565261459259)]
 - [2026] **Building Evaluation Sovereignty - In Healthcare** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20488146)]
 - [2026] **Forty+ Years of Post-Earthquake Reconnaissance: Methodological Evolution Across Three Phases of EEFIT Activity** [[paper](https://eartharxiv.org/repository/object/12999/download/23050/)]
+- [2026] **Smarter Storage: Data and filesystem management on REANNZ's advanced computing platform** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.31387636)]
+- [2026] **Requirements Engineering for Data Spaces in Cross-Organizational Co-Design: A Case Study Approach** *Procedia Computer Science* [[paper](https://doi.org/10.1016/j.procs.2026.02.124)]
+- [2026] **Executable Normativism: A New Paradigm for Digital Governance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18288028)]
+- [2026] **Navigating Change: Analyzing Mahathir’s Foreign Policies and Their Impact on Malaysia and Beyond** *WORLD SCIENTIFIC (EUROPE) eBooks* [[paper](https://doi.org/10.1142/9781800618503_0011)]
+
+##### 2025
+
+- [2025] **GAMIFICATION METHODS IN HACKATHONS AS A TOOL FOR INCREASING STATE RESILIENCE** *Visuomenes saugumas ir viesoji tvarka/Visuomenės saugumas ir viešoji tvarka* [[paper](https://doi.org/10.13165/pspo-25-37-03-04)]
+- [2025] **The Role of the ASEAN Maritime Forum in Addressing the Complexity of Illegal Fishing in the Strait of Malacca** *Berumpun: International Journal of Social, Politics, and Humanities* [[paper](https://doi.org/10.33019/z6ms9e83)]
+- [2025] **Harmonizing Stable Isotope Data in Australia: The isotopes.au Platform for Enhanced Data Sharing and Collaboration** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18240508)]
+- [2025] **Navigating frictions in digital urbanism: Google Maps, public transportation and collaborative data-driven mobility governance** *Urban Studies* [[paper](https://doi.org/10.1177/00420980251342208)]
+- [2025] **Alternative rock in Ukraine in the context of DIY practices and subcultural dynamics of the late 20th century** *Collection of scientific works “Notes on Art Criticism”* [[paper](https://doi.org/10.63009/noac/2.2025.21)]
+- [2025] **Dampak QRIS terhadap Kedaulatan Digital Indonesia dan Hubungan Perdagangan Internasional** *Jurnal Bisnis, Ekonomi Syariah, dan Pajak* [[paper](https://doi.org/10.61132/jbep.v2i2.1032)]
+- [2025] **Intelligent System of Emergent Knowledge: A Coordination Fabric for Billions of Minds** *arXiv* [[paper](https://arxiv.org/abs/2506.09335)]
+
+##### 2024
+
+- [2024] **Government Collaboration in Enhancing National Defense** *JURNAL ILMU PEMERINTAHAN Kajian Ilmu Pemerintahan dan Politik Daerah* [[paper](https://doi.org/10.24905/jip.9.2.2024.93-103)]
+- [2024] **Decentralized Finance: US Federal Reserve Assets Tokenization** *Preprints.org* [[paper](https://dx.doi.org/10.20944/preprints202407.1707.v1)]
+- [2024] **1st International Conference on Sustainable Health and Nutrition During the Life Cycle, 19-21 March 2024: an introduction** *World Nutrition* [[paper](https://dx.doi.org/10.26596/wn.2024023-4)]
+- [2024] **Digitalization of geopolitics: conflict and cooperation** *Moscow University Bulletin Series 12 Political Science* [[paper](https://doi.org/10.55959/msu0868-4871-12-2024-2-2-27-46)]
 
 [⬆ Back to top](#paper-list)
 
@@ -321,6 +405,15 @@
 
 ##### 2026
 
+- [2026] **Africa’s Continental Immunization Strategy 2026–2030: A Policy Framework for Resilient Immunization Systems, Health Security, and Sovereignty** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202612.0436.v1)]
+- [2026] **Cloud-Enabled Research Data Management: Enhancing Storage, Accessibility, and Research Efficiency** [[paper](https://doi.org/10.64643/jatir.141592)]
+- [2026] **Opportunities for Russia–China–India Cooperation in Energy and Logistics: Scientific and Technological Dimensions Under Sanctions Pressure** *China Report* [[paper](https://doi.org/10.1177/00094455261515029)]
+- [2026] **WEIGHTS IN HAND, SOVEREIGNTY UNFINISHED The Real Boundary of Sarvam AI's Breakthrough and India's Structural Dependencies** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24533851)]
+- [2026] **White Paper: AI Platform Comparison for Sovereign Archive Development™** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24288732)]
+- [2026] **Collaborative data spaces vs. centralized digital platforms: The role of Catena-X in managing regulatory complexity in the automotive sector** *Big Data & Society* [[paper](https://doi.org/10.1177/20539517261506931)]
+- [2026] **Topological Economics of Distributed Intelligence Networks: Computing Power Equality Architecture Based on Zero-Floating-Point Compression and Local Node Autonomy** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24628941)]
+- [2026] **Architectures of Sovereign AI in the Neural Age: Epistemic Agency, Managed Interdependence, and an Empirical Stress-Test of the 2027 Horizon** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24548001)]
+- [2026] **pamflow: An open‐source workflow for simplified passive acoustic monitoring data analysis** *Methods in Ecology and Evolution* [[paper](https://doi.org/10.1111/2041-210x.70432)]
 - [2026] **Data Sherpa: An AI-Powered Assistant for Scientific Collaboration Knowledge Management** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22804318)]
 - [2026] **Implementing a First Nation data-sovereign and agile modelling platform for pandemic management: lessons from Manitoba** *International Journal of Circumpolar Health* [[paper](https://doi.org/10.1080/22423982.2026.2749170)]
 - [2026] **Il ruolo delle banche per la diffusione dell’Euro digitale, fra bene pubblico e innovazione** [[paper](https://doi.org/10.54103/milanoup.313.c804)]
@@ -329,6 +422,7 @@
 - [2026] **Flipping the script: co-creation and local innovation in AI for global health paradigms** *BMJ Health & Care Informatics* [[paper](https://doi.org/10.1136/bmjhci-2026-102172)]
 - [2026] **Constituting Human–AI Research Partnerships: A Human-Governed AI4D Framework for Constitutional Governance, Cultural Sovereignty, and Creative Justice** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23832940)]
 - [2026] **Strengthening Africa’s health security and sovereignty through public health capacity for disease detection, prevention, and response** *Tropical Diseases Travel Medicine and Vaccines* [[paper](https://doi.org/10.1186/s40794-026-00321-3)]
+- [2026] **AI-Driven Paradigm Reshaping in Medical Education: Progress and Responses** *Strategic Study of CAE* [[paper](https://doaj.org/article/a0020aee24de4dd1b00246cabd29ba1c)]
 - [2026] **Steps towards a digital sovereignty** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23001705)]
 - [2026] **S5 - Governance and Collaboration Structures Designing High-Capability Governance with Human Sovereignty, Rights, Transparency, Appeal, Polycentricity and Restart Capacity** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22777854)]
 - [2026] **Communication Theories in Food Systems: A Conceptual Synthesis of Policy, Safety, Security, Sovereignty, and Digital Transformation** *International Journal of Sustainable Social Science (IJSSS)* [[paper](https://doi.org/10.59890/ijsss.v4i4.316)]
@@ -351,6 +445,8 @@
 - [2026] **ECA-SDN - Federated data space for the Agri-food Cooperative Ecosystem** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22212812)]
 - [2026] **Evolution of scholarly communication models from publisher-driven to scholar/funder-driven: a narrative review** *Science Editing* [[paper](https://doi.org/10.6087/kcse.407)]
 - [2026] **ScholaForge** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21855396)]
+- [2026] **Digital Human Rights Ensuring Privacy Data Sovereignty Cultural Identity Automated Ecosystems** *Legal Autonomous Web-based Governance (LAW)* [[paper](https://doi.org/10.68012/law.v1i1.72)]
+- [2026] **Potential Legal and Geopolitical Implications of the Digital Silk Road: Power, Influence, and Global Governance** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-92-4444-7_10)]
 - [2026] **Development of a Blockchain-Based Platform to Enable Indigenous Data Sovereignty and Shared Research Participation With Indigenous Communities: Technology Prototyping and Community Engagement Study** *Journal of Medical Internet Research* [[paper](https://doi.org/10.2196/90247)]
 - [2026] **Open at the interface, closed at the core: neutrality claims in AI-enabled geoscience infrastructure focusing on Africa - The case of Deep-Time Digital Earth and GeoGPT** *JOURNAL OF GEOETHICS AND SOCIAL GEOSCIENCES* [[paper](https://doi.org/10.4401/jgsg-119)]
 - [2026] **Ethical Governance of Virtual Learning and Student Privacy in Foreign Cloud-Hosted Learning Environments in Rwanda: A Systematic Review** *SJ Education Research Africa* [[paper](https://doi.org/10.51168/5ccazz42)]
@@ -370,10 +466,131 @@
 - [2026] **Municipal adoption of complementary currencies in Europe** *HAL* [[paper](https://hal.science/emse-05661319v1)]
 - [2026] **Building an Inclusive Circular Economy in Bangladesh’s Extended Global Apparel Value Chain: Policy Challenges and Actions** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://vbn.aau.dk/da/publications/8d7fa4ad-9325-4a97-aaf9-709845e440c0)]
 - [2026] **Invisible victims of border conflict: health and wellbeing of border communities between Cambodia and Thailand** *International Journal of Public Health* [[paper](https://doi.org/10.3389/ijph.2026.1609740)]
+- [2026] **A Scalable Lakehouse Architecture for AI-Driven Cybersecurity Intelligence** *International Young Engineers Forum (YEF-ECE)* [[paper](https://doi.org/10.1109/yef-ece70590.2026.11614622)]
 - [2026] **Kimberley Aboriginal Health Research Alliance (KAHRA) – Improving Indigenous Health Research engagement and collaboration in the Kimberley as a regional response.** *ResearchOnline@ND (The University of Notre Dame)* [[paper](https://researchonline.nd.edu.au/nulungu_researchweek/2026/schedule/7)]
 - [2026] **A sustainable platform for federated health data access, AI innovation, and regulatory acceptance in alignment with the European Health Data Space principles** *Open Research Europe* [[paper](https://doi.org/10.12688/openreseurope.23459.1)]
 - [2026] **Advancing Canada's Diamond Open Access Infrastructure** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20415791)]
 - [2026] **Book review: Tourism, Global Crises and Justice: Tourism Transition to a More Just and Sustainable Future** *Journal of Tourism Futures* [[paper](https://doi.org/10.1108/jtf-06-2026-351)]
+- [2026] **Designing Munduruku Digital Library** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-20821-7_10)]
+- [2026] **New Technologies and International Security** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-23540-4_7)]
+- [2026] **Ecosystem approach to managing youth scientific creativity on digital platforms** *Vestnik of Astrakhan State Technical University. Series: Economics* [[paper](https://doi.org/10.24143/2073-5537-2026-1-26-36)]
+- [2026] **Building a Digital Media Platform for the European Public Sphere: Plans, Projects, Pitfalls** *M/C Journal* [[paper](https://doi.org/10.5204/mcj.3256)]
+- [2026] **A Study on the Risks and Market Access Regulations for AI- Driven Cross-Border Sharing of Financial Data under the Digital Trade Framework** *Scientific Journal of Technology* [[paper](https://doi.org/10.54691/h5exxe35)]
+- [2026] **IntelliDSA: An LLM-Enabled Interactive Learning System for Data Structures and Algorithms Education** *International Conference on Information and Education Technology (ICIET)* [[paper](https://doi.org/10.1109/iciet69664.2026.11561590)]
+- [2026] **Research on Multi-Chain Interoperability and Cross-Chain Mechanisms for Remote Sensing Satellite Data Sharing** *International Conference on Mobile Internet, Cloud Computing and Information Security (MICCIS)* [[paper](https://doi.org/10.23919/micciscps00015.2026.00031)]
+- [2026] **Doctoral Digital Sovereignty Governance Assessment** *Open Science Framework* [[paper](https://osf.io/wfkhe)]
+- [2026] **Digital Sovereignty and the Transformation of the Nation-State: The Rise of Tech Giants, Algorithmic Governance, and Global Power Dynamics** *Journal of Engineering and Philosophy* [[paper](https://doi.org/10.20897/isophos/18434)]
+- [2026] **Stone Chat Platform** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19025848)]
+- [2026] **Danantara and Indonesia’s Economic Sovereignty: Strengthening National Assets for Future Generations** *Open Science Framework* [[paper](https://osf.io/35vb2)]
+- [2026] **Differentiated Competition and Pricing Strategies in Film-and-Television Streaming under the Rise of Consumer Sovereignty** *Journal of innovation and development* [[paper](https://doi.org/10.54097/g2mc5n12)]
+- [2026] **From crowdsourcing to civic collaboration: legalnature, forms and features of public participation in the Russian Federation** *Law Enforcement Review* [[paper](https://doi.org/10.52468/2542-1514.2026.10(1).104-113)]
+- [2026] **LINK Urban Digital Twinning (LINKUDT): Advancing Climate Adaptation and Planning Acceleration through Interoperable Digital Twin Ecosystems** *EGU General Assembly Conference Abstracts* [[paper](https://doi.org/10.5194/egusphere-egu26-17814)]
+- [2026] **The Nile Basin Dilemma: Water Nationalism Versus Regional Integrations** *International Journal on Minority and Group Rights* [[paper](https://doi.org/10.1163/15718115-bja10269)]
+- [2026] **Removing barriers to science-informed decision-making through data science and human-centered design** *EGU General Assembly Conference Abstracts* [[paper](https://doi.org/10.5194/egusphere-egu26-17402)]
+- [2026] **“Soft” Law on Cybersecurity and Data Governance: Strengthening Asia’s Digital Economy** *Economics, Law, and Institutions in Asia Pacific* [[paper](https://doi.org/10.1007/978-981-95-6996-0_14)]
+- [2026] **Extensive Use of IT Equipment in Infrastructure Projects in Kingdom of Saudi Arabia** *Journal of Management & Social Science* [[paper](https://rjmssjournal.com/index.php/7/article/view/461)]
+- [2026] **AI and Governance: State—Citizen Dynamics in Latin America** *The International Journal of Technology, Knowledge, and Society* [[paper](https://doi.org/10.18848/1832-3669/cgp/a1024)]
+- [2026] **National Digital Infrastructure: Clustering Open-Source Solutions for Sovereign Monitoring of the Environment** *Remote Sensing* [[paper](https://doi.org/10.3390/rs18060847)]
+- [2026] **BioVault: A privacy-first data visitation platform for equitable global collaboration in biomedicine** *bioRxiv (Cold Spring Harbor Laboratory)* [[paper](https://doi.org/10.64898/2026.02.12.705603)]
+- [2026] **Pangeo: Openness for Sovereignty, Innovation, and Sustainable Communities** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18509218)]
+- [2026] **Geo-Civilization: The Rise of Human Collaboration Beyond Borders** *Open Science Framework* [[paper](https://osf.io/rs7by)]
+- [2026] **Quality, Compliance, and Ethical Responsibility** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-95-4632-9_13)]
+- [2026] **Digital Responsibility in Practice: How BARMER Anchors Ethics in Healthcare Innovation** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-032-14793-6_10)]
+- [2026] **"Cryptographic Assets" Value Closed Loop and Dynamic Equilibrium of Cross-Border Capital Flows** *Journal of Business and Marketing* [[paper](https://doi.org/10.62517/jbm.202609112)]
+- [2026] **Operative Creative Sovereignty and Creative Fuzziness in Human-AI Collaboration -A Study of Creative Ethics Drawing on My Own Practice and Retrospective Reflections** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7800279)]
+- [2026] **‘Democratizing AI in transportation through international Collaboration: A case study of Open-Source mobility platforms in the Global South** *Transportation Research Interdisciplinary Perspectives* [[paper](https://doi.org/10.1016/j.trip.2025.101801)]
+- [2026] **INNOVATIVE ECOSYSTEMS IN THE INNOVATIVE DEVELOPMENT SYSTEM OF THE EAEU COUNTRIES AS A FACTOR IN THEIR ACHIEVEMENT OF TECHNOLOGICAL SOVEREIGNTY** *EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA* [[paper](https://doi.org/10.36871/ek.up.p.r.2026.04.13.015)]
+- [2026] **Reconstructing Learning Sovereignty in the Post-Education Era through Knowledge Narrative Reconfiguration** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18351312)]
+- [2026] **Integrated Network for Commercial Spaceports: A Framework for Global Launch Accessibility and Multinational Collaboration** *AIAA SciTech Forum* [[paper](https://doi.org/10.2514/6.2026-0935)]
+- [2026] **Artificial Intelligence (AI) -Human Collaboration: Examining Potential Frameworks for Ethical Empowerment and Global Governance** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6255922)]
+- [2026] **Containerized AI deployment on mobile robots using the AgriGaia platform** *Gesellschaft für Informatik (GI)* [[paper](https://doi.org/10.18420/giljt2026_30)]
+- [2026] **Prospects for India-Serbia collaboration within the BRICS framework** *Srpska politička misao* [[paper](https://doi.org/10.5937/spm96-63104)]
+- [2026] **A Study on the Dynamic Mechanism and Synergistic Effects of Enterprise Participation in University-Industry Collaboration (UIC) Under Digital Transformation: Based on Symbiosis Theory** *Systemic Practice and Action Research* [[paper](https://doi.org/10.1007/s11213-025-09754-x)]
+- [2026] **A COMPREHENSIVE FRAMEWORK FOR EVALUATING DIGITAL ENERGY TRADING PLATFORMS IN STRATEGIC CORRIDORS: THE CASE OF THE RUSSIA-PERSIAN GULF ENERGY CORRIDOR** *EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA* [[paper](https://doi.org/10.36871/ek.up.p.r.2026.01.02.013)]
+- [2026] **The Value of Personal Data Ecosystems: a Flemish Media Sector Case Study** *Journal of international technology and information management* [[paper](https://doi.org/10.58729/1941-6679.1661)]
+- [2026] **Using Technology to Fight Impunity: An Examination of International Criminal Accountability over Time in Cases of Extradition** *International Journal of Linguistics Applied Psychology and Technology (IJLAPT)* [[paper](https://doi.org/10.69889/ijlapt.v3i1(jan).167)]
+- [2026] **Three Models of Cross-border Electronic Data Forensics in Network Fraud Cases and Their Reflections** *Criminal Justice Science & Governance* [[paper](https://doi.org/10.35534/cjsg.0701005)]
+- [2026] **Multi Cloud and Federated Data Management Frameworks** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5907562)]
+- [2026] **A Data Descriptor on the Political Economy of Local Vaccine Manufacturing in Africa: Case Studies from Senegal, South Africa, and Rwanda (2021–2026)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18364475)]
+- [2026] **THE “ASEAN INTERNATIONAL RELATIONS AND INTERNATIONAL STUDIES OPEN DATA NETWORK” INITIATIVE: LESSONS FROM THE MULTI-LEVEL MODEL OF EUROPEAN ACADEMIC DATA GOVERNANCE** *Tạp chí Giáo chức* [[paper](https://doi.org/10.67357/tcgc.2026.1922.v1)]
+- [2026] **Конкурс детских инженерных проектов как механизм формирования инженерного мышления в системе дополнительного образования** *Scholarly Notes of Transbaikal State University Series Pedagogical Sciences* [[paper](https://cyberleninka.ru/article/n/konkurs-detskih-inzhenernyh-proektov-kak-mehanizm-formirovaniya-inzhenernogo-myshleniya-v-sisteme-dopolnitelnogo-obrazovaniya)]
+- [2026] **Cyber Threat Intelligence as Socio-Technical Practice in Organizations : A Systematic Literature Review** *CEUR Workshop Proceedings* [[paper](https://ceur-ws.org/vol-4334/paper8.pdf)]
+- [2026] **China–Russia IT Investment Cooperation and Information Security Governance: Current State and Future Prospects** *Economy of Regions* [[paper](https://doi.org/10.17059/ekon.reg.2026-3-13)]
+- [2026] **Decoding open strategy : the role of artificial intelligence in open strategy processes of public companies** *Digital Library of the University of Innsbruck (University of Innsbruck)* [[paper](https://resolver.obvsg.at/urn:nbn:at:at-ubi:1-205000)]
+
+##### 2025
+
+- [2025] **Open Health Digital Research Platform: Federated Computing and Data Infrastructure for Multi-Partner Collaboration (Preprint)** [[paper](https://doi.org/10.2196/preprints.89685)]
+- [2025] **A Proposal for High-Level Architectural Model Capable of Expressing Various Data Collaboration Platform and Data Space Concepts** *IEEE International Conference on Big Data (BigData)* [[paper](https://arxiv.org/abs/2509.12210)]
+- [2025] **The Shanghai Cooperation Organization as a platform for Pakistan–Russia strategic cooperation: opportunities and constraints** *Liberal Arts and Social Sciences International Journal (LASSIJ)* [[paper](https://doi.org/10.47264/idea.lassij/9.1.11)]
+- [2025] **Artificial Intelligence (AI) Policies in Public Administration: The Case of Estonia** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-1484-6.ch009)]
+- [2025] **MARITIME LAW CLINIC: A CLINICAL EDUCATION MODEL FOR RESOLVING MARINE DISPUTES AND ILLEGAL FISHING CASES** *International Journal of Law and Constitution Study* [[paper](https://jurnal.asrypersadaquality.com/index.php/ijlacos/article/view/789)]
+- [2025] **Project Signal: A Framework for Cognitive Rights, Ethical Attribution, and the Routing of User-Generated Innovation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17850168)]
+- [2025] **Native-centric Art Fair in The Era of Block Chain Museum: A Religious and Bioethical Analysis** *The Sarawak Museum Journal* [[paper](https://doi.org/10.61507/smj22-2025-w2cc-03)]
+- [2025] **Towards a Human-Centric Physical Internet: The Next Digital Transition** *Journal of Robotics and Automation Research* [[paper](https://doi.org/10.33140/jrar.06.04.10)]
+- [2025] **From lab to leadership: bridging Europe's research-to-impact gap** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19497185)]
+- [2025] **The impact of quantum-safe cryptography on future cloud security architectures** *International Journal of Scientific Research and Engineering Trends* [[paper](https://doi.org/10.5281/zenodo.17777694)]
+- [2025] **Operationalizing AI for Cyber Threat Intelligence: Governance Insights from the DYNAMO Framework** *Proceedings of the International Conference on AI Research* [[paper](https://doi.org/10.34190/icair.5.1.4338)]
+- [2025] **LoE-QBridge v4.0: A Universal Framework for Global Quantum Collaboration** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17585209)]
+- [2025] **Sovereign Cognition for Enterprise AI: A Collaboration Framework Between Immortal Tek and Microsoft** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17602224)]
+- [2025] **Co-Design as Community Empowerment: The Thámien Ohlone AR Tour and Indigenous Collaboration in HCI** *Scholar Commons (Santa Clara University)* [[paper](https://scholarcommons.scu.edu/cseng/127)]
+- [2025] **Developing Transboundary Marine Spatial Planning: Opportunities and barriers for the Greater North Sea Basin Initiative** *Marine Policy* [[paper](https://doi.org/10.1016/j.marpol.2025.106954)]
+- [2025] **Beyond Open Access** *Weizenbaum Journal of the Digital Society* [[paper](https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/5_4_2)]
+- [2025] **Feminist Activist-creator Practices of Exposing** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003600688-8)]
+- [2025] **AI and International Volunteering: Redefining Global Engagement in the Digital Age** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-5022-6.ch001)]
+- [2025] **Equity and Belonging in Community Archiving** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003546122-18)]
+- [2025] **Cultural and creative industries in the fourth industrial revolution: heterodox economic perspectives on the EU’S triple transition** *Frontiers in Communication* [[paper](https://doi.org/10.3389/fcomm.2025.1712537)]
+- [2025] **Technology, institutions, and migration: A fusional governance framework for mitigating state fragility** *Technology in Society* [[paper](https://doi.org/10.1016/j.techsoc.2025.103175)]
+- [2025] **AI-SOC, Constellation, and MindMagix: A Unified Architecture for Sovereign Cyber Defense and Cognitive Learning** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17768485)]
+- [2025] **FedGraphCollab: A Secure Federated Knowledge Graph Framework for Privacy-Preserving Multi-Agent Collaboration** *Asian Conference on Intelligent Technologies (ACOIT)* [[paper](https://doi.org/10.1109/acoit66109.2025.11436527)]
+- [2025] **When David Surrenders the Sling: The Misalignment of Science and Strategy in Biotech-Pharma Partnerships** *Cureus* [[paper](https://doi.org/10.7759/cureus.95608)]
+- [2025] **Collaborative Governance Model in Strengthening the Competitiveness of Leading Commodities to Support Food Security and Independence** *Jurnal Ilmiah Multidisiplin Indonesia (JIM-ID)* [[paper](https://ejournal.seaninstitute.or.id/index.php/esaprom/article/view/7355)]
+- [2025] **Cultural Heritage and National Image: A Study on the Dragon Boat Festivals UNESCO Inscription in China and South** *Lecture Notes in Education Psychology and Public Media* [[paper](https://doi.org/10.54254/2753-7048/2025.ns28282)]
+- [2025] **Permissioned Blockchains for Inter-Governmental Data Sharing** *Scientific Journal of Artificial Intelligence and Blockchain Technologies* [[paper](https://doi.org/10.63345/sjaibt.v2.i4.106)]
+- [2025] **D3.2 Federated Data Exchange Infrastructure Architecture (v2)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18312677)]
+- [2025] **Building Trust and Sovereignty: A Holistic Framework for Data Governance in African Healthcare Systems** *Health Economics and Management Review* [[paper](https://doi.org/10.61093/hem.2025.3-05)]
+- [2025] **Interface ≠ Infrastructure | Why Semantic Sovereignty Cannot Be Achieved Through Nationalized Deployment of Foreign AI Models** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18412595)]
+- [2025] **Cross-border higher education cooperation under the dual context of artificial intelligence and geopolitics: opportunities, challenges, and pathways** *Frontiers in Education* [[paper](https://doi.org/10.3389/feduc.2025.1656518)]
+- [2025] **The Korkut Ata Turkic World Film Festival as Cultural Counter-Hegemony** *Akademisyen Kitabevi eBooks* [[paper](https://doi.org/10.37609/akya.3803.c21)]
+- [2025] **Native Spaces: A geography of sonic emplacement** *Cultural Geographies* [[paper](https://doi.org/10.1177/14744740251360359)]
+- [2025] **Germany: Procuring Smart City Solutions Through GovTech** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-96700-9_18)]
+- [2025] **The Revolutionary Impact of AI, Machine Learning, Web3.0, Blockchain, Metaverse and NFTs on Global Society in the Next Decade** *American Journal of Computer Science and Technology* [[paper](https://doi.org/10.11648/j.ajcst.20250803.11)]
+- [2025] **Spiritual and Moral Values in the Geopolitical Confrontation of the 21st Century: The Analytical Summary of the International Scientific Conference “XXII International Panarin Readings”** *Russian Journal of Philosophical Sciences* [[paper](https://doi.org/10.30727/0235-1188-2025-68-4-138-159)]
+- [2025] **Digital Inclusion VS Digital Sovereignty: RRI as a Platform for Integrating Ethics into Geopolitics** *YSU Journal of International Affairs* [[paper](https://doi.org/10.46991/jia.2025.1.1.100)]
+- [2025] **Research on the Integration Path of Civil Engineering and Foreign Language Education from the Perspective of Intercultural Communication: Bidirectional Drive Based on “Belt and Road” Engineering Practice and Interdisciplinary Talent Cultivation** *Advances in Social Science, Education and Humanities Research* [[paper](https://doi.org/10.2991/978-2-38476-440-2_27)]
+- [2025] **The Issue of Platformisation, Philanthropy and Sovereignty: Guarantee to Refugee Access to Higher Education** *International Journal of Instruction* [[paper](https://doi.org/10.29333/iji.2025.1836a)]
+- [2025] **AI-Enhanced Collaboration Architectures for Regulatory Compliance in Financial Advisory Services** *Journal of Computer Science and Technology Studies* [[paper](https://al-kindipublisher.com/index.php/jcsts/article/view/10064)]
+- [2025] **Research on Data Fusion-Driven Collaborative Logistics Development in the Bay Area: Study of Guangdong-Hong Kong-Macao Cross-Border** *Information Resources Management Journal* [[paper](https://doi.org/10.4018/irmj.383054)]
+- [2025] **An Institution and Digital Form of a Technology Broker as a Key Element of BRICS Technology Exchange** *Advances in Science, Technology & Innovation* [[paper](https://doi.org/10.1007/978-3-031-83331-1_34)]
+- [2025] **The Risk Regulation Path of AI Agents in Foreign-Related Legal Education** *Journal of Intelligence and Knowledge Engineering* [[paper](https://doi.org/10.62517/jike.202504215)]
+- [2025] **Learning from Industry data science platforms: A leapfrog opportunity for eResearch in Aotearoa** *Figshare* [[paper](https://figshare.com/articles/presentation/learning_from_industry_data_science_platforms_a_leapfrog_opportunity_for_eresearch_in_aotearoa/28536623)]
+- [2025] **Artificial Intelligence in Digital Silk Road: Driving Innovation and Economic Transformation** *Euroasia Journal of Social Sciences and Humanities* [[paper](https://www.euroasiajournal.com/index.php/eurssh/article/view/510)]
+- [2025] **INTEGRATING RESEARCH AND INNOVATION TO ENHANCE NIGERIA'S DEFENSE INDUSTRIAL SELF-RELIANCE** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18873025)]
+- [2025] **Digital Sovereignty for Collaborative AI Engineering: A Survey** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3647085)]
+- [2025] **Collapse Harmonics: Field Sovereignty and Symbolic Containment Archive** *Open Science Framework* [[paper](https://osf.io/az35w)]
+- [2025] **Beyond Big Tech : Alternative Digital Platforms for Collaborative and Participatory Art Historical Research** *DiVA (Digitala Vetenskapliga Arkivet)* [[paper](https://mau.diva-portal.org/smash/get/diva2:2023597/fulltext01)]
+- [2025] **Beyond Big Tech: Alternative Digital Platforms for Collaborative and Participatory Art Historical Research** *DSpace repository (University of Tartu)* [[paper](https://hdl.handle.net/10062/118294)]
+- [2025] **A Case Study in Lesotho: Virtual Collaboration and the African Diaspora in Health System Strengthening** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18362107)]
+- [2025] **Copernicus Data Space Ecosystem - Platform That Enables Federated Earth Observation Services and Applications** *EGU General Assembly Conference Abstracts* [[paper](https://doi.org/10.5194/egusphere-egu24-4942)]
+- [2025] **Разные пути к цифровому суверенитету: сравнительный анализ нормативно-правовой базы и стратегии ЕС и США / Д. А. Буконкин** *Digital Library of the Belarusian State University (Belarusian State University)* [[paper](https://elib.bsu.by/handle/123456789/338361)]
+- [2025] **Bridging the financing gap for Data Sharing Initiatives: how public-private oartnerships enable scalable and secure ecosystems** *TNO Repository* [[paper](https://resolver.tno.nl/uuid:966c2e86-2c30-4326-a75d-557a6ae56dfc)]
+- [2025] **Autonomous Agentic AI Systems for Pharmaceutical Drug Discovery: A Multi-Agent Framework for Molecular Design and Optimization** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5382801)]
+- [2025] **The Game between Efficiency and Power: Research on Privacy Risk and Compliance Path of AI Personalized Marketing** *E-Commerce Letters* [[paper](https://doi.org/10.12677/ecl.2025.1441182)]
+- [2025] **Minds for Sale: Neurocapitalism, Technofeudalism** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5206891)]
+- [2025] **Constitutional Requirements for AI Sacred Witness Authority: Federal Deployment Standards and Democratic Governance Framework** *Figshare* [[paper](https://figshare.com/articles/preprint/constitutional_requirements_for_ai_sacred_witness_authority_federal_deployment_standards_and_democratic_governance_framework/30845048)]
+- [2025] **A Strong Foreign Policy for Bangladesh** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5162020)]
+- [2025] **Внешнеполитические ориентиры в программных документах непарламентских партий России (2011–2021)** *Vestnik Tomskogo gosudarstvennogo universiteta* [[paper](https://cyberleninka.ru/article/n/vneshnepoliticheskie-orientiry-v-programmnyh-dokumentah-neparlamentskih-partiy-rossii-2011-2021)]
+
+##### 2024
+
+- [2024] **IT-Security Risk Based Approach for Secure Operation of Distributed Data Platforms in Supply Chains** *IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)* [[paper](https://doi.org/10.1109/ieem62345.2024.10857265)]
+- [2024] **US-China Technological Hegemony: Analyzing the Digital Colonialism in South Asia** *Social Sciences Spectrum* [[paper](https://doi.org/10.71085/sss.03.04.189)]
+- [2024] **Distinctively African: The Unique Appeal of the African Union to International Lawyers of African Origin** *International Organizations Law Review* [[paper](https://doi.org/10.1163/15723747-21030010)]
+- [2024] **The Digital Transformation of Diagnostic Imaging: A Narrative Review on Cloud-Based Platforms, Artificial Intelligence Integration, and Global Networks in Modern Teleradiology** *The Review of Diabetic Studies* [[paper](https://diabeticstudies.org/index.php/rds/article/view/1432)]
+- [2024] **The Role of Traditional Knowledge in Sustainable Development** *International Journal of Humanity and Social Sciences* [[paper](https://doi.org/10.47941/ijhss.2079)]
+- [2024] **Data sovereignty: The next frontier for internet policy?** *Policy & Internet* [[paper](https://doi.org/10.1002/poi3.386)]
+- [2024] **Influence of Digital Technologies on Diplomatic Practices within the Framework of Food Sovereignty and Continental Policy in Africa** *International Journal of Science and Research (IJSR)* [[paper](https://doi.org/10.21275/sr24218162702)]
+- [2024] **Sustainable Smart City Transformation** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003388814-5)]
 
 [⬆ Back to top](#paper-list)
 
@@ -382,7 +599,13 @@
 ##### 2026
 
 - [2026] **ECCSEL ERIC Value Proposition** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23257068)]
+- [2026] **The European Centre of Excellence on Workflow Orchestration, Regularisation, Knowledge Enablement, and Retrospection** *IEEE International Conference on eScience* [[paper](https://doi.org/10.1109/escience70237.2026.00097)]
 - [2026] **DIGITAL DOMINANCE: TECHNOLOGY, AI, CYBERSECURITY AND GEO-POLITICS IN THE NEW WORLD ORDER** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21497884)]
+
+##### 2025
+
+- [2025] **Cloud-First Supply Chains: The Impact of SAP S/4HANA Cloud on Logistics and Procurement** *Global Journal of Engineering and Technology Advances* [[paper](https://doi.org/10.30574/gjeta.2025.24.1.0221)]
+- [2025] **Negotiating the “Geo” of Cold War Geopolitics: Seismology as Diplomacy during the International Geophysical Year (1957–58)** *Global Perspectives* [[paper](https://doi.org/10.1525/gp.2025.140468)]
 
 [⬆ Back to top](#paper-list)
 
@@ -395,11 +618,17 @@
 - [2026] **Digital Sovereignty and Strategic Autonomy in the Age of AI** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-0898-0.ch005)]
 - [2026] **Building a Grey Literature Clearinghouse on Families in Canada: Early Insights into Relationship-Building and Metadata Crosswalks** *GreyNet International* [[paper](https://doi.org/10.26069/greynet-2026-000.946-gn)]
 - [2026] **RACER: Reinforced Agent Collaboration for Explainable Reasoning on Knowledge Graphs** [[paper](https://arxiv.org/abs/2608.29263)]
+- [2026] **Strategies for Global Implementation and the SDG 3 Roadmap for Multimodal Cancer Platforms** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-92-2357-2_15)]
 - [2026] **CausalSteward: An Agentic Divide-Conquer-Combine Copilot for Causal Discovery** [[paper](https://arxiv.org/abs/2607.01936)]
 - [2026] **Drivers of Vaccine Uptake for Aboriginal and Torres Strait Islander Children to Inform Tailored Strategies: A Qualitative Study Exploring Health Service Provider Perspective** *The Medical Journal of Australia* [[paper](https://doi.org/10.5694/mja2.70233)]
 - [2026] **PAPEL: A Collaborative System for Parental Guidance during Preschool Play-Based English Learning** [[paper](https://arxiv.org/abs/2606.11896)]
 - [2026] **Safeguarding Digital Classrooms: Cybersecurity Implications of AI-Driven Tools in Cambodian Education** *Journal of Education Innovation and Language Teaching (JEILT)* [[paper](https://doi.org/10.63381/jeilt.v2i1.86)]
 - [2026] **Building a trusted hub for grey literature on families in Canada** *GreyNet International* [[paper](https://doi.org/10.26069/greynet-2026-000.931-gn)]
+- [2026] **Cloud-Based EEG Analysis via the Raise Platform** *Proceedings - IEEE Symposium on Computer-Based Medical Systems* [[paper](https://doi.org/10.1109/cbms69103.2026.00128)]
+- [2026] **Federated Computing as Code (FCaC) Sovereignty-aware Systems by Design** *SSRN Electronic Journal* [[paper](https://arxiv.org/abs/2603.17331)]
+- [2026] **Enabling Data Sovereignty through Trusted Research Environments in European Data Spaces – EOSC-ENTRUST workshop** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18954795)]
+- [2026] **Privacy-Preserving Multi-Institution Learning for Regulated Medical Imaging and Digital Health Platforms** *Computer Fraud & Security* [[paper](https://doi.org/10.52710/cfs.957)]
+- [2026] **Growing an Open-Source Research Software Project: Challenges and Lessons Learned from Data Snack** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18922301)]
 - [2026] **Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems** [[paper](https://arxiv.org/abs/2602.05176)]
 - [2026] **Beyond Pixels: Visual Metaphor Transfer via Schema-Driven Agentic Reasoning** [[paper](https://arxiv.org/abs/2602.01335)] [[project](https://yuci-gpt.github.io/Beyond-Pixels/)]
 - [2026] **MoCo: A One-Stop Shop for Model Collaboration Research** [[paper](https://arxiv.org/abs/2601.21257)]
@@ -408,15 +637,44 @@
 
 - [2025] **DepthScape: Authoring 2.5D Designs via Depth Estimation, Semantic Understanding, and Geometry Extraction** [[paper](https://arxiv.org/abs/2512.02263)]
 - [2025] **A2VISR: An Active and Adaptive Ground-Aerial Localization System Using Visual Inertial and Single-Range Fusion** [[paper](https://arxiv.org/abs/2512.16367)]
+- [2025] **City operating systems** *Elsevier eBooks* [[paper](https://doi.org/10.1016/b978-0-443-23621-1.00010-2)]
+- [2025] **Sino-Russian Cybersecurity Cooperation in a Multipolar World Order** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003513872-12)]
+- [2025] **Shaping The Future Of Education With Artificial Intelligence: Scenarios And Strategic Priorities** *International Journal of Environmental Sciences* [[paper](https://doi.org/10.64252/8dkvws09)]
 - [2025] **A Scalable Multi-LLM Collaboration System with Retrieval-based Selection and Exploration-Exploitation-Driven Enhancement** [[paper](https://arxiv.org/abs/2507.14200)]
 - [2025] **Evolving Roles of LLMs in Scientific Innovation: Assistant, Collaborator, Scientist, and Evaluator** [[paper](https://arxiv.org/abs/2507.11810)]
+- [2025] **Interoperable FIWARE Architecture for Smart Building Management and Real-Time Data Processing** *International Conference on Control Systems and Computer Science* [[paper](https://doi.org/10.1109/cscs66924.2025.00048)]
 - [2025] **Position Paper: Towards Open Complex Human-AI Agents Collaboration Systems for Problem Solving and Knowledge Management** [[paper](https://arxiv.org/abs/2505.00018)]
 - [2025] **Never too Cocky to Cooperate: An FIM and RL-based USV-AUV Collaborative System for Underwater Tasks in Extreme Sea Conditions** [[paper](https://arxiv.org/abs/2504.14894)]
 - [2025] **PodAgent: A Comprehensive Framework for Podcast Generation** [[paper](https://arxiv.org/abs/2503.00455)]
+- [2025] **Nectar in NZ: Seven years on…** *Figshare* [[paper](https://figshare.com/articles/presentation/nectar_in_nz_seven_years_on_/28537532)]
+- [2025] **Balancing National Priorities: Ethiopia's Ankara Declaration and Its Implications for Diplomatic Success - A Commentary** *PanAfrican Journal of Governance and Development (PJGD)* [[paper](https://doi.org/10.46404/panjogov.v6i1.6194)]
+- [2025] **Extraterritorial Human Rights in the Digital Age: Platforms, States and Positive Duties** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5645912)]
+- [2025] **Revolutionizing construction small and medium-sized enterprises: leveraging platform and data cooperatives for digital empowerment** *Elsevier eBooks* [[paper](https://doi.org/10.1016/b978-0-443-29861-5.00002-0)]
+- [2025] **A Subterranean Carnival** *Digitala Vetenskapliga Arkivet (Royal College of Music in Stockholm)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:kmh:diva-6178)]
+
+##### 2024
+
+- [2024] **Analisis Jangka Panjang Fenomena Akuisisi Bytedance Terhadap Saham Terhadap Lanskap Industri Ekonomi Di Indonesia Dan Keamanan Negara** *Jurnal Manuhara: Pusat Penelitian Ilmu Manajemen dan Bisnis* [[paper](https://doi.org/10.61132/manuhara.v2i3.1022)]
 
 ##### 2023
 
 - [2023] **Joint Sensing and Task-Oriented Communications with Image and Wireless Data Modalities for Dynamic Spectrum Access** [[paper](https://arxiv.org/abs/2312.13931)]
+
+[⬆ Back to top](#paper-list)
+
+#### Development
+
+##### 2025
+
+- [2025] **A Radar Based on Scientific-Technical Observatories for the Cuban Software Industry** *Communications in Computer and Information Science* [[paper](https://doi.org/10.1007/978-3-031-91690-8_3)]
+
+[⬆ Back to top](#paper-list)
+
+#### Mechanism
+
+##### 2025
+
+- [2025] **Sovereignty and Settlement: Evaluating International Dispute Resolution Mechanisms in the Sabah Dispute** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5362409)]
 
 [⬆ Back to top](#paper-list)
 
@@ -426,7 +684,26 @@
 
 ##### 2026
 
+- [2026] **Pushing Back against a Gendered Working Environment** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003485810-45)]
 - [2026] **Behavioral Governance for Autonomous AI Agents: The AgentBound Framework** [[paper](https://arxiv.org/abs/2606.30970)]
+- [2026] **Diversity Ideologies and Employee Resource Groups: C-Suite Perspectives** *Journal of Business and Psychology* [[paper](https://doi.org/10.1007/s10869-026-10115-1)]
+- [2026] **Nurses’ Experiences, Employment Decisions and Support Needs in Nonpermanent Roles: A Scoping Review** *Journal of Nursing Management* [[paper](https://doi.org/10.1155/jonm/4509202)]
+- [2026] **Who I Am and Why I Took the Microsoft MS-700 Certification Exam** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18420606)]
+
+##### 2025
+
+- [2025] **Student Accounts of Workflow Enactment in an Information Technology Project Management Course in Botswana** *Figshare* [[paper](https://figshare.com/articles/dataset/_b_student_reflections_on_problem-based_learning_and_structured_workflows_in_an_it_project_management_course_in_botswana_b_/30818324)]
+- [2025] **Transforming casual relief teacher practice and identity through participation in high-quality professional development** *Figshare* [[paper](https://figshare.com/articles/thesis/transforming_casual_relief_teacher_practice_and_identity_through_participation_in_high-quality_professional_development/29033429)]
+- [2025] **Lecture des dynamiques influençant le bien-être des femmes marocaines travaillant dans l'industrie à travers une critique de la revue de littérature** *African Scientific Journal* [[paper](https://africanscientificjournal.com/index.php/africanscientificjournal/article/view/1178)]
+- [2025] **แนวทางการกำหนดกลยุทธ์สมรรถนะของช่างฝีมือแกะสลักในประเทศไทย** *Journal of Cultural Approach* [[paper](https://so02.tci-thaijo.org/index.php/cultural_approach/article/view/269711)]
+- [2025] **Improving Equity, Diversity, and Inclusion in LIS Education: Insights for Curriculum Development and Professional Preparation** *Evidence Based Library and Information Practice* [[paper](https://doi.org/10.18438/eblip30632)]
+- [2025] **Digital Resilience as an Inherent Capability in the Disruption Era: A Comprehensive Review** *An-Najah University Journal for Research - B (Humanities)* [[paper](https://doi.org/10.35552/0247.39.10.2451)]
+- [2025] **Investigating Gender Biases in High-level Recruitment: An NLP-driven Approach to Analyzing Job Postings** *Book Publisher International (a part of SCIENCEDOMAIN International)* [[paper](https://doi.org/10.9734/bpi/nabme/v1/3905)]
+- [2025] **Recommendations for the diagnosis and treatment of burns.** *Vilnius University Institutional Repository* [[paper](https://repository.vu.lt/vu:elabaetd238875671&preflang=en_us)]
+
+##### 2024
+
+- [2024] **Advice From the Field: Practical Skills, Challenges, and How to Support Early Career Ecologists** *Bulletin of the Ecological Society of America* [[paper](https://doi.org/10.1002/bes2.2127)]
 
 [⬆ Back to top](#paper-list)
 
@@ -434,6 +711,15 @@
 
 ##### 2026
 
+- [2026] **Secure Authorization for Enterprise Applications through AI-Driven Identity Intelligence and Cloud Access Management** *International Journal of Humanities and Information Technology* [[paper](https://ijhit.info/index.php/ijhit/article/view/544)]
+- [2026] **Long Covid‐related Cognitive Impairment in the UK: Patient Experiences and Treatment Expectations** *Alzheimer's & Dementia* [[paper](https://doi.org/10.1002/alz71968_006552)]
+- [2026] **ARTIFICIAL INTELLIGENCE VERSUS PRIVACY LAWS: THE VALUE OF PERSONAL DATA AND BIOMETRIC PRIVACY RISKS** *Cluj University Journal. Interdisciplinary: Social Sciences and Humanities* [[paper](https://doi.org/10.61846/cuji-ssh.2026.4.05)]
+- [2026] **BEYOND SKIN SYMPTOMS: A NARRATIVE REVIEW OF THE PHYSICAL PSYCHOLOGICAL AND SOCIAL BURDEN OF PSORIASIS** *International Journal of Versatile Research and Analysis* [[paper](https://doi.org/10.56975/ijvra.v4i12.713419)]
+- [2026] **Neuroinclusion in Engineering and Related Technical Workplaces: A Scoping Review of Barriers, Enablers and Organisational Practices** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/6v7kw)]
+- [2026] **Is it true that Generative AI is Shaping Employee Identity and Working Practices to Become More "Digital"?** *RISK: Jurnal Riset Bisnis dan Ekonomi* [[paper](https://doi.org/10.30737/risk.v7i2.8268)]
+- [2026] **DIGITAL WORK AS A HUMAN DEVELOPMENT CONTEXT: PSYCHOLOGICAL WELL-BEING, LIFELONG LEARNING, CULTURE AND EMERGING LESSONS FROM PLATFORM WORK** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurepps2b2p1c6)]
+- [2026] **Inclusion in a Virtual World** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003181743-1)]
+- [2026] **Promising Research in an Era of Technological and Societal Change** *Journal of Technology Management for Growing Economies* [[paper](https://doi.org/10.15415/jtmge/2026.171012)]
 - [2026] **Editorial: Rethinking the role of social media in learning** *Frontiers in Education* [[paper](https://doi.org/10.3389/feduc.2026.2015852)]
 - [2026] **Role of Leadership in Fostering Perceived Diversity and Inclusion Among University Staff: Evidence from Universities in North Central Nigeria** *Emirati Journal of Applied Psychology* [[paper](https://doi.org/10.54878/zcb3ss29)]
 - [2026] **From space to signal: How identity-driven workplaces are reshaping corporate real estate strategy** *Corporate real estate journal* [[paper](https://doi.org/10.69554/fjtk3261)]
@@ -445,9 +731,13 @@
 - [2026] **Human inclusion Credit** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22823182)]
 - [2026] **The Dynamics of Flexible Working and Work-Family Balance: Implications on the Wellbeing of Global Majority Women in the U.K. Health Sector.** *BCU Open Access Repository (Birmingham City University)* [[paper](https://www.open-access.bcu.ac.uk/17253/1/Mutiat%20Ayodele%20Owolewa%20PhD%20Thesis_Final%20Version_Final%20Award%20September%202026.pdf)]
 - [2026] **Operational and organizational training for managing work stress among police investigation officers: a global perspective** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.1919749)]
+- [2026] **A Security-Oriented Framework for Explaining Contemporary Fraud** *Safety and Security Advances* [[paper](https://doi.org/10.61093/ssa.2(3).65-83.2026)]
+- [2026] **The Master in Bondage: Factory Workers in China, 1949–2019** *Labor Studies in Working-Class History of the Americas* [[paper](https://doi.org/10.1215/15476715-12477645)]
+- [2026] **Language Management and Globalisation** *De Gruyter eBooks* [[paper](https://doi.org/10.1515/9783112219942-035)]
 - [2026] **Organizational Socialization of Employees Representing Sexual Minorities in Pakistan** *Pakistan Journal of Positive Psychology* [[paper](https://doi.org/10.67785/pjpp.1.177)]
 - [2026] **Editorial: Pathways to mental health resilience in emergency personnel: protective strategies and occupational challenges** *Frontiers in Psychiatry* [[paper](https://doi.org/10.3389/fpsyt.2026.1967089)]
 - [2026] **The Role of Artificial Intelligence in Building Resilient and Sustainable Supply Chains: A Multiple-Case Study with an Extension to Pakistan Textile and Manufacturing Sector** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i8.147)]
+- [2026] **It’s a Balancing Act. Navigating Care, Career and Curriculum: Lived Experiences of Mature Black Women on Degree Apprenticeships** *Palgrave Studies in Race, Inequality and Social Justice in Education* [[paper](https://doi.org/10.1007/978-3-032-24946-3_8)]
 - [2026] **Navigating neurodiversity: managerial narratives on inclusive leadership in technology-driven workplaces** *Journal of Organizational Effectiveness People and Performance* [[paper](https://doi.org/10.1108/joepp-08-2025-0688)]
 - [2026] **Governing Enterprise AI: A Three-Layer Defense-in-Depth Model** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21347812)]
 - [2026] **Deep Learning-Based Face Authentication For Secure Attendance Applications** *International journal of engineering science and advanced technology.* [[paper](https://doi.org/10.64771/ijesat.2026.v26.i7.3681)]
@@ -464,12 +754,89 @@
 - [2026] **From Gender as Attribute to Gender as Generative Resonance: Toward a UPCT-Based Theory of Participation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20989951)]
 - [2026] **Cultural Diversity and Social Inclusion: Challenges and Opportunities** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21623435)]
 - [2026] **Guest editorial: STARA (smart technology, AI, robotics and algorithms): implications for career research** *Career Development International* [[paper](https://doi.org/10.1108/cdi-06-2026-665)]
+- [2026] **From Novice to Authority: Leadership, Collaboration, and Impact in Entomology** *American Entomologist* [[paper](https://doi.org/10.1093/ae/tmag038)]
 - [2026] **Editorial: World mental health day: mental health in the workplace** *Frontiers in Public Health* [[paper](https://doi.org/10.3389/fpubh.2026.1844073)]
 - [2026] **Työpaikkaviestinnän neuvotteluja: Nuorten korkeasti koulutettujen maahanmuuttajien kokemuksia kohteliaisuudesta, osallisuudesta ja kuulumisen tunteesta Suomessa** *Työväentutkimus Vuosikirja* [[paper](https://hdl.handle.net/10138/634084)]
 - [2026] **Editorial: The new organizational landscape: technology, leadership, and the human experience at work** *Organization Management Journal* [[paper](https://doi.org/10.1108/omj-05-2026-982)]
 - [2026] **Guest editorial: AI for a better future – advances, challenges and future research directions** *Internet Research* [[paper](https://doi.org/10.1108/intr-06-2026-034)]
 - [2026] **Invisible Barriers and Gendered Resistance in Nursing Leadership: A Phenomenological Study** *Advances in Nursing Science* [[paper](https://doi.org/10.1097/ans.0000000000000660)]
 - [2026] **From NASA to Novels: What Can Adler Teach Physicians?** *Plastic & Reconstructive Surgery* [[paper](https://doi.org/10.1097/prs.0000000000012554)]
+- [2026] **Silent or Silenced? A Systematic Review of Deaf and HoH Workers in IO Psychology Research** *Digital Commons-DePaul  (DePaul University)* [[paper](https://via.library.depaul.edu/theses-dissertations/107)]
+- [2026] **IoT-Based Smart Circuit Breaker Control System for Lineman Safety Using MQTT Protocol** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.81263)]
+- [2026] **The Price of Performance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20064821)]
+- [2026] **Exploring sociocultural and engagement strategies to enhance knowledge-sharing in the evolving workplace** *iDEA - Drexel University Institutional Repository* [[paper](https://doi.org/10.17918/00011304)]
+- [2026] **The Sociology of Remote Work and Organisational Culture: How the Shift to Hybrid and Remote Work Reshapes Workplace Norms, Power Dynamics, and Social Cohesion** *African Journal of Economics and Sustainable Development* [[paper](https://doi.org/10.52589/ajesd-1lvngbsu)]
+- [2026] **BEYOND THE BINARY: ANALYZING INTERSECTIONAL BARRIERS TO JUSTICE AND THE IMPLEMENTATION CRISIS OF ANTI-HARASSMENT LAWS FOR MARGINALIZED IDENTITIES IN INDIA** *LawFoyer International Journal of Doctrinal Legal Research* [[paper](https://doi.org/10.70183/lijdlr.2026.v04.39)]
+- [2026] **Redefining Workspaces: A Conceptual Analysis of Hybrid Work Structures and the Decentering of the Traditional Office in HR Management** *International journal of research and scientific innovation* [[paper](https://doi.org/10.51244/ijrsi.2026.1303000072)]
+- [2026] **The Role of social work in vocational rehabilitation for people with mental health disorders in India** *International Journal of Interdisciplinary and Multidisciplinary Research* [[paper](https://doi.org/10.54121/2021111502)]
+- [2026] **Bridge Over Troubled Water: Working Realities on Carework Platforms in Geneva** *Zurich Open Repository and Archive (University of Zurich)* [[paper](https://www.zora.uzh.ch/handle/20.500.14742/246218)]
+- [2026] **WORKFORCE WELL-BEING AND PROFESSIONAL BURNOUT AMONG PHARMACISTS: EMERGING CHALLENGES IN HEALTHCARE SYSTEMS** *Cluj University Journal. Interdisciplinary: Social Sciences and Humanities* [[paper](https://doi.org/10.61846/cuji-ssh.2025.3-4.12)]
+- [2026] **SMART ID CARD SYSTEM (LOCATION-BASED ACCESS CONTROL)** *INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS* [[paper](https://doi.org/10.56975/ijcrt.v14i6.309035)]
+- [2026] **Design of Access Control System using Biometric Technology in Hazardous Areas of Oil and Gas Companies** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18443403)]
+- [2026] **Access Controls for IIOT Work Systems – Biometric Mechanisms** *Tuwhera (Auckland University of Technology)* [[paper](https://hdl.handle.net/10292/22383)]
+- [2026] **Exploitation Under Contract: Workplace Pressure on Migrant Workers with Conditional Visas in the Swedish Food & Beverage Industry (Fast-Food Segment). A Sequential Explanatory Mixed-Methods Study.** *DiVA (Stockholm University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-257524)]
+- [2026] **The Bleeding Edge of Misogyny: How Gender-Based Harassment and Infrastructural Neglect Shape Menstrual Distress** *The Research Repository @ WVU (West Virginia University)* [[paper](https://doi.org/10.33915/etd.13220)]
+- [2026] **Identifying Factors Facilitating Employment Readiness in Individuals With Physical Disabilities** *KMAN Counseling and Psychology Nexus* [[paper](https://doi.org/10.61838/kman.rc.psynexus.5448)]
+- [2026] **Information Security in Swedish Municipal Social Services : A Qualitative Study of Social Workers' Everyday Experiences** *University Library of Skövde (University of Skövde)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:his:diva-26539)]
+- [2026] **The Third Place in Iran’s Urban Landscape: Theory, Practice, and Contemporary Perspectives; Case Study of the Urban Landscape of Hamedan** *The Journal of Landscape Architecture and Garden Design* [[paper](https://doi.org/10.61838/lagdj.14)]
+- [2026] **Multi-Track Mediation: Transforming Complex Conflicts in Business, Personal and Community Life** [[paper](https://doi.org/10.66404/pub.s01.v18.en)]
+- [2026] **AITSL Reasons Intending to Leave Data** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.31345132)]
+
+##### 2025
+
+- [2025] **The Four Layers of Diversity: A multidimensional approach to inclusive culture in the workplace** *Educa Časopis za obrazovanje nauku i kulturu* [[paper](https://doi.org/10.57136/2303-7342.2025.18.18.129)]
+- [2025] **The Intersection of Identity and Personal Finance** *ThinkTech (Texas Tech University)* [[paper](https://ttu-ir.tdl.org/items/4c4c8e59-abc2-454f-afa1-e7985802e02d/request-a-copy?bitstream=b02d5559-d033-4423-8f8e-7c50586d085b)]
+- [2025] **THE EVOLUTION OF ORGANIZATIONAL CULTURE IN THE POST-DIGITAL ERA: BETWEEN COLLECTIVE IDENTITY AND ALGORITHMIC MANAGEMENT** *Cluj University Journal. Interdisciplinary: Social Sciences and Humanities* [[paper](https://doi.org/10.61846/cuji-ssh.2025.3-4.10)]
+- [2025] **Doing Gender in Dispute Resolution: A Mediation Perspective** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17971717)]
+- [2025] **Social work: leading by inclusion, not authority** *The British Journal of Social Work* [[paper](https://doi.org/10.1093/bjsw/bcaf199)]
+- [2025] **Academic talent mobility in the building of an international education hub: A case study of retention and attrition in the digital transformation of a Hong Kong university** *Education and Lifelong Development Research* [[paper](https://doi.org/10.46690/elder.2025.04.04)]
+- [2025] **Insights on suicide postvention for healthcare institutions in the Philippines: a health systems framework approach** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1735407)]
+- [2025] **Editorial: Building equity through smarter, more resilient cities of the future. Celebrating International Women's Day** *Frontiers in Sustainable Cities* [[paper](https://doi.org/10.3389/frsc.2025.1699681)]
+- [2025] **Bringing purpose back to the office: Applying product, learning and branding mindsets to enhance workplace experience** *Corporate Real Estate Journal* [[paper](https://doi.org/10.69554/qtjs6841)]
+- [2025] **Job demands, resources, coping strategies and Impression Management for autistic workers: A qualitative study of occupational burnout** *White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)* [[paper](https://etheses.whiterose.ac.uk/id/eprint/37739/1/ldb%20thesis%20-%20minor%20corrections%20complete1.pdf)]
+- [2025] **Engaging in movement at work: Exploring engagement and physical activity.** *ThinkIR: The University of Louisville's Institutional Repository (University of Louisville)* [[paper](https://doi.org/10.18297/etd/4636)]
+- [2025] **Rethinking assumptions: navigating gender equality in the seafood sector** *Frontiers in Ocean Sustainability* [[paper](https://doi.org/10.3389/focsu.2025.1668370)]
+- [2025] **Human Resource Management and Competency Issues in Bali's Rural-Urban Migration** *Proceeding of International Conference on Economics, Technology, Management, Accounting, Education, and Social Science (ICETEA)* [[paper](https://conference.unita.ac.id/index.php/icetea/article/view/429)]
+- [2025] **The Effects of Digitalization Features on Work Performance** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-032-00450-5_50)]
+- [2025] **Disability Inclusive Disaster Risk Reduction and Management: Assessing Vulnerabilities and Local Responses in Maasin City, Philippines** *Asean Social Work Journal* [[paper](https://doi.org/10.58671/aswj.v13i1.117)]
+- [2025] **Deep Learning-Based Face and Helmet Detection System for Workplace Safety and Attendance Tracking** *IJARCCE* [[paper](https://doi.org/10.17148/ijarcce.2025.14487)]
+- [2025] **A multi methods study to explore the impact of the COVID-19 pandemic on the psychological well-being of cancer nurses across Cheshire and Mersey** *BMC Nursing* [[paper](https://doi.org/10.1186/s12912-025-03139-0)]
+- [2025] **AI-BASED SMART DOOR FOR ENHANCED SECURITY AND ACCESS MANAGEMENT** *International Journal of Engineering Research and Science & Technology* [[paper](https://ijerst.org/index.php/ijerst/article/view/736)]
+- [2025] **Problematization of Gender Identity in the Social Interactions of Transgender Individuals in Tehran** *Social Problems of Iran* [[paper](https://doi.org/10.61882/jspi.16.2.267)]
+- [2025] **Innovation Model in Industrial Safety for Cutting Machines applying an Intelligent Protection System Based on Arduino** *International Conference on Industrial Engineering and Operations Management (IEOM)* [[paper](https://doi.org/10.46254/af6.20250130)]
+- [2025] **Conversations with Unionized Female Textile Workers in Türkiye: Lingering Struggles with Gender Norms, Wage Disparities and Discrimination** *Çalışma ve Toplum* [[paper](https://doi.org/10.54752/ct.1604400)]
+- [2025] **Metaverse work culture: the emergence of virtual-first companies and HR’s role** *Strategic HR Review* [[paper](https://doi.org/10.1108/shr-03-2025-0029)]
+- [2025] **Designing the hybrid financial workplace: Leadership strategies for engagement and retention in the post-pandemic era** *Corporate Real Estate Journal* [[paper](https://doi.org/10.69554/lgjd8005)]
+- [2025] **Employing A Neurodiverse Workforce: Considerations for Human Resource Management** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/979-8-88730-816-620251010)]
+- [2025] **Adding value to the corporate office: A case study assessing value contributions of an office space transformation to activity-based working** *Corporate Real Estate Journal* [[paper](https://doi.org/10.69554/fafx7121)]
+- [2025] **AI-Driven Secure Real-Time Facial Recognition Attendance System with Anti-Spoofing Measures** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem41993)]
+- [2025] **Editorial: Green lifestyle transformation in the digital era** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1576604)]
+- [2025] **Editorial: Virtual reality in industry: spotlight on women** *Frontiers in Virtual Reality* [[paper](https://doi.org/10.3389/frvir.2025.1532834)]
+- [2025] **Model of Digital Workplace for Educational Collaboration Management in Thai Higher Education Institutes** *Journal of Organizational Innovation and Culture* [[paper](https://so15.tci-thaijo.org/index.php/joic/article/view/1030)]
+- [2025] **Google Tools at the Disposal of Librarians and skills for the Enhancement of Library Services: A Conceptual Review** *International Journal of Library and Information Science Studies* [[paper](https://doi.org/10.37745/ijliss.15/vol11n15571)]
+- [2025] **Workers Experiences of Psychosocial Safety through a Systems Thinking and Self-Determination Theory Lens** *ResearchOnline@ND (The University of Notre Dame)* [[paper](https://researchonline.nd.edu.au/theses/491)]
+- [2025] **ADVANCEing FieldSafety: A new course and toolkit for diverse and inclusive geoscience teams** *EGU General Assembly Conference Abstracts* [[paper](https://doi.org/10.5194/egusphere-egu24-17802)]
+- [2025] **Store Healthfulness: assessing the perceptions of the shoppers in the retailing environment** *AIR - University of Parma* [[paper](https://hdl.handle.net/11381/3044735)]
+
+##### 2024
+
+- [2024] **It’s not what we would class as the front of our priority’ : a qualitative, intersectional perspective on LGBTQ+ disadvantage within health and social care service pathways in North East England** *Newcastle University research repository* [[paper](https://figshare.com/articles/thesis/it_s_not_what_we_would_class_as_the_front_of_our_priority_a_qualitative_intersectional_perspective_on_lgbtq_disadvantage_within_health_and_social_care_service_pathways_in_north_east_england/34687455)]
+- [2024] **Qualitative study exploring perceptions and experiences of Pharmacy technicians’ professional identity in NHS Scotland** *International Journal of Pharmacy Practice* [[paper](https://doi.org/10.1093/ijpp/riae058.074)]
+- [2024] **Challenges and Risk Factors Associated with Type 1 Diabetes at Work** *Routledge eBooks* [[paper](https://doi.org/10.1201/9781003567660-61)]
+- [2024] **The enduring impact of COVID-19 national lockdowns on adverse birth and pregnancy outcomes, and associated inequalities: a qualitative study in England** *Journal of Epidemiology & Community Health* [[paper](https://doi.org/10.1136/jech-2024-ssmabstracts.94)]
+- [2024] **Cybersecurity Strategic Plan Part 2** *International Journal of Latest Technology in Engineering Management & Applied Science* [[paper](https://dx.doi.org/10.51583/ijltemas.2024.130724)]
+- [2024] **Managing Boundaries in the New World of Work** *Academy of Management Proceedings* [[paper](https://dx.doi.org/10.5465/amproc.2024.14061symposium)]
+- [2024] **Navigating HR and DEI Frontiers: Challenges, Transformative Strategies, and Cultural Dynamics** *Academy of Management Proceedings* [[paper](https://dx.doi.org/10.5465/amproc.2024.17539symposium)]
+- [2024] **Relationship between Workplace Diversity and Employee Productivity in Brazil** *European journal of human resource* [[paper](https://ajpojournals.org/journals/ejh/article/view/2093)]
+- [2024] **A duoethnography: female academics’ experiences of gendered health issues at the intersection of middlescence, ethnic origin, social and professional status in the neoliberal academy** *Journal of Organizational Ethnography* [[paper](https://doi.org/10.1108/joe-02-2024-0007)]
+- [2024] **Turning the tide—Recommendations to increase cervical cancer screening among women who are underscreened** *International Journal of Gynecology & Obstetrics* [[paper](https://doi.org/10.1002/ijgo.15600)]
+- [2024] **Editorial: Multidisciplinary approach in health: new strategies from the perspective of education, management, culture and gender** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2024.1418051)]
+- [2024] **Complex legal and political use of right of domicile in the late Habsburg Monarchy** [[paper](https://doi.org/10.35469/978-961-7195-46-0_01)]
+- [2024] **Quality education for all: a case study of success for a neurodivergent learner** *Frontiers in Sustainability* [[paper](https://doi.org/10.3389/frsus.2024.1399361)]
+- [2024] **The Road Less Travelled: Sabbaticals as Pathways for Engagement and Impact** *Journal of Management Studies* [[paper](https://doi.org/10.1111/joms.13110)]
+- [2024] **The impact of cultural diversity and intercultural competence on conflict management styles in Egypt** *Journal of Conflict Management* [[paper](https://doi.org/10.47604/jcm.2384)]
+- [2024] **Workplace Diversity and Employee Performance of Private Universities in Nairobi City County, Kenya** *Kenyatta University Institutional Repository (Kenyatta University)* [[paper](https://ir-library.ku.ac.ke/handle/123456789/31801)]
+- [2024] **ABSTRACTS FOR SYMPOSIA** *Indian Journal of Psychiatry* [[paper](https://doi.org/10.4103/0019-5545.394302)]
 
 [⬆ Back to top](#paper-list)
 
@@ -478,6 +845,29 @@
 ##### 2026
 
 - [2026] **Understanding Workplace Needs and Constraints of Professionals with Chronic Illness** *International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)* [[paper](https://doi.org/10.1145/3797867.3841209)]
+- [2026] **Manifest Functions, Latent Functions and Dysfunctions: A Durkheimian–Mertonian Analysis of the Enterprises of a Seventh-day Adventist University and Its Host Community in Southwest Nigeria** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://ijois.com/ijoisjournal/view/246/manifest-functions-latent-functions-and-dysfunctions-a-durkheimian-mertonian-analysis-of-the-enterprises-of-a-seventh-day-adventist-university-and-its-host-community-in-southwest-nigeria)]
+
+##### 2025
+
+- [2025] **สิทธิมนุษยชนระดับสากล: บริบทด้านกฎหมายของไทยในประเด็นคู่ชีวิต** *Journal of MCU Buddhapanya Review* [[paper](https://so03.tci-thaijo.org/index.php/jmbr/article/view/272763)]
+
+##### 2024
+
+- [2024] **Augmented Humanity: Cutting-Edge Technologies for Enhanced Abilities** [[paper](https://doi.org/10.62311/nesx/802812)]
+- [2024] **Fostering Women's Empowerment in Europe** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003488248-7)]
+
+[⬆ Back to top](#paper-list)
+
+#### Survey
+
+##### 2026
+
+- [2026] **Whistleblower Reporting Software** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25192847)]
+- [2026] **Discomfort in silence: Investigating workplace discrimination in relation to employee disclosure of menopausal health issues** *STARS (University of Central Florida)* [[paper](https://stars.library.ucf.edu/hut2024/652)]
+
+##### 2024
+
+- [2024] **A Mid-Range Review of (Dis)Ableism at Work** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003350781-3)]
 
 [⬆ Back to top](#paper-list)
 
@@ -488,15 +878,69 @@
 - [2026] **Autistic Adults’ Experiences of Navigating Disclosure, Camouflaging, and Workplace Inclusion in Indonesia** *Neurodiversity* [[paper](https://doi.org/10.1177/27546330261490696)]
 - [2026] **64 A paradox of supply and demand: unemployed doctors amid NHS waiting lists** [[paper](https://doi.org/10.1136/bmjoq-2026-qsho.64)]
 - [2026] **When Access Extracts: Household Experiences with Predatory Financial Services, Workplace Benefits, and Identity-Based Discrimination** *Journal of Poverty* [[paper](https://doi.org/10.1080/10875549.2026.2671663)]
+- [2026] **Generational Influence, Intergenerational Equity, and Modern Transformational Leadership: Designing Inclusive Knowledge Systems in Industrial Workplaces** *Diversity and Inclusion Research* [[paper](https://doi.org/10.1007/978-3-032-12536-1_8)]
+
+##### 2025
+
+- [2025] **Male-Dominated vs Gender-Inclusive Workplaces: A Systematic Review** *Proceeding of International Conference on Economics, Technology, Management, Accounting, Education, and Social Science (ICETEA)* [[paper](https://conference.unita.ac.id/index.php/icetea/article/view/397)]
+- [2025] **Design and Experimental Evaluation of an RFID-Enabled Intelligent Tool Storage System for Workshop Tool Management** *Advances in Nonlinear Variational Inequalities* [[paper](https://doi.org/10.52710/anvi.v28.7371)]
+
+##### 2024
+
+- [2024] **MANAGING IDENTITY AND ACCESS MANAGEMENT IN A DYNAMIC-ROLE BASED WORKFORCE** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets50209)]
+
+[⬆ Back to top](#paper-list)
+
+#### Evaluation
+
+##### 2026
+
+- [2026] **People are still calling it menopause—I’m not menopausal: Women in New Brunswick’s experiences and understandings of reproductive ageing** *UVic’s Research and Learning Repository (University of Victoria)* [[paper](https://hdl.handle.net/1828/24052)]
+
+[⬆ Back to top](#paper-list)
+
+#### Mechanism
+
+##### 2025
+
+- [2025] **Striving for the Ideal: Narrative Positioning Analysis of Work Ability Support Experiences of Employees with Disabilities in Non-standard Employment** *INQUIRY: The Journal of Health Care Organization, Provision, and Financing* [[paper](https://doi.org/10.1177/00469580251376226)]
 
 [⬆ Back to top](#paper-list)
 
 ### Interoperability & Standards
 
+#### Method
+
+##### 2026
+
+- [2026] **Building a Technology-Ready Rehabilitation Workforce in the United Kingdom: Cross-Sectional Survey of Technology Use, Education, and Training Priorities** *JMIR Rehabilitation and Assistive Technologies* [[paper](https://doi.org/10.2196/95922)]
+- [2026] **Sistema de apoio à decisão com inteligência artificial na atenção primária à saúde: percepção de enfermeiros** *Online Brazilian Journal of Nursing* [[paper](https://doi.org/10.17665/1676-4285.20267036)]
+- [2026] **TECHNICAL AND ORGANISATIONAL SUCCESS FACTORS IN CAD/PLM ENVIRONMENTS: ENGINEERING DATA MIGRATION AND WORKFLOW HARMONISATION** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2026.1939)]
+- [2026] **Introduction: quantum AI and ambient computing in industrial environments** [[paper](https://doi.org/10.1049/pbme031e_ch3)]
+- [2026] **Digital health technology in oncology: results from a survey by the ESMO Young Oncologists Committee and medical student alumni** *ESMO Real World Data and Digital Oncology* [[paper](https://doi.org/10.1016/j.esmorw.2026.100697)]
+
+##### 2025
+
+- [2025] **A qualitative study exploring physician perspectives on a cardiac-based seizure prediction digital service for epilepsy management** *Epilepsy & Behavior* [[paper](https://doi.org/10.1016/j.yebeh.2025.110689)]
+- [2025] **The application of radio-frequency identification (RFID) technology in the petroleum engineering industry: Mixed review** *Petroleum Research* [[paper](https://doi.org/10.1016/j.ptlrs.2025.05.001)]
+- [2025] **Lifecycle Governance and Safe Integration of Connected Medical Devices in Hospitals: A Narrative Review** *International Journal of Scientific Research and Innovative Studies* [[paper](https://doi.org/10.63883/ijsrisjournal.v4i2.1646)]
+
+[⬆ Back to top](#paper-list)
+
 #### Theory
 
 ##### 2026
 
+- [2026] **INTEGRATING 5S AND E-KANBAN FOR HOSPITAL PHARMACY INVENTORY AND INTEROPERABILITY READINESS** *World Journal of Advanced Research and Reviews* [[paper](https://doi.org/10.30574/wjarr.2026.32.3.3081)]
+- [2026] **Proactive Digital Surveillance of Occupational Health Hazards and Employer Compliance, Clinical Governance of Occupational Physicians, and the Role of Mass Media** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35438359)]
+- [2026] **Digital Health Transformation for Maritime and Offshore Workers: A Conceptual Framework for Cardiovascular Risk Monitoring and Prevention** *European Heart Journal Supplements* [[paper](https://doi.org/10.1093/eurheartjsupp/suag128.009)]
+- [2026] **Exploring the Psychological and Societal Impacts of Cyberbullying: A Multidimensional Analysis** *Vidhyayana* [[paper](https://doi.org/10.58213/jgq7cg87)]
+- [2026] **Beyond Symbolic Partnerships: A Quality 5.0–Grounded Smart Education (Q5-GSE) Architecture for Research–Industry Linkage, Work-Integrated Learning Quality, and Graduate Employability** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25097137)]
+- [2026] **Health Information Governance in the European Health Data Space: Structuring Dispersed Knowledge in Complex Institutional Environments** *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)* [[paper](https://hdl.handle.net/10216/178974)]
+- [2026] **Challenges in the adoption of building information modeling by construction professionals over 50 years of age: A socio-technical and pedagogical review** *Revista de Ciencia y Tecnología* [[paper](https://doi.org/10.36995/j.recyt.2026.46.006)]
+- [2026] **Robotics And Site Automation** *International Research Journal on Advanced Engineering Hub (IRJAEH)* [[paper](https://doi.org/10.47392/irjaeh.2026.0746)]
+- [2026] **Practical and Synergistic Applications of Building Information Modeling, Artificial Intelligence, and Advanced Materials for Sustainable Building Construction** *Applied Sciences* [[paper](https://doi.org/10.3390/app162311777)]
+- [2026] **AI Supplier Concentration and Corporate Dependency: The Future of Work and Domestic Value Capture in Egypt** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24120094)]
 - [2026] **Strategies for Developing Civil Servant Competencies through a Collaborative Ecosystem** *Jurnal Administrasi dan Kebijakan Publik* [[paper](https://doi.org/10.25077/jakp.11.2.224-242.2026)]
 - [2026] **Case Study Analysis of Intelligent Lighting Systems in Contemporary Interior Spaces: A Review of Adaptive Technologies, Human-Centric Design, and Sustainable Applications** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23554708)]
 - [2026] **Reimagining Museum Storage: A Robotic Proof of Concept for Automated Handling and Digitisation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23527252)]
@@ -510,6 +954,9 @@
 - [2026] **AI-Mediated Continuous Assessment Infrastructure (AIM-CAI): Connecting Learning Evidence Across Contexts and Time** *Information* [[paper](https://doi.org/10.3390/info17080806)]
 - [2026] **Training as a Strategic Lever for Blockchain Process Integration in Moroccan Organizations: An Educational Science Perspective** *African Scientific Journal* [[paper](https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/view/2068)]
 - [2026] **Artificial Intelligence and Workforce Analytics Transforming Strategic Human Resource Management Through Data-Driven Decision-Making** *Journal of Intelligent Decision Making and Information Science* [[paper](https://doi.org/10.59543/jidmis.v3.2133)]
+- [2026] **Institutionalizing LLM-Assisted Decision Support for Malaria Risk-Focused ITN Reprioritization in Nigeria: Digital Competency, Workplace Resource Profiles, Experiences, and Pathways to Routine Integration** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7318661)]
+- [2026] **Next-Generation Pervasive Wearable Communication: Models, Protocols, and Emerging Trends** *International Conference on Smart Technologies for Sustainable Development Goals (ICSTSDG)* [[paper](https://doi.org/10.1109/icstsdg69220.2026.11708416)]
+- [2026] **Integrate Cloud Computing with AI Models: Create Scalable Real-Time Data Analytics Systems to Enhance Intelligent Decision-Making** [[paper](https://doi.org/10.1109/icccai69309.2026.11759040)]
 - [2026] **The adoption of AI technologies and data to support workplace learning in the corporate sector: A scoping review** *Review of Education* [[paper](https://doi.org/10.1002/rev3.70198)]
 - [2026] **The Qualification Portability in Vocational Education: Evidence from Uzbekistan's International Mobility Reforms** *Academia Open* [[paper](https://doi.org/10.21070/acopen.11.2026.14884)]
 - [2026] **Toward a Tri-Axial Perspective on Smart Space-Based Immersive Metaverse Systems: Technological Layers, Spatial Linkage, and Application Domains** *Metaverse* [[paper](https://doi.org/10.54517/m260021)]
@@ -520,10 +967,48 @@
 - [2026] **Editorial** *SAMVAD* [[paper](https://doi.org/10.53739/samvad/2026/v32/174660)]
 - [2026] **BIM-Driven Safety Management for Enhancing Hazard Prediction: A Systematic Review** *EPiC series in built environment* [[paper](https://doi.org/10.29007/mn17)]
 - [2026] **Closing the implementation gap: the Joint Action on Cardiovascular Diseases and Diabetes (JACARDI) as a proof of-concept for Europe’s Safe Hearts Plan** *International Journal of Public Health* [[paper](https://doi.org/10.3389/ijph.2026.1609906)]
+- [2026] **Role of IIoT in Hazard Detection and Monitoring** *Springer Natural Hazards* [[paper](https://doi.org/10.1007/978-3-032-17261-7_3)]
 - [2026] **Simulation-based decision support in real estate and facility management : a multi-level integrative framework for workplace, hospitality, real estate, and smart building management** *Zürcher Hochschule für Angewandte Wissenschaften digital collection (Zurich University of Applied Sciences)* [[paper](https://hdl.handle.net/11475/36609)]
 - [2026] **Enhancing Trust in Digital Credentials: Granular Skills Recognition with SkillsAware** *PLA Inside Out: An International Journal on Theory, Research and Practice in Prior Learning Assessment* [[paper](https://www.plaio.org/index.php/index/article/view/381)]
 - [2026] **Building Trust in Skills: Designing a UK-Wide Digital Credentialing Infrastructure for Inclusive Recognition and Economic Growth** *PLA Inside Out: An International Journal on Theory, Research and Practice in Prior Learning Assessment* [[paper](https://www.plaio.org/index.php/index/article/view/440)]
 - [2026] **Consumers’ Information Systems: Managing Consumption within Households and in Interaction with Digital Firms** *Recherche und Kataloge (Universitätsbibliothek Siegen)* [[paper](https://doi.org/10.25819/ubsi/11129)]
+- [2026] **Role of ICT in Distance Education for Working Professionals** *International Journal for Research in Education* [[paper](https://doi.org/10.5281/zenodo.25070050)]
+- [2026] **Informationssysteme der Verbraucher: Management des Konsums innerhalb von Haushalten und in Interaktion mit digitalen Unternehmen** *Recherche und Kataloge (Universitätsbibliothek Siegen)* [[paper](https://dspace.ub.uni-siegen.de/handle/ubsi/11404)]
+- [2026] **Competency Certification for Lifelong Learning and Professional Development in Technical Education: A Systematic Literature Review** *Journal of Vocational, Informatics and Computer Education* [[paper](https://doi.org/10.66053/voice.v4i1.473)]
+- [2026] **Metaverse-Driven Digital Learning Environments for Immersive Education** *International Conference on Emerging Smart Computing and Informatics (ESCI)* [[paper](https://doi.org/10.1109/esci68015.2026.11493392)]
+- [2026] **The Role of Blockchain and Security in HR Management** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003602811-12)]
+- [2026] **DIGITAL MEDICAL WORKPLACE: CONCEPT AND COMPONENTS** *Экономика и социум* [[paper](https://cyberleninka.ru/article/n/digital-medical-workplace-concept-and-components)]
+- [2026] **Enhancing Employee Onboarding Through Digital Twin Technology** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-83708-112-720261006)]
+- [2026] **From Reactive Compliance to Predictive SHE Management: Evaluating AI–IIoT Continuous Monitoring for Workplace Health and Environmental Performance** *International Journal of Artificial Intelligence and Machine Learning* [[paper](https://doi.org/10.51483/ijaiml.2902)]
+- [2026] **Smart systems and safety 4.0: A systematic review of technologies enhancing safety decision-making in industry 4.0** *Results in Engineering* [[paper](https://doi.org/10.1016/j.rineng.2026.109331)]
+- [2026] **Artificial Intelligence and the Metaverse for Collaboration in High-Risk Environments: A Socio-Technical Analysis** *Technischen Universität Darmstadt* [[paper](https://doi.org/10.26083/tuda-7721)]
+
+##### 2025
+
+- [2025] **Editorial: Applying lean six sigma and industry 4.0 concepts to enhance higher education** *Frontiers in Education* [[paper](https://doi.org/10.3389/feduc.2025.1730531)]
+- [2025] **Artificial Intelligence for global health: Merging tradition and technology in the digital age** *International Journal of Ayurveda Research* [[paper](https://doi.org/10.4103/ijar.ijar_349_25)]
+- [2025] **Smart_Safe: AI-Driven Safety System for Indoor Industrial Environments Using Wearable and Auto-ID** *IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)* [[paper](https://doi.org/10.1109/mass66014.2025.00081)]
+- [2025] **Urban Infrastructure Systems Integration** *Authorea* [[paper](https://doi.org/10.22541/au.175693426.63852917/v1)]
+- [2025] **Speakers’ Presentations** *Journal of Multidisciplinary Health and Innovative Technology* [[paper](https://doi.org/10.4103/jmhit.jmhit_37_25)]
+- [2025] **Investigating the Impact of Artificial Intelligence and Digital Technologies on Improving Safety in Construction Environments** *International Journal of Engineering and Information Management* [[paper](https://doi.org/10.52756/ijeim.2025.v01.i03.004)]
+- [2025] **Challenges and Opportunities in Reskilling and Upskilling** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-658-48384-5_7)]
+- [2025] **Integrating AI and IoT for Smart Business Management: Opportunities, Challenges, and Strategic Impact** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0625.2295)]
+- [2025] **The Future of BIM Using Artificial Intelligence Tools** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202505.1914.v1)]
+- [2025] **General Practitioners' Perspectives on Barriers to Communication With Specialists in the Referral System: A Systematic Review and Meta‐Synthesis** *Health Science Reports* [[paper](https://doi.org/10.1002/hsr2.70785)]
+- [2025] **Promoting Digital Clinical Safety in Aotearoa New Zealand: Framework Development Study (Preprint)** [[paper](https://doi.org/10.2196/preprints.71492)]
+- [2025] **Intelligent Human–AI Collaboration Framework for Future Digital Workplaces** *International Journal of Emerging Trends in Multidisciplinary Research* [[paper](https://doi.org/10.67228/30715636/ijetmr-2025pi7o1y)]
+- [2025] **Organizational factors impacting the implementation of a digital mental health tool in Alberta's mental health care of youth and young adults** *Digital Health* [[paper](https://doi.org/10.1177/20552076241310341)]
+- [2025] **Architectural foundations of hybrid cloud solutions** [[paper](https://doi.org/10.70593/978-81-984306-5-6_2)]
+
+##### 2024
+
+- [2024] **A Comprehensive Review of Asset Management Systems: Trends, Technologies, and Future Directions** *Journal of Engineering and Computational Intelligence Review* [[paper](https://jecir.com/index.php/jecir/article/view/1)]
+- [2024] **Cultural work, wellbeing, and AI** *European Journal of Cultural Management and Policy* [[paper](https://doi.org/10.3389/ejcmp.2024.12825)]
+- [2024] **Benchmarking best practice of digital built asset management** *Edward Elgar Publishing eBooks* [[paper](https://doi.org/10.4337/9781035321445.00012)]
+- [2024] **Interoperability of Digitization Solutions as a Crucial Element for Collaborative, Hybrid Work Planning** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-031-65400-8_26)]
+- [2024] **THE ROLE OF HOSPITAL INFORMATION SYSTEMS IN IMPROVING NURSING WORKFLOW AND HEALTHCARE SERVICE EFFICIENCY: A SYSTEMATIC REVIEW** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.vi.9716)]
+- [2024] **SMART LOCK SYSTEM USING IOT AND SOLANA BLOCKCHAIN** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem34635)]
+- [2024] **MULTIDISCIPLINARY APPROACHES TO INFECTION PREVENTION AND PATIENT SAFETY IN HEALTHCARE FACILITIES: INTEGRATING CLINICAL AND ANESTHESIA PRACTICES, PHARMACEUTICAL CARE, LABORATORY DIAGNOSTICS, EPIDEMIOLOGICAL SURVEILLANCE, AND PUBLIC HEALTH STRATEGIES — A LITERATURE REVIEW** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.vi.4797)]
 
 [⬆ Back to top](#paper-list)
 
@@ -784,12 +1269,28 @@
 - [2026] **Functional Scars: A Runtime Mechanism for Persistent Corrections in AI Agent Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23106788)]
 - [2026] **A dataset of tear metabolomics for predicting delirium during anesthesia emergence and postoperative period in elderly patients undergoing abdominal surgery (2022-2023)** *ScienceDB* [[paper](https://doi.org/10.57760/sciencedb.37534)]
 
+##### 2025
+
+- [2025] **Instructor-Written Hints as Automated Test Suite Quality Feedback** *ACM Technical Symposium on Computer Science Education (SIGCSE)* [[paper](https://doi.org/10.1145/3641554.3701866)]
+- [2025] **The affirmability of unemployment in uganda** *Open Science Framework* [[paper](https://osf.io/utxw8)]
+- [2025] **Performance monitoring and troubleshooting in hybrid infrastructure** [[paper](https://doi.org/10.70593/978-81-984306-5-6_10)]
+
+##### 2024
+
+- [2024] **HCl Variability in the Martian Atmosphere observed with ExoMars-TGO/NOMAD during 6 years of Solar Occultations** [[paper](https://dx.doi.org/10.5194/epsc2024-1125)]
+- [2024] **“Becoming a fine art”: Walt Disney and The Art of Animation exhibition, 1958–1966** *The Journal of American Culture* [[paper](https://dx.doi.org/10.1111/jacc.13560)]
+- [2024] **A Scalable Pseudonymization Tool for Rapid Deployment in Large Biomedical Research Networks: Development and Evaluation Study** *JMIR Medical Informatics* [[paper](https://doi.org/10.2196/49646)]
+
 [⬆ Back to top](#paper-list)
 
 #### Theory
 
 ##### 2026
 
+- [2026] **Management Information Systems (Sistemas de Información Gerencial)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25336808)]
+- [2026] **CLiVE: Climate Local Vulnerability and Exposure (Version 1.0)** *Imago* [[paper](https://doi.org/10.83203/pbyv-hj54)]
+- [2026] **Union Formation: Typed Constitutive Change and Formation Signatures** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23853994)]
+- [2026] **Patient Liability & Financial Assistance Ledger** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24159845)]
 - [2026] **Re-Architecture of Proprietary Software Suites into Open-Source Alternatives** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23414149)]
 - [2026] **Development and Experimental Validation of an Open-Source Computational Engine for 3D Datum Transformations, Rigorous Gauss-Markov Network Adjustments, and Hybrid Geoid Modeling** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23454946)]
 - [2026] **Introduction to Macros in a Spreadsheet (using LibreOffice)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23196840)]
@@ -800,10 +1301,33 @@
 - [2026] **Beyond the Editing Canvas: Evidence Divergence in OOXML-to-LLM Ingestion** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2608.25880)]
 - [2026] **SVCF open source physics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21248274)]
 - [2026] **Architectural Cases for Lighting Simulation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21325222)]
+- [2026] **Where to Buy Tesamorelin for Research: A Sourcing Guide** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24909429)]
+- [2026] **AuthentiCity: A Multi-Source Provenance-Aware Knowledge Graph and Benchmark for 3D City Models** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21547210)]
 - [2026] **IMPROVER tools for physically consistent realizations** [[paper](https://doi.org/10.5194/ems2026-396)]
 - [2026] **Why the dispute between Google and green recursive utility service LLC is contractual not and intellectual property dispute** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20767798)]
+- [2026] **Why a Physical Storefront Matters After Peptide Sciences Disappeared** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24909700)]
 - [2026] **R Code for Regional Analysis: A Visualization Prototype of MOJ Registry Office Maps Using Leaflet – A Case Study of Chita City 地域分析のためのRコード:Leafletを用いた法務省登記所備付地図の可視化プロトタイプ ―知多市を事例として―** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20201919)]
 - [2026] **ITU and Music & Arts: A Single-Axiom View of Acoustics, Music Theory, Music Perception, Composition, AI Music (Suno/Udio/MusicGen), Visual Arts, AI Art (DALL-E/Midjourney/Stable Diffusion), and Aesthetics — Pass-1 Extension Paper #4, Block C 2/6** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20262861)]
+- [2026] **Desktop Linux for TU Wien - An Empirical Study** *reposiTUm (TU Wien)* [[paper](https://hdl.handle.net/20.500.12708/227980)]
+
+##### 2025
+
+- [2025] **FEAST - Management tools and documentation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.15512345)]
+- [2025] **Turn Your Face Into An Attack Surface: Screen Attack Using Facial Reflections in Video Conferencing** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.16925323)]
+- [2025] **Using IMPROVER as a toolbox** [[paper](https://doi.org/10.5194/ems2025-61)]
+- [2025] **Cohort Profile: Bambasi Health and Demographic Surveillance System (Bambasi HDSS)** *International Journal of Epidemiology* [[paper](https://doi.org/10.1093/ije/dyaf131)]
+- [2025] **Robotic Process Automation in Laboratory Medicine** *Clinical Chemistry* [[paper](https://doi.org/10.1093/clinchem/hvaf060)]
+- [2025] **The UK EO DataHub - a pathfinder programme to develop a data space for UK industry, public and academic sectors** *EGU General Assembly Conference Abstracts* [[paper](https://doi.org/10.5194/egusphere-egu25-17326)]
+- [2025] **Implementation of a Model for Employee Evaluation on the Base of Open-Source Tools: The Case of Libre Office Base** *Communications in Computer and Information Science* [[paper](https://doi.org/10.1007/978-3-031-79086-7_21)]
+
+##### 2024
+
+- [2024] **‘All the inside “dope”’: studio relay and textual analysis** *Screen* [[paper](https://doi.org/10.1093/screen/hjae036)]
+- [2024] **The UK resuscitative endovascular balloon occlusion of the aorta in trauma patients with life-threatening torso haemorrhage: the (UK-REBOA) multicentre RCT** *Health Technology Assessment* [[paper](https://doi.org/10.3310/ltyv4082)]
+- [2024] **Ushering in a new era in fisheries and plankton acoustics** *ICES Journal of Marine Science* [[paper](https://doi.org/10.1093/icesjms/fsae112)]
+- [2024] **The Anti‐Organization man: Donald E. Westlake's Parker novels** *The Journal of American Culture* [[paper](https://dx.doi.org/10.1111/jacc.13581)]
+- [2024] **NDLS Communicator: Week of 04.15.24** *bepress Legal Repository* [[paper](https://scholarship.law.nd.edu/ndls_communicator/281)]
+- [2024] **Timeline of African American Music** *Journal of the American Musicological Society* [[paper](https://doi.org/10.1525/jams.2024.77.1.285)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1062,6 +1586,7 @@
 - [2025] **STARC: See-Through-Wall Augmented Reality Framework for Human-Robot Collaboration in Emergency Response** [[paper](https://arxiv.org/abs/2509.15507)]
 - [2025] **Autonomous Elemental Characterization Enabled by a Low Cost Robotic Platform Built Upon a Generalized Software Architecture** [[paper](https://arxiv.org/abs/2509.19541)]
 - [2025] **Online Dynamic Goal Recognition in Gym Environments** [[paper](https://arxiv.org/abs/2509.23244)]
+- [2025] **UNH-MODAQ: An implementation of NREL’s Modular Ocean Data Acquisition System for the Open-Source Tidal Energy Converter (OSTEC) Project** *Proceedings of the ... European Wave and Tidal Energy Conference* [[paper](https://doi.org/10.36688/ewtec-2025-909)]
 - [2025] **Retraction: The construction of ecosystem and collaboration platform for enterprise open innovation** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1675298)]
 - [2025] **Mediator-Guided Multi-Agent Collaboration among Open-Source Models for Medical Decision-Making** [[paper](https://arxiv.org/abs/2508.05996)]
 - [2025] **CrafterDojo: A Suite of Foundation Models for Building Open-Ended Embodied Agents in Crafter** [[paper](https://arxiv.org/abs/2508.13530)]
@@ -1111,6 +1636,7 @@
 - [2025] **CyberMentor: AI Powered Learning Tool Platform to Address Diverse Student Needs in Cybersecurity Education** [[paper](https://arxiv.org/abs/2501.09709)]
 - [2025] **RLPP: A Residual Method for Zero-Shot Real-World Autonomous Racing on Scaled Platforms** [[paper](https://arxiv.org/abs/2501.17311)]
 - [2025] **Open-Source Autonomous Driving Software Platforms: Comparison of Autoware and Apollo** [[paper](https://arxiv.org/abs/2501.18942)]
+- [2025] **NASA’s Satellite Needs Working Group Management Office: Developing Solutions in an Agile, Open Science Environment** *EGU General Assembly Conference Abstracts* [[paper](https://doi.org/10.5194/egusphere-egu24-13221)]
 
 ##### 2024
 
@@ -1221,28 +1747,92 @@
 
 [⬆ Back to top](#paper-list)
 
+#### Systems
+
+##### 2026
+
+- [2026] **Summary of: Conformity Handbook: Legislator, Regulator & CEO; British Columbia (BC), Canada - Finance Sector Edition: Spring 2020** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25167583)]
+- [2026] **Replication code for: Perceived Teaching Climate, Behavioral Engagement Composition, and Course Scaffolding: Dual-Scale Evidence from UK Higher Education Registries and Open University Learning Analytics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24622106)]
+- [2026] **RoboLab — Robotic Data Collection and Teleoperation Platform for PAL TIAGo in NVIDIA Isaac Sim (euROBIN MS3, INRIA-reviewed)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19819083)]
+- [2026] **Expediting the Triage of Pathology-Proven Gastrointestinal Malignancies with the Clinical Alert Safety-Net System (CASS): A Derivation and Validation Study** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7318677)]
+
+##### 2025
+
+- [2025] **LIBREOFFICE E OPEN DOCUMENT FORMAT (ODF): PILARES DA LIBERDADE DIGITAL** [[paper](https://doi.org/10.22533/at.ed.128112517035)]
+
+##### 2024
+
+- [2024] **Failure from Above** *Emergency Medicine News* [[paper](https://doi.org/10.1097/01.eem.0001006984.88317.f3)]
+
+[⬆ Back to top](#paper-list)
+
+#### Evaluation
+
+##### 2026
+
+- [2026] **Zirah: A Post-Quantum True Random Number Generator Hardware Signer With an Avalanche Noise** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23982872)]
+
+[⬆ Back to top](#paper-list)
+
 ### Public Sector & Education
 
 #### Method
 
 ##### 2026
 
+- [2026] **Assessing the alignment of civil engineering graduate curricula with future-fit public sector infrastructure delivery needs in South Africa** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-11480602/v1)]
+- [2026] **Mapping the Digital Public Organisation: Adapting Kevin Lynch’s Methods to Digital Tool Imageability in a Local Authority** *SocArXiv (OSF Preprints)* [[paper](https://doi.org/10.31235/osf.io/vcw89_v1)]
+- [2026] **From Usability to Actionability: A Mixed-Methods Evaluation of a Digital Well-Being Assessment Prototype Across Three Organisational Sectors** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24666934)]
 - [2026] **SlangLane Public Sector, Municipal Libraries, Youth Online Safety & Civic Digital Literacy Dataset (2026 Release)** *Harvard Dataverse* [[paper](https://doi.org/10.7910/dvn/uq0xlo)]
 - [2026] **Work-related health information literacy: a factor analytic feasibility study of an adapted health information literacy screening tool (EHILS@work)** *Frontiers in Public Health* [[paper](https://doi.org/10.3389/fpubh.2026.1974525)]
+- [2026] **THE ROLE OF ORGANIZATIONAL AGILITY IN FOSTERING WORKPLACE INNOVATION IN IRAQI PUBLIC UNIVERSITIES** *Kyzylorda Scholarly Review* [[paper](https://bulletin.ouk.kz/index.php/bulletin/article/view/287)]
 - [2026] **Transformational and Inclusive Leadership Communication in Driving Public Sector Organizational Change in the Digital Transformation Era** *International Journal of Economics and Management Research* [[paper](https://doi.org/10.55606/ijemr.v5i2.741)]
 - [2026] **Professional development for workplace learning: evidence from community skills instructors in Malaysia** *Journal of Workplace Learning* [[paper](https://doi.org/10.1108/jwl-07-2026-0449)]
 - [2026] **Expectativas del sector empresarial sobre las competencias de egresados en mercadotecnia en Tlaxcala** *Revista Colombiana de Ciencias Administrativas* [[paper](https://doi.org/10.52948/rcca.v8i1.1336)]
 - [2026] **The influence of digital leadership and work environment on employee performance at BPKPD of Tebing Tinggi City** *Economic Journal Economic and Business* [[paper](https://doi.org/10.56495/ejeb.v5i3.1666)]
 - [2026] **АДАПТАЦИЯ МОЛОДЫХ СПЕЦИАЛИСТОВ НА ГОССЛУЖБЕ: ПРОБЛЕМЫ И ПУТИ ИХ РЕШЕНИЯ** *Reputaciologiâ.* [[paper](https://doi.org/10.34925/2071-9094.2026.79.1.005)]
 - [2026] **Harnessing Counselling Practice to Empower Youth for National Development** *INTERNATIONAL JOURNAL OF EDUCATION AND EVALUATION* [[paper](https://doi.org/10.56201/ijee.v12.no.2.2026.pg995.1007)]
+- [2026] **Human-Centric Cyber Hygiene Behaviours: Examining How Everyday Digital Habits Influence Vulnerability to Cyber Threats in Nigerian Public and Private Institutions** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24533930)]
 - [2026] **Digital transformation: The strain of being an “immigrant” in the digital workplace** *Psychology the Journal of the Hellenic Psychological Society* [[paper](https://doi.org/10.12681/psy_hps.46304)]
 - [2026] **Systematic Literature Review: Public Understanding of Artificial Intelligence Amid the Development of Digital Technology** *Devotion Journal of Research and Community Service* [[paper](https://doi.org/10.59188/devotion.v7i7.25723)]
 - [2026] **FACTORS CONTRIBUTING TO STUDENT SUCCESS AND FAILURE IN OPEN DISTANCE E-LEARNING AMONG OFFICIALS STUDYING IN SOUTH AFRICA** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21652797)]
 - [2026] **GCC Bottled Water Industry Expands Through Water Security and Consumer Demand** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21353080)]
+- [2026] **Implementation of an occupational health programme for migraine management: lessons from the workplace MiGRA-Care study** *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)* [[paper](https://hdl.handle.net/10400.14/60458)]
 - [2026] **NAVIGATING THE AI-DRIVEN TRANSFORMATION OF EMPLOYMENT RELATIONS IN SABAH PUBLIC SECTOR: A PRELIMINARY STUDY** *Quantum Journal of Social Sciences and Humanities* [[paper](https://doi.org/10.55197/qjssh.v7i3.1421)]
 - [2026] **LEADERSHIP STYLE AND ORGANIZATIONAL PERFORMANCE IN NIGERIA'S PUBLIC SERVICE: ASSESSING TRANSFORMATIONAL LEADERSHIP PRACTICES IN KADUNA STATE CIVIL SERVICE** *KASU Journal of Management Sciences* [[paper](https://doi.org/10.68022/kjms.2026.ipxi63ti)]
 - [2026] **Designing Motivating Digital Workplaces: An Evidence-Based Brief for Leaders Navigating the Technology–Motivation Interface** *Human capital leadership.* [[paper](https://doi.org/10.70175/hclreview.2020.34.3.6)]
 - [2026] **MECHANISMS OF STATE MANAGEMENT OF THE DEVELOPMENT OF PSYCHOLOGICAL RESILIENCE OF PUBLIC SERVICE PERSONNEL IN THE CONDITIONS OF THE RUSSIAN-UKRAINIAN WAR** *Coordinates of Public Administration* [[paper](https://doi.org/10.62664/cpa.2026.01.17)]
+- [2026] **Examining the Behavioural Implications of Digital Transformation in Banking: Evidence from Public and Private Sector Banks in Lucknow, India** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i02.73482)]
+- [2026] **Burnout in the digital age: the hidden cost of 24/7 business connectivity** *Evidence-based HRM: a Global Forum for Empirical Scholarship* [[paper](https://doi.org/10.1108/ebhrm-09-2025-0408)]
+- [2026] **TECHNOSTRESS AND EMPLOYEE PERFORMANCE IN THE PUBLIC SECTOR UNDER INDUSTRIAL REVOLUTION 4.0** *Architecture Image Studies* [[paper](https://doi.org/10.62754/ais.v7i1.1214)]
+- [2026] **The Role of Women Employees in Enhancing Service Delivery Quality in Public Sector Organizations** *Academic Research Journal of Science and Technology (ARJST)* [[paper](https://publications.ngmc.ac.in/journal/index.php/arjst/article/view/119)]
+- [2026] **Obsessive-compulsive disorder and smartphone addiction among public sector employees in Iran** *BMC Psychology* [[paper](https://doi.org/10.1186/s40359-025-03913-4)]
+- [2026] **How Technology Affordance and Organizational Policy Drive Job Performance in Academic Workplaces** *Bulletin of Management Review* [[paper](https://bmrjournal.com/index.php/journal/article/view/304)]
+
+##### 2025
+
+- [2025] **Analysis of the Challenges and Opportunities of Workplace Learning in the Digital Era in Kwara Central Senatorial District, Nigeria** *Abuja International Journal of Education* [[paper](https://doi.org/10.66083/aije.v12i1.69)]
+- [2025] **D.3.2 - Policy Brief: Powering Equality: An Intersectional Approach to Gender-Sensitive Careers in the Energy Sector and Energy Transformation** *Jagiellonian University Repository (Jagiellonian University)* [[paper](https://zenodo.org/records/17899774)]
+- [2025] **The Psychological Consequences of Technology Integration in the Workplace : How do public sector workers in East Jerusalem perceive the influence of technology integration on their job burnout, innovation orientation and personal and professional developm** *Economic Sciences.* [[paper](https://doi.org/10.69889/sr7m0r83)]
+- [2025] **EVALUATING THE IMPACT OF DIGITAL TRANSFORMATION ON PUBLIC SERVICE DELIVERY EFFICIENCY AND ACCOUNTABILITY** *Journal Of Multidisciplinary Research* [[paper](https://doi.org/10.56943/jmr.v4i4.868)]
+- [2025] **Workplace Mental Health Investments and Their Economic Returns: Evidence from the Healthcare Sector of Pakistan** *Journal of Social Sciences Advancement* [[paper](https://doi.org/10.52223/jssa25-060302)]
+- [2025] **Risk Management of Digital Transformation of HR Processes in Safety-Oriented Systems** *CEUR Workshop Proceedings* [[paper](https://ceur-ws.org/vol-4023/paper9.pdf)]
+- [2025] **Digital Distractions and Public Service Delivery: Exploring the Unregulated Use of Smartphones in Government Workplaces** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0825.2834)]
+- [2025] **Health and productivity benefits of a multicomponent workplace program by gender in small companies** *Frontiers in Sports and Active Living* [[paper](https://doi.org/10.3389/fspor.2025.1672619)]
+- [2025] **Influence of Organizational Culture, Work-Life Balance, and Digital Literacy on Employee Performance (A Case Study at the General Bureau of the Coordinating Ministry for Political, Legal, and Security Affairs of the Republic of Indonesia)** *Jurnal Multidisiplin Sahombu* [[paper](https://ejournal.seaninstitute.or.id/index.php/jms/article/view/7088)]
+- [2025] **Kesiapan Sumber Daya Manusia dalam Menghadapi Implementasi Teknologi Digital: Studi Kebutuhan Pelatihan dan Pengembangan Kompetensi** *Jurnal Ekonomi, Manajemen Pariwisata dan Perhotelan* [[paper](https://doi.org/10.55606/jempper.v4i3.5223)]
+- [2025] **รูปแบบการทำงานแบบผสมผสาน (Hybrid Working) ขององค์การภาครัฐและเอกชน สู่องค์การยุคใหม่** *Journal of Administrative and Management Innovation* [[paper](https://so02.tci-thaijo.org/index.php/rcim/article/view/272891)]
+- [2025] **LIFELONG LEARNING AND PROFESSIONAL DEVELOPMENT IN THE DIGITAL AGE: CHALLENGES AND OPPORTUNITIES FOR HIGHER EDUCATION** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2025.1084)]
+- [2025] **Bibliometric Analysis of Talent Management in the Indian Insurance Sector** *European Economic Letters (EEL)* [[paper](https://doi.org/10.52783/eel.v15i1.2673)]
+- [2025] **Participation in Design-after-design::Reconfiguring Relations Between Citizens and Public Institutions** *IT University Of Copenhagen (IT University of Copenhagen)* [[paper](https://pure.itu.dk/portal/da/publications/a98a29d1-df8d-4f9c-9ebe-3949e95010c3)]
+
+##### 2024
+
+- [2024] **Determinants of workplace incivility and violence faced by female doctors in medical institutions** *Journal of the Pakistan Medical Association* [[paper](https://doi.org/10.47391/jpma.10835)]
+- [2024] **DIGITAL METAMORPHOSIS: UNRAVELING THE TRANSFORMATIVE IMPACT OF DIGITIZATION ON THE EMPLOYMENT LANDSCAPE IN KISUMU COUNTY, KENYA** *International Research Journal of Rongo University* [[paper](https://doi.org/10.64535/ijoru.v2i1.57)]
+- [2024] **Digital environments as sites for informal workplace learning in knowledge work** *Journal of Workplace Learning* [[paper](https://doi.org/10.1108/jwl-11-2023-0184)]
+- [2024] **Advanced Digital Technologies in Unionized Firms** *Italian Economic Journal* [[paper](https://doi.org/10.1007/s40797-024-00276-4)]
+- [2024] **Cyber-Bullying at Workplace and its Mental Health Outcomes: A Linguistic Analysis** *Journal of Health and Rehabilitation Research* [[paper](https://doi.org/10.61919/jhrr.v4i1.365)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1250,7 +1840,21 @@
 
 ##### 2026
 
+- [2026] **Governing Generative AI in the Malaysian Public-Sector Workplace: A Framework for Responsible Use in Complaint Briefings** *International journal of research and scientific innovation* [[paper](https://doi.org/10.51244/ijrsi.2026.1312000065)]
+- [2026] **Security Management and Technological Innovation in the Nigerian Public Service: Implications for Administrative Efficiency, Institutional Security and Workplace Safety** *Journal of Business Development and Management Research* [[paper](https://doi.org/10.70382/ajbdmr.v14i7.0124)]
+- [2026] **Psychological Wellbeing Mediates Flexible Work Innovation and Public Sector Employee Performance** *Indonesian Journal of Innovation Studies* [[paper](https://doi.org/10.21070/ijins.v27i4.2474)]
+- [2026] **Algorithmic management as social policy: risk redistribution and psychosocial harm in India's financial services sector** *International Journal of Sociology and Social Policy* [[paper](https://doi.org/10.1108/ijssp-07-2026-0582)]
+- [2026] **Green Organizational Culture in Realizing Public Services Adaptive to the Climate Crisis in South Sumatera Provence** *IOP Conference Series: Earth and Environmental Science* [[paper](https://doi.org/10.1088/1755-1315/1690/1/012003)]
+- [2026] **Operational Structure and Sectoral Future of Savings Financing Companies** *Özgür Yayınları eBooks* [[paper](https://doi.org/10.58830/ozgur.pub1771.c7777)]
 - [2026] **Remote Work Interruptions: The Role of Self-Efficacy on Job Performance** *African Journal Of Applied Research* [[paper](https://doi.org/10.26437/3jdd3x50)]
+- [2026] **The Effects of Smart Workplace Technology, Employee Technology Readiness, and Digital Learning Culture on Digital Workplace Experience in the Public Service Sector** *Best Journal of Administration and Management* [[paper](https://doi.org/10.56403/bejam.v5i2.574)]
+- [2026] **HYBRID AND DIGITAL WORKPLACE TRANSFORMATION: A MULTIPLE CASE STUDY ANALYSIS** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurepes2b1c23)]
+- [2026] **Cheating, Plain and Simple: Asymmetric Moral Negotiation and the Contestation of Corporate Sovereignty in the Digital Workplace** *Journal of Business Ethics* [[paper](https://doi.org/10.1007/s10551-026-06410-9)]
+- [2026] **Digital Leadership: Competencies Required for Managing AI-Enabled Workplaces — Evidence and a Framework from Maharashtra, India** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24493287)]
+- [2026] **Together at Work, Yet on Screen: Same-Site Virtual Meetings and Burnout in Public Sector Managers** *Public Personnel Management* [[paper](https://doi.org/10.1177/00910260261499850)]
+- [2026] **Training Transfer in the Public Service: A Critical Review of the Factors Shaping Workplace Application Among PSTI-Trained Civil Servants in Ondo State, Nigeria** *International journal of research and scientific innovation* [[paper](https://doi.org/10.51244/ijrsi.2026.1310000172)]
+- [2026] **In the shadow of the screen: a metaphorical examination of older workers' experiences with workplace technology** *Cognition, Technology & Work* [[paper](https://doi.org/10.1007/s10111-026-00917-x)]
+- [2026] **Clima organizacional y discriminación laboral en salud pública: Colombia y Chile** *Administración & Desarrollo* [[paper](https://doi.org/10.22431/25005227.1411)]
 - [2026] **E-HRM as a behavioural enabler of public sector digital transformation** *Multidisciplinary Reviews* [[paper](https://malque.pub/ojs/index.php/mr/article/view/21533)]
 - [2026] **Strategic Human Capital Disclosure, Agile Work Culture, And Public Trust Via Workplace Pro Environmental Behavior** *EKOMBIS REVIEW Jurnal Ilmiah Ekonomi dan Bisnis* [[paper](https://doi.org/10.37676/ekombis.v14i4.10359)]
 - [2026] **Flexible Work Arrangements and Organizational Outcomes: Evidence from the Public Sector** *Journal of Public Policy and Administration* [[paper](https://doi.org/10.11648/j.jppa.20261004.11)]
@@ -1278,6 +1882,10 @@
 - [2026] **Editorial: Socio-legal, ethical, technical and medical considerations on neuroprivacy and brain-machine interaction technologies in the era of A.I.** *Frontiers in Human Dynamics* [[paper](https://doi.org/10.3389/fhumd.2026.1836498)]
 - [2026] **การจดการนโยบายสาธารณะเพอยกระดบสขภาวะการพกผอนในยคดจทล** *Journal of Interdisciplinary Innovation Review* [[paper](https://so04.tci-thaijo.org/index.php/jidir/article/view/291807)]
 - [2026] **The STEAM Governance Framework: A Simple Five-Phase Operating Cycle for Organizational Clarity, True Conformity, and Sustainable Continuity (Standardize, Train, Enforce, Assess/Reassess, Maintain)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23764221)]
+- [2026] **Digital Leadership and Digital Transformation in Enhancing Public Sector Employee Performance: The Mediating Roles of Digital Culture and Digital Competence** *Natural Resources for Human Health* [[paper](https://doi.org/10.53365/nrfhh.3694)]
+- [2026] **Digital Work Environment, Work Engagement and Public Sector Performance in the Lagos State Internal Revenue Service (LIRS)** *International Journal of Research and Innovation in Applied Science* [[paper](https://doi.org/10.51584/ijrias.2026.11090042)]
+- [2026] **WORKPLACE INFRASTRUCTURE AND STAFF PERFORMANCE IN STATE CIVIL SERVICES: A COMPARATIVE PUBLIC POLICY ANALYSIS OF WORKPLACE INFRASTRUCTURE PROVISION IN EDO AND KWARA STATES** *FUGUS Journal of Public Administration and Management* [[paper](https://doi.org/10.57233/fujpam.2026.v05i02.029)]
+- [2026] **REGULATING WORKPLACE MORAL HARASSMENT: A COMPARATIVE ANALYSIS OF SAUDI, FRENCH, AND EGYPTIAN LEGAL SYSTEMS** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.v64i.3434)]
 - [2026] **AI-Driven Feedback Systems, Digital Labour, and Silent Quitting: Transforming African Workplaces** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.16192)]
 - [2026] **Learning in the workplace** [[paper](https://doi.org/10.4102/aosis.2026.bk586.06)]
 - [2026] **Factors Influencing Malaysian Public Sector Employee Performance in a Work-From-Home Context** *International Journal of Human Resource Studies* [[paper](https://doi.org/10.5296/ijhrs.v16i2.23580)]
@@ -1360,6 +1968,7 @@
 - [2026] **When Complexity Becomes the Norm: Cardiovascular Multimorbidity** *The Journal of Cardiovascular Nursing* [[paper](https://doi.org/10.1097/jcn.0000000000001351)]
 - [2026] **Síndrome de burnout e fibromialgia: relação e impactos na saúde dos trabalhadores** *Humanidades em Perspectivas* [[paper](https://www.cadernosuninter.com/index.php/humanidades/article/view/3388)]
 - [2026] **The role of Emotional Intelligence during Stressed and Demoralized Environments Inside Organizations** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v5i3.304)]
+- [2026] **A STAGED FRAMEWORK FOR WORKPLACE LEARNING AND TACIT KNOWLEDGE EXTERNALIZATION** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.0808)]
 - [2026] **Digital Transformation of the Public Sector** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003787952)]
 - [2026] **Strengthening Inclusive Governance: Collaborative and Digital Pathways to People with Disability in Bali’s Tourism Sector** *KOLABORASI JURNAL ADMINISTRASI PUBLIK* [[paper](https://doi.org/10.26618/kjap.v12i1.20042)]
 - [2026] **From Bureaucrats to Data Stewards: New Competency Models for the Digital Era** *International Journal of Innovative Science and Research Technology (IJISRT)* [[paper](https://doi.org/10.38124/ijisrt/26may955)]
@@ -1375,6 +1984,93 @@
 - [2026] **Developing the "Recognition Function" within Organizations** *PLA Inside Out: An International Journal on Theory, Research and Practice in Prior Learning Assessment* [[paper](https://www.plaio.org/index.php/index/article/view/452)]
 - [2026] **Editorial: Managing recovery and resilience in organizations: the impact of employee competence and development on firm recovery – a multidimensional conceptualization** *Management Decision* [[paper](https://doi.org/10.1108/md-05-2026-491)]
 - [2026] **Editorial: Resignation and strategic retention: shaping the future workforce** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.1865793)]
+- [2026] **The Impact of Remote Work on Emotional Intelligence among Public Servants in Ghana** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2026.100400254)]
+- [2026] **The Relationship Between Digital Skills and Career Advancement in Digitally Transformed Workplaces** *Studies in Systems, Decision and Control* [[paper](https://doi.org/10.1007/978-3-032-15459-0_97)]
+- [2026] **INCLUSIVE WORKPLACE MODELS AND DIRECTIONS FOR THEIR IMPLEMENTATION IN UKRAINE** *The economic discourse* [[paper](https://doi.org/10.36742/2410-0919-2026-1-29)]
+- [2026] **“Digital Communication Transformations and Their Impact on Job Performance in Government Institutions: The Case of Abu Dhabi Ports”** *International Conference on Artificial Intelligence for Sustainable Engineering and Innovation (AISEI)* [[paper](https://doi.org/10.1109/aisei68628.2026.11572808)]
+- [2026] **Exploring HR Professionals’ Experiences with Generative AI in Recruitment: A Phenomenological Study in Public Hospitals in Uganda** *SAGE Open* [[paper](https://doi.org/10.1177/21582440261457060)]
+- [2026] **Digital reskilling and workforce transformation: exploring identity, capability and adaptation in AI-mediated workplaces** *Journal of Organizational Effectiveness: People and Performance* [[paper](https://doi.org/10.1108/joepp-12-2025-1109)]
+- [2026] **Digitalization and Employee Health and Well-Being During COVID-19** *Administrative Sciences* [[paper](https://doi.org/10.3390/admsci16030156)]
+- [2026] **Development and Evaluation of the INSIGHT Digital Reflective Journal for Supporting Post-Training Evaluation and Learning Transfer in Public-Sector Contexts** *Journal of Education Technology* [[paper](https://doi.org/10.23887/jet.v10i01.105894)]
+- [2026] **Digital Transformation and Civil Servant Performance in Pakistan: Examining the Moderating Role of Bureaucratic Centralization in Public Sector E-Governance** *ACADEMIA International Journal for Social Sciences* [[paper](https://doi.org/10.63056/academia.5.2.2026.2339)]
+- [2026] **Digital literacy and technostress as dual pathways linking work-from-home practices to employee performance: Evidence from the post-digital workplace** *Acta Psychologica* [[paper](https://doi.org/10.1016/j.actpsy.2026.106458)]
+- [2026] **Digital hate, health and safety, and the labour politics of public academia: ‘Universities don’t value this sort of work at all’** *The Sociological Review* [[paper](https://doi.org/10.1177/00380261261420671)]
+- [2026] **Shaping Digital Culture in Vietnam's Multicultural Public Sector Workplaces** *International Journal of Scientific Engineering and Research* [[paper](https://doi.org/10.70729/se26114222325)]
+- [2026] **Evaluating The Role of Blockchain-Based Sustainable HRM Practices for Supporting Employee Mental Health in the Digital Workplace: A Comparative Study of Public and Private Sector Companies in India** *Effulgence-A Management Journal* [[paper](https://doi.org/10.33601/effulgence.rdias/v24/i1/2026/45-55)]
+- [2026] **Digital Literacy and Public Sector Productivity: Evidence from LGU Staff in Jolo** *International Journal of Modern Science and Research Technology* [[paper](https://doi.org/10.67317/ijmsrt26jul037)]
+- [2026] **Hybrid working mode effectiveness and digital transformation adoption in a selected public sector department** *Boloka Institutional Repository (North-west University)* [[paper](https://hdl.handle.net/10394/46963)]
+- [2026] **A Sustainable Digital Nutrition Education to Combat Workplace Obesity in Omani Higher Education Institutions: A Conceptual Paper Aligning Vision 2040 with the UN SDGs** *Open Journal of Business and Management* [[paper](https://doi.org/10.4236/ojbm.2026.143089)]
+- [2026] **From Bureaucracy to Startups: How Workplace Bullying Is Talked About on Online Employee Communities** *Cyberpsychology Behavior and Social Networking* [[paper](https://doi.org/10.1177/21522715261417552)]
+- [2026] **PERANCANGAN SISTEM HR-WELLBEING: PANDUAN INTERVENSI DIGITAL DAN PENGUKURAN KINERJA TERINTEGRASI KESEJAHTERAAN KARYAWAN** *Rabit: Jurnal Teknologi dan Sistem Informasi Univrab* [[paper](https://doi.org/10.36341/rabit.v11i1.7232)]
+- [2026] **Adaptive Workforce Strategies Shaping Economic Resilience in Post-Digital Transformation Era** *Jurnal Ekonomi Manajemen Akuntansi Keuangan Bisnis Digital* [[paper](https://journal.bengkuluinstitute.com/index.php/jemakbd/article/view/1725)]
+
+##### 2025
+
+- [2025] **Foreseeing the future: anticipatory governance as a response to the technological and managerial challenges in the public sector** *International Journal of Public Sector Management* [[paper](https://doi.org/10.1108/ijpsm-03-2025-0109)]
+- [2025] **Employee Performance in Satbrimob Polri Primary Clinic, East Java: The Roles of Digital Public Services, Work Culture, and Competence** *RIGGS: Journal of Artificial Intelligence and Digital Business* [[paper](https://doi.org/10.31004/riggs.v4i4.4818)]
+- [2025] **MY DIGITAL TUG-OF-WAR: BALANCING NORMS, CYBERSLACKING, TECH-SAVVINESS, AND DIGITAL WELL-BEING** *Center for Management Science Research* [[paper](https://cmsrjournal.com/index.php/journal/article/view/634)]
+- [2025] **The Need for Empathy amongst Public Servants in Navigating the 4IR: The Case of the South African Public Service** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18184940)]
+- [2025] **Digital leadership as a catalyst for enhancing organizational information security** *EDPACS* [[paper](https://doi.org/10.1080/07366981.2025.2597635)]
+- [2025] **Unlocking smart workplace practices: how knowledge sharing drives green learning and employee voice using a dual SEM-NCA approach** *International Journal of Innovation Science* [[paper](https://doi.org/10.1108/ijis-05-2025-0277)]
+- [2025] **Understanding the Happiness Matrix by Examining Digital Influences on Career Happiness with the Adapted Fisher Model** *Exploresearch* [[paper](https://doi.org/10.62823/exre/2025/02/04.142)]
+- [2025] **The Role of Green HRM in Enhancing Work-Life Balance and Reducing Burnout in the Banking Sector** *International Journal of Management and Humanities* [[paper](https://doi.org/10.35940/ijmh.d1855.12041225)]
+- [2025] **Digital Duality: Exploring Mobile Technology's Impact on Healthcare Professionals’ Well-being and Burnout** *Information Polity* [[paper](https://doi.org/10.1177/15701255251400513)]
+- [2025] **Excellent Workplace: Illusion or Vision? Employer Branding in Public Services** *Belügyi Szemle* [[paper](https://doi.org/10.38146/bsz-ajia.2025.v73.i10.pp2131-2149)]
+- [2025] **Human–AI Collaboration in HR: Redefining Roles and Responsibilities in the Digital Workplace** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v4i4.200)]
+- [2025] **Impact of Workplace Harassment, HR Policy Frameworks, and Digital Disruption on Employee Well-being and Organizational Performance** *Indus Journal of Social Sciences* [[paper](https://doi.org/10.59075/ijss.v3i4.2043)]
+- [2025] **Gambling Behind the Desk: Financial Strain, Digital Addiction, and the Erosion of Productivity in African Public Service** [[paper](https://doi.org/10.38124/ijisrt/25nov776)]
+- [2025] **PL003. Workplace Safety and Workforce Preparedness in a Changing Europe** *European Journal of Public Health* [[paper](https://doi.org/10.1093/eurpub/ckaf165.071)]
+- [2025] **Digital employee experience and affective commitment: The moderating role of collectivism and digital distance in Vietnam’s digital transformation context** *Edelweiss Applied Science and Technology* [[paper](https://doi.org/10.55214/2576-8484.v9i11.11012)]
+- [2025] **Wellness Sector Transformation: A Systematic Review of Trends, Challenges, and Future Research Directions** *Journal of Economic Surveys* [[paper](https://doi.org/10.1111/joes.70032)]
+- [2025] **Relationship between digital literacy and career adaptability of middle-aged and older employees with perceived organizational support as a moderator** *International Postgraduate Research Conference (IPRC)* [[paper](https://doi.org/10.64920/iprc25026)]
+- [2025] **Learning-oriented leadership in hybrid work** *Journal of Workplace Learning* [[paper](https://doi.org/10.1108/jwl-05-2025-0155)]
+- [2025] **Analysis of the Influence of Digital Training, Organizational Agility, and Digital Literacy on the Digital Resilience of Employees in the Public Service Sector** *Journal of Innovative and Creativity (Joecy)* [[paper](https://joecy.org/index.php/joecy/article/view/4454)]
+- [2025] **Technology and Digital Transformation in Public Personnel Management** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-2215-5.ch011)]
+- [2025] **Workplace Transformations in a Post Pandemic Era: New realities to consider and act upon - for Managers, Policymakers and Practitioners in the Field** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-80592-439-5)]
+- [2025] **The relationship between digital technology usage, managerial support, and psychological detachment with employees' work-life conflict in the public sector in Kuching** *Journal of Cognitive Sciences and Human Development* [[paper](https://doi.org/10.33736/jcshd.9508.2025)]
+- [2025] **Persistence and Resilience in Smart/Hybrid Working Practice: A Gender Evaluation in Public Sector** *Systems* [[paper](https://doi.org/10.3390/systems13100837)]
+- [2025] **A Literature Review: The Influence Of Ai On Low Back Pain (Lbp) Among Women In Government Sector Offices** *International Journal of Business & Management Studies* [[paper](https://doi.org/10.56734/ijbms.v6n9a9)]
+- [2025] **The use of AI in the workplace: evidence from the European Working Conditions Survey 2024** *Comillas Repository (Comillas Pontifical University)* [[paper](https://hdl.handle.net/11531/103791)]
+- [2025] **Techno-stress at work: a study on antecedents and consequences in Brazilian public administration** *Repositório Institucional da UFSCar (Universidade Federal de São Carlos)* [[paper](https://repositorio.ufscar.br/handle/20.500.14289/22895)]
+- [2025] **Digital Transformation and Innovation in the Development of Rural Areas in Romania** *Lecture Notes on Data Engineering and Communications Technologies* [[paper](https://doi.org/10.1007/978-3-031-95068-1_4)]
+- [2025] **Servant Leadership and Its Role in Promoting Organizational Citizenship Behaviour, Employee Wellbeing, and Workplace Trust in Service-Oriented Industries** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v4i3.163)]
+- [2025] **Exploring Cognitive Overload, Social Conformity, and Emotional Labor in the Age of Social Media among Pakistani Professionals** *Research Journal of Psychology* [[paper](https://doi.org/10.59075/rjs.v3i3.194)]
+- [2025] **Breaking the Burnout Cycle Sustainable Strategies for Stress Management in the Public Sector: Fostering Resilience and Wellbeing Through Innovative Workplace Practices** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-5661-7.ch005)]
+- [2025] **A Conceptual Model For An Integrated Medical Examination Information System For Public And Private Sector Employees** *TLEP – International Journal of Multidiscipline* [[paper](https://tlepub.org/index.php/1/article/view/57)]
+- [2025] **From Manual to Smart: Assessing the Impact of Digital Transformation on Human Resource Systems in Nigeria’s Formal Sector (Preprint)** [[paper](https://doi.org/10.2196/preprints.80565)]
+- [2025] **An Empirical Study of Factors Influencing Job Satisfaction Among Public Sector Bank Employees: A PLS-SEM and Importance–Performance Approach** *IOSR Journal of Economics and Finance* [[paper](https://doi.org/10.9790/5933-1604012030)]
+- [2025] **Bridging the Digital Divide: Nigeria's Post-Pandemic Shift to Remote and Hybrid Work Models** [[paper](https://doi.org/10.69798/78110259)]
+- [2025] **Impact Of Hr Digital Transformation On Employee Commitment: Evidence From Recruitment Innovations In The Post-Covid Era** *International Journal of Environmental Sciences* [[paper](https://theaspd.com/index.php/ijes/article/view/3798)]
+- [2025] **Leadership and Mediation Approaches for Social Cohesion in the Greek Public Sector** *Administrative Sciences* [[paper](https://doi.org/10.3390/admsci15070248)]
+- [2025] **Workplace Stress And Burnout Levels Among Nurses In Public V/S Private Hospitals In Saudi Arabia** *Cultura* [[paper](https://culturajournal.com/submissions/index.php/ijpca/article/view/1882)]
+- [2025] **Organizational Trust as a Driver of Eudaimonic and Digital Well-Being in IT Professionals: A Cross-Cultural Study** *Sustainability* [[paper](https://doi.org/10.3390/su17115124)]
+- [2025] **38th Bled eConference: Empowering Transformation: Shaping Digital Futures for All: Conference Proceedings** [[paper](https://doi.org/10.18690/um.fov.4.2025)]
+- [2025] **Breaking Workplace Silence: How Organizational Communication Reduces The Bystander Effect And Sparks Proactivity** *INJECT (Interdisciplinary Journal of Communication)* [[paper](https://doi.org/10.18326/inject.v10i1.4351)]
+- [2025] **Improving health-promoting workplaces through interdisciplinary approaches. The example of WISEWORK-C, a cluster of five work and health projects within Horizon-Europe** *Scandinavian Journal of Work, Environment & Health* [[paper](https://doi.org/10.5271/sjweh.4238)]
+- [2025] **Digital Surveillance in the Workplace: A Study of Monitoring Practices Across Organizations in Punjab** *Journal of Neonatal Surgery* [[paper](https://doi.org/10.63682/jns.v14i8.6670)]
+- [2025] **Design of Model of Recruitment and Recruitment of Y and Z generations in public sector organizations** *مدیریت و چشم انداز آموزش* [[paper](https://doi.org/10.22034/jmep.2025.506843.1479)]
+- [2025] **Occupational zoonoses, neurological diseases, and public health: A one health approach** *Infectious Medicine* [[paper](https://doi.org/10.1016/j.imj.2025.100184)]
+- [2025] **The impact of online social capital on innovative job performance: mediated by work engagement** *Discover Sustainability* [[paper](https://doi.org/10.1007/s43621-025-01224-7)]
+- [2025] **Digital Workplace and Productivity: Evidence from Public Sector in Kenya** *East African Journal of Interdisciplinary Studies* [[paper](https://doi.org/10.37284/eajis.8.1.2839)]
+- [2025] **The Impact of Workplace Culture and Structural Variations on Workplace FOMO, Organizational Commitment and Perfectionism: A Comparative Cross – Sectional Study** *International Journal of Interdisciplinary Approaches in Psychology* [[paper](https://psychopediajournals.com/index.php/ijiap/article/view/735)]
+- [2025] **Master or Escape: Digitization-Oriented Job Demands and Crafting and Withdrawal of Chinese Public Sector Employees** *Behavioral Sciences* [[paper](https://doi.org/10.3390/bs15030378)]
+- [2025] **Transformational Leadership, Digital Competence, and Employee Performance: Examining the Mediating Role of Self-Efficacy and the Moderating Influence of Perceived Organizational Support in Riau Islands Province** *Jurnal Manajemen Bisnis* [[paper](https://doi.org/10.18196/mb.v16i1.25429)]
+- [2025] **Linking workplace digitalization to work engagement: evidence from China public sector organizations** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1455250)]
+- [2025] **Resilience-based interventions in the public sector workplace: a systematic review** *BMC Public Health* [[paper](https://doi.org/10.1186/s12889-024-21177-2)]
+- [2025] **Investigating Job Satisfaction as a Mediator in the Relationship Between Digital Transformational Leadership and Employee Retention in Public Sector Organizations** *MSA- Management Sciences Journal/MSA-Management Sciences Journal* [[paper](https://doi.org/10.21608/msamsj.2025.404937)]
+- [2025] **Digital Leadership in the Digital Era: A Systematic Literature Review of Organizational and Employee Outcomes** *Open Science Framework* [[paper](https://osf.io/r369p)]
+- [2025] **Bridging the digital divide in office records management: a post-pandemic imperative** *UiTM Institutional Repositories (Universiti Teknologi MARA)* [[paper](https://ir.uitm.edu.my/id/eprint/142373/1/142373.pdf)]
+- [2025] **Servant leadership in the digital age: A conceptual reflection on employee performance in South African municipalities** *International Journal of Development and Sustainability* [[paper](https://doi.org/10.63212/ijds25021801)]
+- [2025] **Digital Dissociation within Platform Capitalism:Silicon Valley Legitimization via Enterprise Social Media** *Research at the University of Copenhagen (University of Copenhagen)* [[paper](https://researchprofiles.ku.dk/da/publications/f61529b6-addc-4508-bcb5-52c65e755765)]
+
+##### 2024
+
+- [2024] **Digital Innovation in Public Administration through Intelligent Public Sector Automation (IPSA): Strategies and Challenges** *Journal of Multimedia Information System* [[paper](https://doi.org/10.33851/jmis.2024.11.4.249)]
+- [2024] **Technology and the Future of Work: Reshaping the Workplace** *Routledge eBooks* [[paper](https://dx.doi.org/10.4324/9781003350224)]
+- [2024] **DEVELOPING A CATERING STRATEGY IN THE CONTEXT OF DIGITALIZATION** *Moscow Economic Journal* [[paper](https://doi.org/10.55186/2413046x_2023_9_1_35)]
+- [2024] **The polyphony of deviance: the impact of deviant workplace behavior on digital transformation** *Transforming Government: People, Process and Policy* [[paper](https://doi.org/10.1108/tg-09-2023-0144)]
+- [2024] **Resilience Through Digital Innovation: Enabling the Twin Transition** [[paper](https://doi.org/10.18690/um.fov.4.2024)]
+- [2024] **Screening the Digital Landscape: Generation Z Insights into Employee Perceptions of Social Media Use in the Workplace** *European Journal of Management Issues* [[paper](https://dx.doi.org/10.15421/192402)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1382,6 +2078,9 @@
 
 ##### 2026
 
+- [2026] **The Fragility of Trust in Digital Workplace Surveillance: Interpersonal and Governance Perspectives** *Surveillance & Society* [[paper](https://doi.org/10.24908/ekgzqd31)]
+- [2026] **SlangLane ? The 2026 State of Internet English, Regional Slang & Workplace Pragmatics Empirical Report (Vol. 6)** *Harvard Dataverse* [[paper](https://doi.org/10.7910/dvn/zx8jt6)]
+- [2026] **Menavigasi Perubahan Sistem Kerja: Pengaruh Kesiapan Digital dan Keterikatan Kerja terhadap Employee Adaptability pada Kementrian Kehutanan** *Journal of Business Economics and Management* [[paper](https://doi.org/10.62379/jbem.v3i2.2151)]
 - [2026] **Digital financial reporting and modern digital audit technologies in the public sector: prospects for increasing transparency and reliability of information** *Scientific Notes of Lviv University of Business and Law* [[paper](https://doi.org/10.66556/2663-0117.52.topolenko-n)]
 - [2026] **Цифрова фінансова звітність і сучасні цифрові технології аудиту в державному секторі: перспективи підвищення прозорості та достовірності інформації** *Scientific Notes of Lviv University of Business and Law* [[paper](https://nzlubp.org.ua/index.php/journal/article/view/2452)]
 - [2026] **Impact of Leadership on Performance Employee (A Case Study on State Bank of India)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23491590)]
@@ -1391,15 +2090,35 @@
 - [2026] **Adoption of Voice Biometrics in the Kuwaiti Public Sector: A Study of User Perceptions and Acceptance Factors** *Journal of Computing and Data Analytics* [[paper](https://doi.org/10.68264/jcda.2026.013)]
 - [2026] **AN EMPIRICAL STUDY OF FINANCIAL AWARENESS AMONG SALARIED WOMEN IN BILASPUR DIVISION** *International Journal of Economic Social Science and Management LAW* [[paper](https://doi.org/10.64751/c4hd4x88)]
 
+##### 2025
+
+- [2025] **Analisis Keterampilan Digital Aparatur Sipil Negara dalam Proses Bisnis Era Industri 4.0: Studi Kualitatif pada Institut Pemerintahan Dalam Negeri (IPDN)** *OIKOS: Jurnal Kajian Pendidikan Ekonomi dan Ilmu Ekonomi* [[paper](https://doi.org/10.23969/oikos.v10i1.17513)]
+
 [⬆ Back to top](#paper-list)
 
 #### Survey
 
 ##### 2026
 
+- [2026] **Digital chikane på arbejdet: Hvordan forebygger vi digital chikane på arbejdspladserne?** *University of Southern Denmark Research Portal (University of Southern Denmark)* [[paper](https://portal.findresearcher.sdu.dk/da/publications/052a9944-1324-4dde-9151-8222a1c47cbe)]
 - [2026] **Types and prevalence of digital harassment from external and unknown individuals and prospective associations with employee health outcomes** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-026-72442-w)]
 - [2026] **Alignment between Curriculum Content and 21st Century Skill Requirements: Perceptions of Social Sciences Graduates at Public Universities in Pakistan** *Journal of Religion and Society* [[paper](https://islamicreligious.com/index.php/Journal/article/view/558)]
+- [2026] **Promoting Sustainable Workplaces through Green Office Initiatives: Insight from Public Sector** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2026.100800660)]
+- [2026] **Digital Onboarding, E-Learning, and Performance Management as Drivers of Employee Digital Competence** *Journal of Policy Options* [[paper](https://resdojournals.com/index.php/jpo/article/view/506)]
 - [2026] **Exploring the Relationship Between HRM, Technology and Behaviours in the Digitalised Public Sector** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003787952-2)]
+- [2026] **The Role of Public Policies in Increasing Women’s Participation in the Labor Market in the Era of Digitalization: A Cross-Country Analysis** *Sustainability Organization Business and Economic Research* [[paper](https://doi.org/10.66414/sober.291167)]
+
+##### 2025
+
+- [2025] **Shaping gender-inclusive space sector in India: policy insights and strategies** *Prace Etnograficzne* [[paper](https://doi.org/10.4467/22999558.pe.25.003.23087)]
+- [2025] **The Impact of Relative Digital Deprivation on the Organizational Digital Capacity** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.14812abstract)]
+- [2025] **Generation Z Performance Management: Challenges And Opportunities In Public Sector Organizations** *Syntax Literate Jurnal Ilmiah Indonesia* [[paper](https://doi.org/10.36418/syntax-literate.v10i7.60351)]
+- [2025] **The coming of the post-digital workplace? A survey of how white-collar workers experience and cope with digital media reliance** *Digital Geography and Society* [[paper](https://doi.org/10.1016/j.diggeo.2025.100121)]
+
+##### 2024
+
+- [2024] **The Digital Paradox: Cyber Harassment of Women in Pakistan under Workplace Harassment Act 2010 and Prevention of Electronic Crime Act 2016** *International Journal for Electronic Crime Investigation* [[paper](https://doi.org/10.54692/ijeci.2024.0804215)]
+- [2024] **Digital Technology: The Impact of Women's Decision to Work from Home in Informal Sector** *Futurity Economics&Law* [[paper](https://doi.org/10.57125/fel.2024.12.25.16)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1410,6 +2129,22 @@
 - [2026] **When Budget Efficiency Constrains Training: Workplace Learning Adaptation in Local Government** *MUQADDIMAH Jurnal Ekonomi Manajemen Akuntansi dan Bisnis* [[paper](https://journal.insyaka.ac.id/index.php/index/article/view/2469)]
 - [2026] **SlangLane Digital Sociology of Work, Remote Team Communication & Async Register Dataset (2026 — Volume 44)** *DataverseNL* [[paper](https://doi.org/10.34894/n6rbge)]
 - [2026] **Work-from-home in the public sector: Perceived benefits, challenges, and policy implications** *Multidisciplinary Reviews* [[paper](https://doi.org/10.31893/multirev.2027242)]
+- [2026] **Data of workplace projects in two organizations, video-recordings and material from digital platform** [[paper](https://doi.org/10.17011/jyx/dataset/110162)]
+- [2026] **Digital Platform Usage and its Influence on Workplace Communication Effectiveness in a Philippine Government Office** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7425618)]
+- [2026] **Is Liverpool AI-Ready? An investigation of public sector organisations in Liverpool City Region** *University of Liverpool* [[paper](https://livrepository.liverpool.ac.uk/3197823)]
+
+##### 2025
+
+- [2025] **Effectiveness of Workplace Mental Health Programs in Reducing Occupational Burnout: A Systematic Review** *Cureus* [[paper](https://doi.org/10.7759/cureus.88715)]
+- [2025] **Cybersecurity Strategies for Industrial Installations in the Critical Infrastructure Sector: Challenges and Solutions** *International Conference on Networks and Cryptology (NETCRYPT)* [[paper](https://doi.org/10.1109/netcrypt65877.2025.11102534)]
+- [2025] **Automating street‐level discretion: A systematic literature review and research agenda** *Policy Studies Journal* [[paper](https://doi.org/10.1111/psj.70024)]
+- [2025] **Human Resources' Strategic Initiatives in the Public Sector: An Explanatory Study** *International Conference on Business and Economics - Hellenic Open University* [[paper](https://eproceedings.epublishing.ekt.gr/index.php/icbe-hou/article/view/8121)]
+
+##### 2024
+
+- [2024] **The need for effective workplace interventions for ethnic minorities living with rheumatological conditions** *Rheumatology* [[paper](https://doi.org/10.1093/rheumatology/keae563)]
+- [2024] **Virtual moral harassment from the perspective of administrative technicians in education at a public education institution** *Manancial - Repositório Digital da UFSM (Universidade Federal de Santa Maria)* [[paper](https://repositorio.ufsm.br/handle/1/33444)]
+- [2024] **Introduction to the economic sector** *Routledge eBooks* [[paper](https://dx.doi.org/10.4324/9781032690278-23)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1426,6 +2161,16 @@
 ##### 2026
 
 - [2026] **Underpaid and Overlooked: The Wage Crisis Facing Young Workers in Australia. Final Report of the Fair Work Project** *University of Melbourne data repository* [[paper](https://doi.org/10.26188/34846290)]
+- [2026] **Constructing English as Employability Capital in Vietnam’s Digital Labour Market: A Corpus-Assisted Analysis of Proficiency, Credentials, and Workplace Tasks** *Dong Thap University Journal of Science* [[paper](https://doi.org/10.52714/dthu.ssh.3662.2059)]
+- [2026] **Digital Workplace Analytics for Employee Mental Health Assessment** *International Conference on ICT for Smart Society (ICISS)* [[paper](https://doi.org/10.1109/iciss71466.2026.11715272)]
+
+[⬆ Back to top](#paper-list)
+
+#### Mechanism
+
+##### 2025
+
+- [2025] **HR practices, boredom, and leadership effects on workplace procrastination: English** *Jurnal Mantik* [[paper](https://iocscience.org/ejournal/index.php/mantik/article/view/6748)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1435,7 +2180,20 @@
 
 ##### 2026
 
+- [2026] **ARTIFICIAL INTELLIGENCE AS A DRIVER OF EFFICIENCY AND SUSTAINABLE GROWTH IN SMALL BUSINESSES AND PRIVATE ENTREPRENEURSHIP** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24644105)]
 - [2026] **Underestimated Impact: How Analogue Card Games Can Foster Digital and AI Competence among SMEs** *Journal of the Association for Information Systems* [[paper](https://aisel.aisnet.org/pacis2026/di_entren/di_entren/12)]
+- [2026] **How do employees in small and medium - sized enterprises perceive and respond to the implementation of artificial intelligence and new technologies in their work environment?** *University Library Linz repository (Johannes Kepler Universitat Linz)* [[paper](https://resolver.obvsg.at/urn:nbn:at:at-ubl:1-108888)]
+
+##### 2025
+
+- [2025] **Aligning HRM practices with generation Y motivational factors in SMEs: A PRISMA systematic review** *Tér - Gazdaság - Ember/Journal of Region, Economy and Society* [[paper](https://doi.org/10.14513/tge-jres.00426)]
+- [2025] **Occupational Safety and Health in the Digital Age: Investigating the impact of digital technologies on workplace safety and health** *Journal of Research in Humanities and Social Science* [[paper](https://doi.org/10.35629/9467-1309396403)]
+- [2025] **ARTIFICIAL INTELLIGENCE IN AGRICULTURE: EMPLOYEES' PERCEPTION OF OCCUPATIONAL HEALTH AND SAFETY RISKS** *Research Journal of Agricultural Science* [[paper](https://doi.org/10.59463/rjas.2026.1.13)]
+- [2025] **From Opportunity to Obstacle: Learners’ Experiences on the Use of Campus Management System** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v4i1.196)]
+
+##### 2024
+
+- [2024] **ADAPTING LEADERSHIP DEVELOPMENT FOR SMES IN THE ERA OF REMOTE WORK FROM THE PERSPECTIVE OF GENERATION Z: MODERN APPROACHES AND CHALLENGES** *Annals of Faculty of Economics* [[paper](https://doi.org/10.47535/1991auoes33(1)071)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1443,11 +2201,39 @@
 
 ##### 2026
 
+- [2026] **Mechanisms for Adapting Relations of Production in the Digital Transformation of Manufacturing SMEs: A Digital Productive Forces Perspective —The Case of Xi'an** *Annals of Economics 经济学年鉴* [[paper](https://doi.org/10.63313/economics.8021)]
 - [2026] **Unlocking Innovative Work Behavior through Artificial Intelligence Capability: The Mediating Roles of Psychological Empowerment and Knowledge Sharing** *International Review of Management and Marketing* [[paper](https://doi.org/10.32479/irmm.24782)]
+- [2026] **Generational AI divide in Indonesian small and medium enterprises** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003590903-7)]
 - [2026] **Navigating the Infrastructure-Innovation Gap** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-0955-0.ch011)]
 - [2026] **INTEGRATING ARTIFICIAL INTELLIGENCE INTO TRAINING PROJECT MANAGEMENT: A CASE STUDY ON THE ROLE OF HUMAN SKILLS** *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)* [[paper](https://hdl.handle.net/10316/124129)]
 - [2026] **Artificial intelligence as a catalyst for leadership transformation and organizational performance in Tunisian SMEs** *Leadership & Organization Development Journal* [[paper](https://doi.org/10.1108/lodj-10-2025-0887)]
 - [2026] **Creative Workforces for Sustainable Futures: An Empowerment Perspective** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i8.136)]
+- [2026] **The Impact of AI-Enabled HRM Practices on Employee Work Engagement: The Moderating Role of Employee Digital Literacy** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i4.220)]
+- [2026] **Employer Branding and Its Impact on Talent Acquisition** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.79977)]
+- [2026] **Articles "Harnessing Spirituality to Combat Workplace Stress" Ritu Saxena, Vibhor Jain DOI 10.52783/jier.v6i1.4117 357 PDF: 402 PDF The Algorithmic Customer: An In-Depth Analysis of the Impact of Artificial Intelligence and Machine Learning on Personalized Marketing Sonal Sharma, Karishma Agarwal, Gourav Kamboj, Esha Mehta, Meenakshi Sharma, Seema Phogat, Sonam Singh 268 PDF: 292 PDF A study on Attitudinal and Emotional loyalty of Tourists towards Ayurvedic Tourism to build Kerala as an international Ayurvedic Tourism Brand Bijoy K P, Mrinmoy Battacharjee 149 PDF: 116 PDF Online Classroom Models and Learning Outcomes in Professional Education: A Quantitative Study of MBA Students Venkatachalam Ramakrishnan, N. Manikandan 123 PDF: 148 PDF Consumer Buying Behavior towards Luxury Branded Durable Goods in Patna City, Bihar, India Anumeha Singh, Anisa Khanam 151 PDF: 155 PDF A Study Of Emotional Intelligence Of Taekwondo Players Mr. Vipin Kumar Gautam, Dr. Madhusudan Chakraborty 132 PDF: 91 PDF A Descriptive Study On Personality Traits And Demographic Profile Of Individuals Using The Big Five Model S. K. Udhaya Jothi, Dr. M. Punitham 112 PDF: 89 PDF Climbing The Ladder: Digital Skills, Mentorship, And Career Growth Of Young Professionals Mrs.G.Vanitha, Dr.R.Ashokkumar2 112 PDF: 60 PDF The Role of Neuromarketing in Enhancing Digital Marketing Effectiveness Dr.V.Mythili, Dr.M.Aruna, Dr Poornima B, Dr. P. Preetha, Ms. Kanidha P 248 PDF: 124 PDF Role Of Brand Equity In Higher Education Ashish Tambe, Dr. Prerna Kumar 135 PDF: 118 PDF From Habermasian Hegemony of the Public Sphere to the Plurality of Digital Spaces: A Critical Sociological Study of the Reproduction of Collective Identities and Social Relations Under the Influence of Communication Technologies Arzazi Mohammad, Housny Hamra 109 PDF: 92 PDF Contribution of Modern Information and Communication Technology in Enhancing the Quality of Accounting Information: A Field Study Salah Haddad, Maamar Riahi 116 PDF: 75 PDF Cultural Roots and Culinary Revival: Integrating Indigenous Practices Into Sustainable Hospitality and Architecture Design Mr. Prashant Singh, Ms. Neha Mishra, Ms. Shrusti Sonker, Mr. Ashutosh Pathak, Mr. Shivansu Sachan, Mr. Ankit Kumar, Mr. Vanshika Srivastava DOI 10.52783/jier.v6i1.4154 125 PDF: 67 PDF Typography Without A Typographer: Reframing Authorship And Creative Agency In Ai-Driven Packaging Design In India Arjita Singh, Tanisha Wadhawan, Dr. Jyoti Agnihotri, Mr. Shivansu Sachan, Mr. Ankit Kumar, Ms. Aishwarya Arya, Ms. Vanshika Srivastava DOI 10.52783/jier.v6i1.4155 135 PDF: 106 PDF Depiction of Id, Ego and Superego in ‘Wuthering Heights’ by Emile Bronte Dr Kiran Mamgain, Ms Lajwanti M., Ms Aakshi Chhetri DOI 10.52783/jier.v6i1.4158 196 PDF: 73 PDF Service Quality and Its Effect on Customer Satisfaction in Digital Banking Mansi Mangla, Akanchha Singh, Sunil Kadyan DOI 10.52783/jier.v6i1.4159 259 PDF: 163 PDF The Role of Education Management Information Systems in Enhancing Academic Performance: A Systematic Review Sunaina Tyagi, Vinod Kumar Jain 221 PDF: 104 PDF Neuromarketing and Consumer Behaviour Mohd Azam, Atul Asthana, Arpit Verma 175 PDF: 117 PDF The Effect of Macroeconomic Factors on the Contribution of Systematic Investment Plans of Mutual Fund Schemes in India Rohini. S, M. Jayanthi DOI 10.52783/jier.v6i1.4162 141 PDF: 67 PDF Greening the Workforce: A Sustainable Human Resources Framework for SMEs through AI and Agile Methodologies Piyush Kumar, Balgopal Singh 98 PDF: 60 PDF Empowering Emotional Well-Being: Generation Z’s Openness to Relationship Support Services Neha Kaushik, Sakshi Kaul 129 PDF: 47 PDF Indian Diaspora and Its Role in Promoting India’s National Interest- An Evaluation Shekhar Choudhary, Parth Sharma 74 PDF: 102 PDF The Rise of Young and First-Time Investors in the Indian Stock Market after the COVID-19 pandemic Manoj Kumar, Deepak Kumar 106 PDF: 151 PDF An Empirical Investigation of Commercial Banks’ Impact on Financial Management, Macroeconomic Factors, And Financial Risks Debendra Shadangi, Sarika, Jalendar Reddy Maligireddy, Nisha K G, L. Vijayakumar, Putti Selvaraj DOI 10.52783/jier.v6i1.4167 125 PDF: 66 PDF The Impact of Digital Marketing Management and Quality of Service on the Sales Performance of Smes in the Digital Age Debendra Shadangi, H. H. Ramesha, Prachita Patil, Naveen Kumar B, L. Vijayakumar, Leelavathi H DOI 10.52783/jier.v6i1.4168 140 PDF: 77 PDF “Examining the Relationship Between Governance Structures and Financial Viability in Health Insurance Companies – An Empirical Study” Rakesh N, Vishal Srivastava DOI 10.52783/jier.v6i1.4174 96 PDF: 39 PDF A Comparative Study Of Depression Among Athletes And Non-Athletes Lokesh Adhikari, Madhusudan Chakraborty DOI 10.52783/jier.v6i1.4175 149 PDF: 84 PDF “A Study on Explainable Artificial Intelligence (AI) Techniques to Increase Transparency in Predictive Analytics for Educ** *Journal of Informatics Education and Research* [[paper](https://doi.org/10.52783/jier.v6i1.4539)]
+- [2026] **Lean in Textile SMES: A Context-Sensitive Framework and Progressive Roadmap With Lean 4.0 Enablers** *Sciendo eBooks* [[paper](https://doi.org/10.2478/9788368412086-025)]
+- [2026] **Editorial: Global excellence in sustainability: Europe** *Frontiers in Sustainability* [[paper](https://doi.org/10.3389/frsus.2026.1784792)]
+
+##### 2025
+
+- [2025] **Correction: Development, implementation, and evaluation of a flagship simulation-based capstone course for graduating medical students in the Middle East** *Frontiers in Medicine* [[paper](https://doi.org/10.3389/fmed.2025.1750655)]
+- [2025] **Enhancing Employee Productivity and Satisfaction in Malaysian SMEs Using Explainable AI-Based Predictive Modeling** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2025.910000086)]
+- [2025] **Editorial: 38–3 and future special issue on inclusive entrepreneurship: a way forward to overcome marginalization among Latin American entrepreneurs** *Academia Revista Latinoamericana de Administración* [[paper](https://doi.org/10.1108/arla-08-2025-377)]
+- [2025] **Modeling AI Adoption in SMEs for Sustainable Innovation: A PLS-SEM Approach Integrating TAM, UTAUT2, and Contextual Drivers** *Sustainability* [[paper](https://doi.org/10.3390/su17156901)]
+- [2025] **Strategic Planning as a Mediating Mechanism Between Strategic Thinking, Strategic Innovation, and Women-Owned SME Performance in Pakistan** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v4i1.337)]
+- [2025] **Harnessing Artificial Intelligence for Workplace Productivity and Human Capital Development among SMEs in the Philippines: Insights from the IT-BPM Sector** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5034010)]
+- [2025] **SME digitalisation in the EU: trends, policies and impacts** [[paper](https://doi.org/10.2806/8684886)]
+- [2025] **ROADMAP FOR SUSTAINABLE MANUFACTURING IN THE INDUSTRY 4.0 AND 5.0 ERA: CONCEPTS, METRICS, AND OPPORTUNITIES FOR SMES** *Conference on the Anniversary of the Association of Production Engineering of Serbia* [[paper](https://doi.org/10.46793/icpes25.529k)]
+- [2025] **Technology Adoption in Large Legacy Enterprises Through Motivation and Training** *DiVA (Blekinge Institute of Technology)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:bth-28923)]
+
+##### 2024
+
+- [2024] **Construction and validation of an instrument to explore prospects and challenges of Campus Management System** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v3i4.151)]
+- [2024] **The Gig Economy and Automation: Implications for Human Resource Management in Pakistan** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v3i3.90)]
+- [2024] **AI-Enhanced Network Optimization for Electric Vehicle Charging Infrastructure Expansion in the United States Using Graph Theory and Demand Analytics** *Journal of Engineering and Computational Intelligence Review* [[paper](https://doi.org/10.63544/vtxg9k76)]
+- [2024] **Balancing Immersion and Simplicity: Unlocking Extended Reality’s Potential for Dynamic Learning in Industries** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-031-65400-8_22)]
+- [2024] **RPA as a Challenge Beyond Technology: Self-Learning and Attitude Needed for Successful RPA Implementation in the Workplace** *Journal of the Knowledge Economy* [[paper](https://doi.org/10.1007/s13132-024-01865-5)]
+- [2024] **Review of enablers and barriers of sustainable business practices in SMEs** *Journal of Economy and Technology* [[paper](https://doi.org/10.1016/j.ject.2024.03.005)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1456,6 +2242,26 @@
 ##### 2026
 
 - [2026] **Generative AI, Digitally Delivered Services and Global Competitiveness: Productivity, Labour Reallocation and Trade Policy** *Ovidius University Annals Economic Sciences Series* [[paper](https://doi.org/10.61801/ouaess.2026.1.44)]
+
+##### 2024
+
+- [2024] **Digital solutions for workplace safety: An empirical study on their adoption in Italian metalworking SMEs** *Safety Science* [[paper](https://doi.org/10.1016/j.ssci.2024.106598)]
+
+[⬆ Back to top](#paper-list)
+
+#### Survey
+
+##### 2026
+
+- [2026] **The Impact of Digital Internal Communication on Employee Engagement: Evidence from SMEs** *Library Progress (International)* [[paper](https://bpasjournals.com/library-science/index.php/journal/article/view/4407)]
+
+[⬆ Back to top](#paper-list)
+
+#### Systems
+
+##### 2026
+
+- [2026] **The Role of Maternal-Fetal Attachment and Psychological Well-being in Infant Neurodevelopment** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v5i2.250)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1474,6 +2280,17 @@
 ##### 2026
 
 - [2026] **Cohort Profile Update: COVIDMENT: COVID-19 cohorts on mental health across six nations** *International Journal of Epidemiology* [[paper](https://doi.org/10.1093/ije/dyag233)]
+
+[⬆ Back to top](#paper-list)
+
+#### Theory
+
+##### 2025
+
+- [2025] **Algorithmic Management in Norway's Logistics Sector Balancing Efficiency and Responsible Digitalisation** *NVA (Nasjonalt vitenarkiv)* [[paper](https://nva.sikt.no/registration/019c4d309c49-c5460ed3-fe0b-45eb-b672-cf3f6639fcf8)]
+- [2025] **Leveraging IoT technologies to Enhance Employee Productivity and well- being in HRM: Ethical and Privacy considerations** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5190427)]
+- [2025] **Upphandling av immersiv teknik för utbildningsändamål : exemplet virtuellt slakteri** *RISE Research Institutes of Sweden DiVA Portal* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:ri:diva-79053)]
+- [2025] **The Value of Healthcare** *Åbo Akademi University Research Portal* [[paper](https://urn.fi/urn:isbn:978-952-12-4598-5)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1547,6 +2364,10 @@
 
 ##### 2026
 
+- [2026] **GENERATION Z IN THE WORKPLACE: TRANSFORMING THE FUTURE OF HUMAN RESOURCE MANAGEMENT** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftms2b3c8)]
+- [2026] **Digital Transformation and The Future of Human Resource Management** *International Journal of Advanced Multidisciplinary Application* [[paper](https://doi.org/10.67560/ijama.vol.3.issue.11.008)]
+- [2026] **Pengaruh Talent Management dan Employee Engagement Terhadap Kompetensi Digital Karyawan di Era Transformasi Digital pada PT.ISS INDONESIA** *Journal of Business Economics and Management* [[paper](https://doi.org/10.62379/jbem.v3i2.2216)]
+- [2026] **Generation Z in the Workplace: Expectations, Work Values, and Psychological Adjustment** *Akademik Tarih ve Dusunce Dergisi* [[paper](https://doi.org/10.46868/atdd.2026.1286)]
 - [2026] **Digital Skills Are Not Enough: Digital–Human Capability Profiles and Employee Resilience in the Changing Workplace** *Merits* [[paper](https://doi.org/10.3390/merits6040031)]
 - [2026] **The Impact of AI Literacy on Employee Career Resilience and Adaptability in the Workplace** *International Journal of Versatile Research and Analysis* [[paper](https://doi.org/10.56975/ijvra.v4i10.711798)]
 - [2026] **Redefining Talent Management for the Modern Service Sector** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-0955-0.ch005)]
@@ -1569,6 +2390,7 @@
 - [2026] **How Technological Transformation Reshapes Employment** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22833898)]
 - [2026] **How Job Analysis Improves Recruitment, Workforce Planning and Job Performance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22957374)]
 - [2026] **ANALISIS GAYA KEPEMIMPINAN KEPALA SEKOLAH DALAM MENINGKATKAN KINERJA GURU DI SD NEGERI** *LEARNING Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran* [[paper](https://doi.org/10.51878/learning.v6i4.13850)]
+- [2026] **Digital Leadership and Employee Resilience in Hybrid Workplaces** [[paper](https://doi.org/10.59646/804/13)]
 - [2026] **Talent management in the context of AI adoption: implications for talent and firms** *Personnel Review* [[paper](https://doi.org/10.1108/pr-11-2025-1289)]
 - [2026] **Penguatan Keterampilan Teknis Digital Dan Literasi Digital Bagi Pekerja Migran Indonesia Di Kuala Lumpur, Malaysia** *Interdisciplinary Explorations in Research Journal* [[paper](https://doi.org/10.62976/ierj.v4i2.2036)]
 - [2026] **Integrating Sustainability into Workforce Management** *NLDIMSR Innovision Journal of Management Research* [[paper](https://doi.org/10.31794/nldimsr.8.1.2024.13-32)]
@@ -1597,15 +2419,50 @@
 - [2026] **The Importance of Education for Successful Digital Transformation of Work** *Review of Socio-Economic Perspectives* [[paper](https://doi.org/10.2478/rsep-2026-0004)]
 - [2026] **O uso da tecnologia na gestão de pessoas: avanços e desafios.** *Revista fisio&terapia.* [[paper](https://doi.org/10.69849/x7pr2p98)]
 - [2026] **DETERMINAN USE BEHAVIOR DALAM ADOPSI SISTEM INFORMASI MANAJEMEN: IMPLIKASI PEDAGOGIS DALAM PEMBELAJARAN TEKNOLOGI PERKANTORAN** *EDUTECH Jurnal Inovasi Pendidikan Berbantuan Teknologi* [[paper](https://doi.org/10.51878/edutech.v6i3.12131)]
+- [2026] **NEEDS FOR WORKPLACE LEARNING IN SALES** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.0318)]
 - [2026] **HUMAN RESOURCE PRACTICES AND EMPLOYEE ENGAGEMENT IN DIGITALLY TRANSFORMING WORK ENVIRONMENTS: PERSPECTIVES ON DIGITAL CULTURE, ETHICS, AND SOCIETAL CHANGE** *Research* [[paper](https://doi.org/10.5281/zenodo.20379339)]
 - [2026] **ARTIFICIAL INTELLIGENCE, GIG WORK AND WORKPLACE CULTURE: RETHINKING TALENT ACQUISITION IN A TRANSFORMING SOCIETY** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20341259)]
 - [2026] **Employee Adaptation To Artificial Intelligence In The Workplace: A Phenomenological Study In South Sulawesi Companies** *Economics and Business Journal (ECBIS)* [[paper](https://ecbis.net/index.php/go/article/view/379)]
 - [2026] **Wellbeing, Energy, and Work Functioning Among Autistic and ADHD Employees: A Mixed-Methods Longitudinal Study of the Hybrid Digital Support Tool Brain in Hand** [[paper](https://doi.org/10.31234/osf.io/gd6rt_v1)]
 - [2026] **Urgensi Penerapan Manajemen SDM Pada Generasi Z Dalam Meningkatkan Karier di Masa Depan** *Jurnal Bisnis Dan Kajian Strategi Manajemen* [[paper](https://doi.org/10.35308/jbksm.v10i1.15265)]
+- [2026] **Navigating Digital Transformation in Human Resource Management** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20781156)]
+- [2026] **DIGITAL TRANSFORMATION AND EMPLOYEE ADAPTABILITY: A STUDY OF PSYCHOLOGICAL FACTORS INFLUENCING WORKPLACE INNOVATION** *World Psychology* [[paper](https://ejournal.staialhikmahpariangan.ac.id/journal/index.php/wp/article/view/1245)]
+- [2026] **Digital and Artificial Intelligence (AI) Led Transformations at Workplace: A Case of Grievance Handling Mechanism** *ANWESH: International Journal of Management & Information Technology* [[paper](https://doi.org/10.21863/anwesh/2026.11.2.007)]
+- [2026] **Digital Management of Employee Motivation in Labor Conflict Resolution** *Electronic Odessa National Economic University Institutional Repository (Odessa National Economic University)* [[paper](https://dspace.oneu.edu.ua/handle/123456789/21064)]
 
 ##### 2025
 
+- [2025] **How HR Adopts to AI Automation and the Digital Workplace: A Pathway to Talent Transformation** [[paper](https://doi.org/10.17492/jpi/icisi2025/251240)]
+- [2025] **An Analysis of Digital Transformation and Remote Work in Connection with Ethical Issues in Virtual HR Management** *International Journal of Innovative Science and Research Technology (IJISRT)* [[paper](https://doi.org/10.38124/ijisrt/25dec965)]
 - [2025] **The Impact of Artificial Intelligence on Enterprise Decision-Making Process** [[paper](https://arxiv.org/abs/2512.02048)]
+- [2025] **The Role of Human Resource Management in Improving Employee Engagement in the Digitalization Era** *Indonesian Journal of Banking and Financial Technology* [[paper](https://doi.org/10.55927/fintech.v3i4.174)]
+- [2025] **From Tradition to Transformation: Exploring the Link Between Employee Technology Adoption and Workplace Digitalization** *International Journal of Sciences and Innovation Engineering* [[paper](https://ijsci.com/index.php/home/article/view/787)]
+- [2025] **Digital Transformation of Healthcare Facility Management Services** *WORLD SCIENTIFIC eBooks* [[paper](https://doi.org/10.1142/9789819813506_0005)]
+- [2025] **Advances in Human Capital Management: Resources for Modern Work Environments** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2025.74121)]
+- [2025] **Workplace technology adoption and organizational change in Nigerian customs service** *Journal of Commerce, Management, and Tourism Studies* [[paper](https://doi.org/10.58881/jcmts.v4i2.368)]
+- [2025] **Evaluating the long-term impact of art therapy on stress management and employee performance in sustainable workplace wellness programs** *International Journal of ADVANCED AND APPLIED SCIENCES* [[paper](https://doi.org/10.21833/ijaas.2025.09.004)]
+- [2025] **The integration of artificial intelligence in human resource management for sustainable workplaces: Exploring its impact, opportunities, and ethical challenges** *International Journal of Research in Human Resource Management* [[paper](https://doi.org/10.33545/26633213.2025.v7.i2a.316)]
+- [2025] **ORGANIZATIONAL BEHAVIOR POST-PANDEMIC: THE CHANGING DYNAMICS OF EMPLOYEE ATTITUDES AND WORKPLACE CULTURE IN PAKISTAN** *Al-Aasar* [[paper](https://doi.org/10.63878/aaj549)]
+- [2025] **ANALISIS PENGARUH MANAJEMEN PELATIHAN BERKELANJUTAN, ORGANIZATIONAL CULTURE DAN DIGITAL PERFORMANCE MANAGEMENT TERHADAP KINERJA KARYAWAN** *JURNAL LENTERA BISNIS* [[paper](https://doi.org/10.34127/jrlab.v14i2.1553)]
+- [2025] **The role of digital communication tools in increasing occupational health and safety awareness** *Jurnal Konseling dan Pendidikan* [[paper](https://doi.org/10.29210/1146200)]
+- [2025] **Transformasi Digital dan Dinamika Budaya Kerja Karyawan di Era Hybrid Workplace** *Nusantara Technology and Engineering Review* [[paper](https://doi.org/10.55732/6vzm7z33)]
+- [2025] **Digital Wellness Programs in the Workplace: Meta-Review** *Journal of Medical Internet Research* [[paper](https://doi.org/10.2196/70982)]
+- [2025] **Unveiling the Subjective Experiences of IT Managers in Facing Technological Changes in the Digital Era** *Journal of Multidisciplinary Research and Innovation* [[paper](https://journals.ai-mrc.com/index.php/jmri/article/view/193)]
+- [2025] **Digital health readiness – insights from healthcare leaders in operational management: a cross-sectional survey** *BMC Health Services Research* [[paper](https://doi.org/10.1186/s12913-024-12129-y)]
+- [2025] **Duelling Dialogue : Pairwise Comparison in Academic Workplace Management and Change** *Helda - University of Helsinki Institutional Repository* [[paper](https://hdl.handle.net/10138/624492)]
+- [2025] **OSH pulse 2025: occupational safety and health in the era of climate and digital change: report** [[paper](https://doi.org/10.2802/0978422)]
+- [2025] **Pengaruh Transformasi Digital terhadap Efektivitas MSDM di Era Industri 4.0** *Profit: Jurnal Manajemen, Bisnis dan Akuntansi* [[paper](https://doi.org/10.58192/profit.v4i1.2946)]
+
+##### 2024
+
+- [2024] **PROSPECTS FOR IMPLEMENTING DIGITAL TOOLS FOR HEALTH PROMOTION IN THE WORKPLACE** *Clinical and Preventive Medicine* [[paper](https://doi.org/10.31612/2616-4868.7.2024.14)]
+- [2024] **Conglomeration, Digital Disruption, and COVID-19: Upheaval-Driven Changes to the Roles of U.S. Local Television News Directors** *Electronic News* [[paper](https://doi.org/10.1177/19312431241293468)]
+- [2024] **Employee Monitoring Technologies and the Boundaries of Workplace Privacy** *International Academic Journal of Organizational Behavior and Human Resource Management* [[paper](https://doi.org/10.71086/iajobhrm/v11i2/iajobhrm1106)]
+- [2024] **Demand for digital skills, skill gaps and graduate employability: Evidence from employers in Malaysia** *F1000Research* [[paper](https://doi.org/10.12688/f1000research.148514.1)]
+- [2024] **OPTIMIZATION OF WORKER WORK ENVIRONMENT, ROBOTS, AND MARKETING STRATEGY: THE IMPACT OF DIGITAL-BASED SPATIOTEMPORAL DYNAMICS ON HUMAN RESOURCE MANAGEMENT (HRM)** *Journal of Jabar Economic Society Networking Forum* [[paper](https://jesocin.com/index.php/jesocin/article/view/15)]
+- [2024] **Recruitment and Training and the Dynamics of Digitalization** *Topics in Mining, Metallurgy and Materials Engineering* [[paper](https://doi.org/10.1007/978-3-031-35479-3_8)]
+- [2024] **Revisiting the role of HR in the age of AI: bringing humans and machines closer together in the workplace** *Frontiers in Artificial Intelligence* [[paper](https://doi.org/10.3389/frai.2023.1272823)]
+- [2024] **The role of technology in transforming leadership management practices** *Multidisciplinary Reviews* [[paper](https://doi.org/10.31893/multirev.2024066)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1613,6 +2470,21 @@
 
 ##### 2026
 
+- [2026] **Digital Leadership and Employee Performance in the Era of Workplace Transformation: Examining the Mediating Role of Employee Engagement** *Inkubis: Jurnal Ekonomi dan Bisnis* [[paper](https://doi.org/10.59261/inkubis.v8i4.599)]
+- [2026] **Digital Workplace and Employee Well-Being: A Systematic Review of the Relationship Between Digital Technology, Technostress and Work-Life Balance - A Conceptual Article Based on an Integrative Synthesis of Published Research** *International Journal of Creative and Open Research in Engineering and Management* [[paper](https://doi.org/10.55041/ijcope.ngtdac.004)]
+- [2026] **HUMAN RESOURCE MANAGEMENT AND HUMAN CAPITAL PLANNING IN THE DIGITAL ECONOMY: EVIDENCE FROM UZBEKISTAN** *Arabian journal of science.* [[paper](https://www.arabianjournalofscience.com/index.php/ajsi/article/view/1762)]
+- [2026] **Workplace Mental Health Support Ecosystem: Counseling and Psychological Interventions for Employee Well-Being** *Coution journal of counseling and education* [[paper](https://doi.org/10.47453/coution.v7i2.4670)]
+- [2026] **HR FOR THE DIGITAL AGE: TRANSFORMING THE WORKPLACE WITH TECHNOLOGY** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25323076)]
+- [2026] **ADAPTING AND UPDATING COM-B–BASED TEXT MESSAGE PROMPTS TO PROMOTE ENGAGEMENT WITH PAIN-AT-WORK: A WORKPLACE DIGITAL INTERVENTION TO SUPPORT SELF-MANAGEMENT OF CHRONIC PAIN IN THE WORKPLACE** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2026.0667)]
+- [2026] **Employee Adaptability In The Digital Workplace: A Systematic Literature Review Of Individual And Organizational Determinants** *Jurnal Manajemen dan Kewirausahaan (JUMAWA)* [[paper](https://abadiinstitute.org/index.php/jumawa/article/view/496)]
+- [2026] **Mental Health in the Workplace** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003740339-12)]
+- [2026] **Preserving Tillit in the Automated Workplace: A Sociological and Organizational Psychology Analysis of Algorithmic Management in Scandinavian Enterprises** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23981702)]
+- [2026] **HUMAN-CENTRED CHANGE MANAGEMENT IN CAD/PLM TRANSFORMATION PROJECTS: A FRAMEWORK FOR THE SUSTAINABLE ADOPTION OF DIGITAL ENGINEERING TECHNOLOGIES** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2026.1930)]
+- [2026] **Digital Leadership and Employee Productivity: Exploring the Role of Technology-Driven Management Practices** *International Journal of Data Science and IoT Management System* [[paper](https://doi.org/10.64751/ijdim.2026.v5.n4.1522)]
+- [2026] **Disaggregating workplace domination: supervision, governance, and ownership** *New Political Economy* [[paper](https://doi.org/10.1080/13563467.2026.2759585)]
+- [2026] **Environmental Sustainability in the Workplace: Advances in Theory, Methods, and Practice** [[paper](https://doi.org/10.1093/oso/9780197817322.001.0001)]
+- [2026] **Reimagining understandings of technological transformation: Problematising hospitality workforce research in the age of digital change** *Annals of Tourism Research* [[paper](https://doi.org/10.1016/j.annals.2026.104317)]
+- [2026] **Formation of a flexible system for developing personnel digital competences in the digital economy** *Scientific Notes of Lviv University of Business and Law* [[paper](https://doi.org/10.66556/2663-0117.53.sufelyak-m)]
 - [2026] **THE IMPACT OF DIGITAL WORKPLACE, DIGITAL FATIGUE, DIGITAL MINIMALISM ON EMPLOYEE PRODUCTIVITY IN THE BANKING INDUSTRY IN GREATER JAKARTA** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23120060)]
 - [2026] **AI-ENABLED HUMAN RESOURCE MANAGEMENT PRACTICES AND EMPLOYEE PERFORMANCE: THE MEDIATING ROLE OF EMPLOYEE ADAPTABILITY IN THE DIGITAL WORKPLACE** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.vi.2137)]
 - [2026] **Historical Origins of Workplace Monitoring: From Ancient Oversight to Digital Taylorism** *Z Problematyki Prawa Pracy i Polityki Socjalnej* [[paper](https://doi.org/10.31261/zpppips.2026.24.05)]
@@ -1652,6 +2524,7 @@
 - [2026] **Human Resource Management in the Digital Workplace: Strategies for Employee Engagement, Well-Being and Organizational Performance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23831463)]
 - [2026] **The Transformation of Strategic Management in The Digital Age: The Impact of Digital Platforms and Data Analytics** *African Journal Of Applied Research* [[paper](https://doi.org/10.26437/mhka7r29)]
 - [2026] **How can occupational health and safety research adapt to the age of artificial intelligence?** *PubMed* [[paper](https://pubmed.ncbi.nlm.nih.gov/42879232)]
+- [2026] **Organizational Behavior in Transition: Leadership, Trust, and Workplace Relationships** *Bidge Yayınları eBooks* [[paper](https://doi.org/10.70269/ovmkmqx52zad)]
 - [2026] **Digital Workplace Technologies and Organizational Structure at HCL Company** *International Journal of Data Science and IoT Management System* [[paper](https://doi.org/10.64751/ijdim.2026.v5.n3.1315)]
 - [2026] **LEADERSHIP COMMUNICATION IN DIGITAL AND AI-ENABLED WORKPLACES: A SCOPING REVIEW** *Journal of Information System and Technology Management* [[paper](https://doi.org/10.35631/jistm.1144031)]
 - [2026] **Competency Gaps between the 2004 Office Technology and Management Curriculum and Contemporary Workplace Requirements** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22870650)]
@@ -1682,6 +2555,8 @@
 - [2026] **One-day gender champions raining for small and medium enterprises in Ethiopia and Tanzania** *CGSPace A Repository of Agricultural Research Outputs (Consultative Group for International Agricultural Research)* [[paper](https://hdl.handle.net/10568/185608)]
 - [2026] **FROM CXO INTENT TO ENTERPRISE REALITY: A PRACTITIONER FRAMEWORK FOR AI GOVERNANCE AND ADOPTION READINESS ACROSS MULTI-COUNTRY BUSINESS OPERATIONS** *Transformative Education A Multidisciplinary Journal* [[paper](https://temjournals.com/temj/index.php/index/article/view/859)]
 - [2026] **Editorial: Promoting mental health among healthcare professionals** *Frontiers in Psychiatry* [[paper](https://doi.org/10.3389/fpsyt.2026.1985585)]
+- [2026] **Beyond Digital Transformation: A Qualitative Thematic Analysis of Inclusive HR Resilience, Change Management, and Talent Sustainability in the Age of AI** *Jurnal Manajemen dan Kewirausahaan (JUMAWA)* [[paper](https://abadiinstitute.org/index.php/jumawa/article/view/494)]
+- [2026] **Acceptance of Digital Technologies in Polish Logistics Companies – Managing Technological Change and Digital Security in Light of the UTAUT** *EUROPEAN RESEARCH STUDIES JOURNAL* [[paper](https://doi.org/10.35808/ersj/4615)]
 - [2026] **Bridging the Digital Divide: Reimagining HRM Education for an AI-Driven Workplace** *TEM Journal* [[paper](https://doi.org/10.18421/tem153-80)]
 - [2026] **Digitalisation as a driver of psychosocial risks in post-pandemic workplaces with implications for psychosocial risk management** *Proceedings of the Estonian Academy of Sciences* [[paper](https://doi.org/10.3176/proc.2026.3.08)]
 - [2026] **The Dynamics of Interaction and the Meaning of Presence in a Digital Work Environment: Efforts to Maintain Human Values in the Modern Workplace** *International Journal Administration Business and Organization* [[paper](https://doi.org/10.61242/ijabo.26.638)]
@@ -1744,6 +2619,7 @@
 - [2026] **Unpacking the Link between e-HRM and Organizational Performance in Healthcare Industry: Organizational Culture and Organizational Politics as Mediating Mechanisms** *International Journal of Business and Management Sciences* [[paper](https://doi.org/10.63468/ijbms.7.5.08)]
 - [2026] **ПІДВИЩЕННЯ ЕФЕКТИВНОСТІ АВТОСЕРВІСНОГО ОБСЛУГОВУВАННЯ ТРАНСПОРТНИХ ЗАСОБІВ В УМОВАХ СУЧАСНИХ СТО** *Herald of Khmelnytskyi National University Technical sciences* [[paper](https://doi.org/10.31891/2307-5732-2026-367-26)]
 - [2026] **Responsible Artificial Intelligence for Managing Vocational Certificate Education in Thailand** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21712083)]
+- [2026] **Impact of Changing Work-Demands on Work-Life Balance in the Era of Digitalization: Exploring the Path of a Sustainable Future** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-27166-2_12)]
 - [2026] **Organizing work processes in the workplace amid a company’s digital transformation abstract** *Economic Herald of SHEI USUCT* [[paper](https://doi.org/10.32434/2415-3974-2026-23-1-257-265)]
 - [2026] **Rethinking Workplace Training: Artificial Intelligence, Digital Ecosystems, and Emerging Talent Development Practices** *Digital Education Review* [[paper](https://doi.org/10.1344/der.2026.49.79-94)]
 - [2026] **DIGITAL TRANSFORMATION AND ORGANIZATIONAL CULTURE IN HUMAN RESOURCE MANAGEMENT: DRIVERS OF WORKFORCE EVOLUTION** *Research* [[paper](https://doi.org/10.5281/zenodo.21707552)]
@@ -1771,6 +2647,7 @@
 - [2026] **AI-Driven Personalised Marketing Tools and Their Influence on Work-Life Balance and Technostress among Marketing Professionals: A Theoretical Perspective** *International Journal on Science and Technology* [[paper](https://doi.org/10.71097/ijsat.v17.i2.11276)]
 - [2026] **Foundation of Organizational Behaviour: Understanding People and Performance by Dr. Rahul Pathak, Ms. Nishita Patel, and Mr. Vipul Sharma** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20926981)]
 - [2026] **Impact of Remote Working on Employee Productivity** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/irev9i12-1719276)]
+- [2026] **Organizational Psychology and Workplace Behavior: Theoretical and Empirical Perspectives** [[paper](https://doi.org/10.59646/714/10)]
 - [2026] **Beyond the scale: exploring the role of social media engagement in enhancing adherence within a workplace weight management program** *Proceedings of The Nutrition Society* [[paper](https://doi.org/10.1017/s0029665126102638)]
 - [2026] **MANAGERIAL LEADERSHIP QUALITIES AS A DETERMINANT OF CONFLICT MANAGEMENT IN THE MODERN DIGITAL AND BEHAVIORAL BUSINESS ENVIRONMENT** *Proceedings of Scientific Works of Cherkasy State Technological University Series Economic Sciences* [[paper](https://doi.org/10.24025/2306-4420.79(2).2026.358468)]
 - [2026] **Inclusive algorithmic work design: the moderating role of DEI interventions and diversity-supportive culture in AI-driven workplace transformation** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.1833850)]
@@ -1786,6 +2663,105 @@
 - [2026] **Social Issues in Nepal (2018–2026) Affecting Human Resource Practices at The Organizational and Societal Level** *SADGAMAYA.* [[paper](https://doi.org/10.3126/sadgamaya.v3i1.94075)]
 - [2026] **Shifting of HR Functions: From Traditional to Post Modern Concept in Hospitality Industry in Nepal** [[paper](https://doi.org/10.33774/coe-2026-3ghkn)]
 - [2026] **IMPLEMENTASI MANAJEMEN PENDIDIKAN DALAM PENGELOLAAN PROGRAM TEACHING FACTORY KOLABORASI DI SMK MUHAMMADIYAH 2 PEKANBARU** *Pendas Jurnal Ilmiah Pendidikan Dasar* [[paper](https://journal.unpas.ac.id/index.php/pendas/article/view/46733)]
+- [2026] **Perception and Management of Work Interruptions among Digital Business Professionals: An Updated Study** *Lecture Notes in Information Systems and Organisation* [[paper](https://doi.org/10.1007/978-3-032-08489-7_21)]
+- [2026] **Innovative Workplace Designs: Prioritizing Employee Well-Being and Knowledge Sharing** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-16620-3_10)]
+- [2026] **The Algorithmic Gaze: Power, Surveillance, and Despotism in the Digital Workplace** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-4531-4.ch011)]
+- [2026] **Reimagining HRM through Digital Transformation: The Role of Technology in Modern Workplaces** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19815896)]
+- [2026] **Reimagining Management and Innovation: Strategies for Digital Finance, E-Commerce, and Sustainable HR** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003684497-26)]
+- [2026] **FROM EFFICIENCY TO EMPATHY: RECONSTRUCTING TECHNOLOGY MANAGEMENT THROUGH A HUMANITIES APPROACH IN THE DIGITAL WORK ENVIRONMENT** *Journal Informatic, Education and Management (JIEM)* [[paper](https://jurnal.stmikiba.ac.id/index.php/jiem/article/view/328)]
+- [2026] **A STUDY ON CHANGE MANAGEMENT PRACTICES FOR FUTURE READY HR WITH REFERENCE TO PNC INFRATECH** *ETDT* [[paper](https://doi.org/10.65713/etdtv2i203)]
+- [2026] **Change Management and Digital Leadership** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003602811-9)]
+- [2026] **Leadership in the Age of Automation: Transforming Managerial Roles in a Digitally Driven Workplace** *International Journal of Research & Technology* [[paper](https://ijrt.org/j/article/view/1045)]
+- [2026] **IMPACT OF DIGITAL TECHNOLOGIES (IOT/AI) ON WORKPLACE SAFETY IN SAUDI INDUSTRIES** *Veredas do Direito Direito Ambiental e Desenvolvimento Sustentável* [[paper](https://doi.org/10.18623/rvd.v23.5049)]
+- [2026] **When Digital Transformation Helps and Hurts: Balancing Technological Innovation, Green HRM, and Employee Green Behaviour for Sustainable Workplace Development** *Periodicals of Management Studies* [[paper](https://doi.org/10.65181/poms.06.01.0110)]
+- [2026] **Digital Transformation and Remote Work: An Empirical Analysis of Management Effectiveness, Employee Engagement, and Organizational Performance** *International and Comparative Corporate Law Journal* [[paper](https://icclj.com/index.php/j/article/view/25)]
+- [2026] **Homo Agenticus in the Age of Agent-Based AI: Rethinking Management in the Context of Digital Transformation** [[paper](https://doi.org/10.33920/igt-1-2603-05)]
+- [2026] **Cross-Cultural Management in Flexible Work Arrangements** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003477723-11)]
+- [2026] **Digital transformation of the HR management system of a manufacturing company** *RUDN Journal of Economics* [[paper](https://doi.org/10.22363/2313-2329-2025-33-4-789-802)]
+- [2026] **Smart and Hybrid Workplaces from the Perspective of Municipal Employees:Preferences and Experiences in Office- and Home-Workplaces** *TU/e Research Portal* [[paper](https://research.tue.nl/en/publications/c057d388-c307-4870-951f-2958cdf9a314)]
+- [2026] **Integrating AI into the Baby Boomer & Gen X workplace** *Development in Learning Organizations An International Journal* [[paper](https://doi.org/10.1108/dlo-01-2026-0049)]
+- [2026] **Cyber Threat Response and Cyber Protection Management Using AI-Driven Platforms at Workplace and Organisations** *Cultura* [[paper](https://culturajournal.com/submissions/index.php/ijpca/article/view/2260)]
+- [2026] **Resilience of Alpha Generation: Digital Resiliency, Organizational Culture, and Talent Management** *International Journal Of Science, Technology & Management* [[paper](https://doi.org/10.46729/ijstm.v7i1.1403)]
+- [2026] **Digital Taylorism and Algorithmic Management within Food Logistics : A qualitative study on workers resistance and agency** *DiVA - Södertörn University (Södertörns högskola)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:sh:diva-60263)]
+- [2026] **Employee Psychology and Behavior in Human-Machine Collaboration, Algorithm Management, and Digital Workforce Scenarios** *Journal of Human Resource Development* [[paper](https://doi.org/10.23977/jhrd.2026.080104)]
+- [2026] **STRATEGIC HUMAN RESOURCE MANAGEMENT IN THE FUTURE OF WORK: A SYSTEMATIC REVIEW OF DIGITAL TRANSFORMATION, INCLUSION, AND SUSTAINABILITY** *Journal of Business Management and Accounting* [[paper](https://doi.org/10.32890/jbma2026.16.1.4)]
+- [2026] **Managing planned organizational change: A closer look at change organizations, change management practices and organizational change capability** *UTUPub (University of Turku)* [[paper](https://www.utupub.fi/handle/11111/26407)]
+- [2026] **Human Capital Management & Transformations in Systems, Practices, and Policies** *Journal of Interdisciplinary and Multidisciplinary Research* [[paper](https://doi.org/10.63148/01.2026048)]
+- [2026] **Addressing Workplace Discrimination, Labor Disputes, and Cybercrime in Modern Employment Practices: Navigating Legal Challenges in HR** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-9215-8.ch005)]
+
+##### 2025
+
+- [2025] **Leveraging digital transformation in hybrid workplaces: current landscape, underlying challenges, and future prospects** *Frontiers in Human Dynamics* [[paper](https://doi.org/10.3389/fhumd.2025.1622625)]
+- [2025] **THEORETICAL FOUNDATIONS OF PERSONNEL MANAGEMENT IN THE CONTEXT OF DIGITALIZATION** *Łódzkie Studia Humanistyczne* [[paper](https://doi.org/10.32782/2956-333x/2025-3-15)]
+- [2025] **Digital Technologies for Sustainable Construction Project Management: A Systematic Review of Benefits and Challenges** *Sustainability* [[paper](https://doi.org/10.3390/su172411247)]
+- [2025] **Psychological Stress and Job Insecurity in Tech-Enabled Workplaces** *ACADEMIA International Journal for Social Sciences* [[paper](https://doi.org/10.63056/academia.4.4.2025.1536)]
+- [2025] **The Impact of Digital Transformation on Business Continuity Management: Redefining Corporate Strategies for Resilience** *International Journal of Accounting and Economics Studies* [[paper](https://doi.org/10.14419/4189zh28)]
+- [2025] **LEARNING IN TIMES OF DIGITALIZATION: CAN BUSINESS MANAGEMENT STUDENTS STILL READ?** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2025.0599)]
+- [2025] **THE IMPACT OF DIGITAL HUMAN RESOURCE MANAGEMENT ON TALENT RETENTION IN A CHANGING WORKPLACE: THE MEDIATING ROLE OF ENTREPRENEURSHIP DEVELOPMENT** *International Journal of Apllied Mathematics* [[paper](https://doi.org/10.12732/ijam.v38i1s.753)]
+- [2025] **From HR to e-HRM: The Future of Digital Human Resource Practices in the Workplace** *Research Journal for Social Affairs* [[paper](https://doi.org/10.71317/rjsa.003.06.0450)]
+- [2025] **The Impact of Technological Change on the Workplace Environment and Employee Health and Countermeasures** *Frontiers in Business, Economics and Management* [[paper](https://doi.org/10.54097/fkfjgr12)]
+- [2025] **Assertive communication and human talent management to strengthen the digital organizational climate** *Diginomics* [[paper](https://doi.org/10.56294/digi2025179)]
+- [2025] **Corporate Reputation Management in the Digital Age: Challenges and Opportunities in the Indian Context** *International Journal of Economic Practices and Theories* [[paper](https://doi.org/10.52783/ijept.125)]
+- [2025] **HR Analytics in the Post-Pandemic Workplace: Challenges and Opportunities** *International Journal of Exclusive Management Research* [[paper](https://doi.org/10.58310/ijemr.v15.i10.2026.151003)]
+- [2025] **Stressed and scrolling: exploring techno-stress as a driver of cyberloafing in the workplace** *LBS Journal of Management & Research* [[paper](https://doi.org/10.1108/lbsjmr-02-2025-0015)]
+- [2025] **Talent Management Strategies for Employee Retention in the Era of Digital Transformation** *International Journal of Emerging Research in Science, Engineering, and Management* [[paper](https://doi.org/10.58482/ijersem.v1i3.2)]
+- [2025] **Cutting-Edge Research in Commerce and Management: A Technology Perspective – Digital Transformation Perspective** [[paper](https://doi.org/10.34293/blp.9789395659659)]
+- [2025] **Assessing Digital Workplace and Self-Management Impact on Learning Agility in Manufacturing and Infrastructure** *International Conference on Creative Communication and Innovative Technology (ICCIT)* [[paper](https://doi.org/10.1109/iccit65724.2025.11167411)]
+- [2025] **Legislation and collective bargaining on age management in the italian digital transition** *Diritto Pubblico Europeo - Rassegna online* [[paper](https://serena.sharepress.it/dperonline/article/view/12591)]
+- [2025] **Artificial Intelligence in the Workplace. Insights from the Perspective of Disability Management with a Focus on Early Intervention and Occupational Rehabilitation** *Business Guides on the Go* [[paper](https://doi.org/10.1007/978-3-031-92174-2_8)]
+- [2025] **The impact mechanism of marketing technology (MARTECH) on the workplace liking of sales employees** *European Journal of Innovation Management* [[paper](https://doi.org/10.1108/ejim-05-2024-0527)]
+- [2025] **Digital transformation in human resources: a comprehensive bibliometric analysis of evolution** *Journal of economic and administrative sciences* [[paper](https://doi.org/10.1108/jeas-10-2024-0410)]
+- [2025] **Enhancing employees’ workplace well-being through workplace digitization: exploring the mediating roles of job demands and digital anxiety** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1642489)]
+- [2025] **EVOLVING WORKFORCE DYNAMICS: ADAPTING TO CHANGE IN THE MODERN WORKPLACE** *International Journal of Advanced Research* [[paper](https://doi.org/10.21474/ijar01/21312)]
+- [2025] **Digital HR: A Remedy for Human Resource Management within an Organization** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2025.72817)]
+- [2025] **Digital transformation and technostress in the translation workplace** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003271314-24)]
+- [2025] **Talent management during digital transformation: Role of transformational leadership and resistance to change** *Technology in Society* [[paper](https://doi.org/10.1016/j.techsoc.2025.102964)]
+- [2025] **Transformation in the automotive sector: the management challenges of AI and the digital revolution** *LSE Press eBooks* [[paper](https://doi.org/10.31389/lsepress.nbw.o)]
+- [2025] **A study on the construction of digital portraits of human resource management students** *Journal of Intelligent Management* [[paper](https://doi.org/10.64025/j.lmjim.25.119030)]
+- [2025] **DEVELOPMENT OF THEORY-BASED TEXT MESSAGE PROMPTS TO PROMOTE ENGAGEMENT WITH A WORKPLACE DIGITAL INTERVENTION (PAIN-AT-WORK TOOLKIT) USING THE COM-B MODEL** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2025.1168)]
+- [2025] **Revealing the Benefits and Burdens of Workplace Digitalization: Preliminary Insights from a Qualitative Study** *Lecture Notes in Computer Science* [[paper](https://doi.org/10.1007/978-3-031-92826-0_14)]
+- [2025] **Transformative Response in Office Workplace: A Systematic Review of Post-Pandemic Changes** *Buildings* [[paper](https://doi.org/10.3390/buildings15091519)]
+- [2025] **Remote Work and AI in Workplace Communication: Pros, Cons and Ethical Considerations** *Journal of Business Ethics and Society* [[paper](https://doi.org/10.61781/5-1i2025/3bmlm)]
+- [2025] **Creating Sustainable Workplace: Enhancing HRM Strategies in the Digital Circular Economy** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-96-1064-8_7)]
+- [2025] **Specific Recommendations for Futureproofing the Hybrid Office Workplace** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_20)]
+- [2025] **Strategies for the Future Hybrid Office Workplace: A Strategic Blueprint for Success** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_19)]
+- [2025] **Optimizing Remote Workforce Performance and Career Growth: Strategies for Effective Management, Development, and Employee Engagement in A Digital-First Era** *Research Journal for Social Affairs* [[paper](https://doi.org/10.71317/rjsa.003.02.0177)]
+- [2025] **Impact and Acceptance of Digitalization in the Indonesian Workplace** *Indonesian Journal of Islamic Economics and Finance* [[paper](https://doi.org/10.37680/ijief.v5i1.6697)]
+- [2025] **Human-Centric Digital Workplace: Designing for Employee Wellbeing and Productivity** *Advances in human resources management and organizational development book series* [[paper](https://doi.org/10.4018/979-8-3693-8181-6.ch006)]
+- [2025] **Sales Performance Management: Excellence in CRM with Digital Control Concepts** *Management for Professionals* [[paper](https://doi.org/10.1007/978-3-658-45798-3_6)]
+- [2025] **The Changing Workplace** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003501756-28)]
+- [2025] **Shadow IT Transformation in the Post-Pandemic Digital Workplace: A Systematic Literature Review** *International Journal of Advanced Computer Science and Applications* [[paper](https://doi.org/10.14569/ijacsa.2025.0161159)]
+- [2025] **Perception of workplace changes by Generation Z representatives** *Scientific Papers of Silesian University of Technology Organization and Management Series* [[paper](https://doi.org/10.29119/1641-3466.2025.222.28)]
+- [2025] **INTEGRATING DIGITAL TOOLS AND EDUCATIONAL STRATEGIES FOR ENHANCING SUSTAINABLE WORKPLACE COLLABORATION: A POSITION PAPER** *JOURNAL OF THEORETICAL AND EMPIRICAL STUDIES IN EDUCATION* [[paper](https://journals.unizik.edu.ng/jtese/article/view/5221)]
+- [2025] **THE INTRODUCTION OF DIGITAL WORKPLACE DOUBLES TECHNOLOGY INTO THE PERSONNEL TRAINING SYSTEM IN THE FIELD OF PERSONNEL MANAGEMENT WITHIN THE FRAMEWORK OF THE METAVERSE CONCEPT** *EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA* [[paper](https://doi.org/10.36871/ek.up.p.r.2025.03.14.022)]
+- [2025] **Operations management - a concept for a self-organized task and workplace allocation** *AHFE international* [[paper](https://doi.org/10.54941/ahfe1006106)]
+- [2025] **AI and Workplace Well-being** *Buleria (Universidad de León)* [[paper](https://hdl.handle.net/10612/27522)]
+- [2025] **ADAPTIVE LABOR MARKET TRANSFORMATIONS UNDER THE INFLUENCE OF DIGITAL HR MANAGEMENT, PEOPLE-CENTERED HR STRATEGIES AND ARTIFICIAL INTELLIGENCE** *CHERKASY UNIVERSITY BULLETIN ECONOMICS SCIENCES* [[paper](https://doi.org/10.31651/2076-5843-2025-4-119-127)]
+
+##### 2024
+
+- [2024] **Increasing digitalization of the workplace: is the workforce ready?** *Journal of Asia Business Studies* [[paper](https://doi.org/10.1108/jabs-03-2024-0144)]
+- [2024] **Enterprise generative artificial intelligence technologies, Internet of Things and blockchain-based fintech management, and digital twin industrial metaverse in the cognitive algorithmic economy** *Oeconomia Copernicana* [[paper](https://doi.org/10.24136/oc.3109)]
+- [2024] **Organizational Factors Driving the Realization of Digital Health Transformation Benefits from Health Service Managers: A Qualitative Study** *Journal of Healthcare Leadership* [[paper](https://doi.org/10.2147/jhl.s487589)]
+- [2024] **How is AI changing the way workers perform their jobs and the skills they require?** [[paper](https://doi.org/10.1787/8dc62c72-en)]
+- [2024] **Organisational and functional model for processes’ managing of the innovative and digital development of agri-food enterprises** *Ukrainian Journal of Applied Economics and Technology* [[paper](https://doi.org/10.36887/2415-8453-2024-4-21)]
+- [2024] **Artificial Intelligence and Workplace Innovations - Opportunities, Challenges, Benefits** *Izvestia Journal of the Union of Scientists - Varna. Economic Sciences Series* [[paper](https://doi.org/10.56065/ijusv-ess/2024.13.1.297)]
+- [2024] **Analyzing the effects of Job Enrichment and Digital HR Practices on Talent Management in Private Institutions** *Advances in Economics, Business and Management Research* [[paper](https://doi.org/10.2991/978-94-6463-544-7_3)]
+- [2024] **The Impact of Digital Visual Management on Safety Workplace** *Sustainable Civil Infrastructures* [[paper](https://doi.org/10.1007/978-3-031-70992-0_12)]
+- [2024] **Designing a Workplace Digital Curriculum Based on Artificial Intelligence Components** *E-LIS Repository (University of Naples Federico II)* [[paper](https://eprints.rclis.org/47545/1/hii-v11n3p71-en.pdf)]
+- [2024] **Agile technology planning : Embracing change to improve the hybrid workplace experience** *Corporate Real Estate Journal* [[paper](https://doi.org/10.69554/gcle9680)]
+- [2024] **Professional Conduct and Workplace Ethics in Digital Learning Environments** *International Journal of Information Technology and Management* [[paper](https://www.ignited.in/index.php/ijitm/article/view/14922)]
+- [2024] **Exploring changes in banking workplaces because of digital technology implementation** *SA Journal of Human Resource Management* [[paper](https://doi.org/10.4102/sajhrm.v22i0.2542)]
+- [2024] **Preparing a Graduate Talent Pipeline for the Hybrid Workplace: Rethinking Digital Upskilling and Employability** *Academy of Management Learning and Education* [[paper](https://doi.org/10.5465/amle.2023.0106)]
+- [2024] **Models of digitalization of hr management systems in security-oriented organizations** *Innovative technologies and scientific solutions for industries* [[paper](https://dx.doi.org/10.30837/itssi.2024.27.204)]
+- [2024] **The Future of Work, Workplace and Workforce** [[paper](https://doi.org/10.1177/09728686241263661)]
+- [2024] **Cognitive systems for improving decision-making in the workplace: an explorative study within the waste management field** *Management Decision* [[paper](https://doi.org/10.1108/md-08-2023-1320)]
+- [2024] **The Impact of AI in Redefining Performance Appraisal System and its Significance in the Changing Workplace – A Review of Research** *ISME Management Journal – Xplore* [[paper](https://doi.org/10.68341/xpa316)]
+- [2024] **Value Creed: Emerging Technology and Digitalization Initiatives Create Post-pandemic Joyous Workplace** *Emerging Economies Cases Journal* [[paper](https://doi.org/10.1177/25166042241242535)]
+- [2024] **Adopting a “Digital First” Mindset for Workplace Safety and Health in Singapore** *Journal of UOEH* [[paper](https://doi.org/10.7888/juoeh.46.55)]
+- [2024] **Digital well-being of managers in the hybrid workplace** *International Journal of Contemporary Management* [[paper](https://doi.org/10.2478/ijcm-2024-0006)]
+- [2024] **Reframing the Humanities for the Digital Era: Lifelong Learning in a Digital Communication Program** *IDEAH* [[paper](https://doi.org/10.21428/f1f23564.3bce2585)]
+- [2024] **Effect of Business Intelligence, Digital Transformation and Digital Leadership on Employee Satisfaction within the Commercial Banking Sector in Jordan** *International Journal of Academic Research in Business and Social Sciences* [[paper](https://doi.org/10.6007/ijarbss/v14-i1/20481)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1793,6 +2769,8 @@
 
 ##### 2026
 
+- [2026] **Employee Training and Development in a Changing Workplace: A Critical Review of Performance, Digital Learning, and Future Skills** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24301174)]
+- [2026] **Digital Literacy as a Predictor of Employability Skills among Adult Learners in Continuing Education Programmes in Pakistan** *Pakistan Journal of Education* [[paper](https://doi.org/10.30971/pje.v42i2.3658)]
 - [2026] **Digital Acumen as a Workforce Capability: A Systematic Review of Digital Learning Activities in Accounting Education** *International Journal of Applied Research in Business and Management* [[paper](https://doi.org/10.51137/wrp.ijarbm.929)]
 - [2026] **Digital Transformation in the Workplace: Examining the Impact of Digital Tools on Employee Engagement and Productivity** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23762906)]
 - [2026] **COLLABORATIVE MOBILE MANIPULATORS FOR FLEXIBLE HUMAN-CENTERED MANUFACTURING ENVIRONMENTS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22693283)]
@@ -1810,6 +2788,17 @@
 - [2026] **Attitudinal openness to AI as supervisor or colleague/subordinate in Japan: the role of advanced digital technology familiarity.** *MED* [[paper](https://doi.org/10.3389/frai.2026.1920376)]
 - [2026] **Equal Provision, Unequal Benefit: Social Class and the Conversion of Employer-Provided Digital Training into Worker Wellbeing Across 27 European Countries.** *MED* [[paper](https://doi.org/10.3390/bs16101899)]
 - [2026] **Perceptions and utilization of digital health technologies among healthcare professionals in South Korea.** *MED* [[paper](https://doi.org/10.1093/ehjdh/ztag171)]
+- [2026] **Building Resilience in Zillennial: Hypnotherapeutic Strategies for Stress Management, Authenticity, and Workplace Relationships** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-2317-6.ch011)]
+- [2026] **Ethical Implications of AI-driven Digital Twin in Human Resources Management** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-83708-112-720261004)]
+
+##### 2025
+
+- [2025] **Organizational Leadership as a Soft Skill to Facilitate the Digital Transformation of the Workplace: Mohammed I University as a Case Study** *International journal of research and scientific innovation* [[paper](https://doi.org/10.51244/ijrsi.2025.121000005)]
+
+##### 2024
+
+- [2024] **Organizational Communication and Workplace Dynamics: The Impact of Paid Family Leave Policies During the COVID-19 Pandemic** *Journal of Transcultural Communication* [[paper](https://doi.org/10.1515/jtc-2024-0022)]
+- [2024] **Elevating the Learning Agility of Manufacturing Workers by Harnessing the Effects of Digital Workplace and Self-Management** *International Conference on Information Management and Technology (ICIMTech)* [[paper](https://doi.org/10.1109/icimtech63123.2024.10780817)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1818,6 +2807,14 @@
 ##### 2026
 
 - [2026] **Remote Work, Employer Branding, Employee Retention, Human Resource Transformation, Workplace Flexibility.** *International Journal of Science Strategic Management and Technology* [[paper](https://doi.org/10.55041/ijsmt.v2i5.604)]
+
+##### 2025
+
+- [2025] **Association of Emotional Intelligence Factors on Employee Adaptability: The Mediating Role of Digital Workplace Transformation** *International Conference on Industrial Engineering and Operations Management (IEOM)* [[paper](https://doi.org/10.46254/an15.20250169)]
+
+##### 2024
+
+- [2024] **Constraints and Enablement of Workplace Digitalisation: An Integrative Review** *International Journal of Business & Management Studies* [[paper](https://doi.org/10.56734/ijbms.v5n5a11)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1836,7 +2833,25 @@
 - [2026] **A STUDY ON CHALLENGES IN HUMAN RESOURCE MANAGEMENT** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurnhhrb3p3c2)]
 - [2026] **Technology, Sustainability and Innovations in Human Resource Management (HRM)** *Routledge eBooks* [[paper](https://doi.org/10.1201/9781042007769-39)]
 - [2026] **Evolution of Cloud Architecture for Global Corporate Learning Management Systems** *International Journal of Computer (IJC)* [[paper](https://ijcjournal.org/InternationalJournalOfComputer/article/view/2540)]
+- [2026] **Face Recognition System in Aviation Workplaces** *Lecture Notes in Mechanical Engineering* [[paper](https://doi.org/10.1007/978-981-95-5907-7_38)]
 - [2026] **The Role of Human Resource Management in Enhancing Employee Engagement in the Digital Workplace** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.82716)]
+- [2026] **The Role of Human Resource Management in Building a Positive Workplace Culture** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem59985)]
+- [2026] **Influence on Workplace Culture on Employee Work Life Balance in Modern Organization.** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem57554)]
+- [2026] **From Managers to Mentors: Understanding Gen Z's Leadership Expectations in the Contemporary Workplace** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23503560)]
+- [2026] **The Changing Role Of Human Resource Management In An Era Of Digital Transformation.** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19935645)]
+- [2026] **Transformational Wellbeing: Conscious Leadership and Digital Mental Health Ecosystems in Hybrid South African Workplaces** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6991258)]
+
+##### 2025
+
+- [2025] **Artificial Intelligence and Anxiety: The Human Price of Adapting to a Smarter Workplace** *Inspire Intelligence Journal* [[paper](https://doi.org/10.65718/inspireai.2026.1005)]
+- [2025] **Digital Human Resource Management Transformation in Nigeria: Impacts on Talent, Performance, and Workforce Well-being** [[paper](https://doi.org/10.69798/76859601)]
+- [2025] **Optimization of AI in Monitoring and Stress Management for Workers in the Digital Era** *International Journal of Community Care of Humanity (IJCCH)* [[paper](https://journal.lsmsharing.com/index.php/ijcch/article/view/273)]
+- [2025] **The Impact of Digital Era Transformation on Human Resource Management** *Aptisi Transactions on Management (ATM)* [[paper](https://doi.org/10.33050/atm.v9i1.2379)]
+
+##### 2024
+
+- [2024] **AACSB-Accredited Colleges and Universities: An Examination of Standard A5 as a Guide to Prepare Accounting Graduates for the Digital Workplace** *Journal of Higher Education Theory and Practice* [[paper](https://doi.org/10.33423/jhetp.v24i11.7363)]
+- [2024] **Burnout in the Digital Age: Rethinking Workplace Culture for Well-Being and Retention** *Human Capital Leadership Review* [[paper](https://dx.doi.org/10.70175/hclreview.2020.12.3.2)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1845,6 +2860,10 @@
 ##### 2026
 
 - [2026] **Future Trends of Artificial Intelligence and VR for Human Resources** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-80686-125-520261013)]
+
+##### 2025
+
+- [2025] **Company responsibilities and employee adaptation in digital era: An analytical perspective for North Macedonia** *Goce Delchev University Repository (Goce Delčev University of Štip)* [[paper](https://eprints.ugd.edu.mk/37931/1/company%2bresponsibilities%2band%2bemployee%2badaptation%2bin%2bdigital%2bera%2ban%2banalytical%2bperpective%2bfor%2bnorth%2bmacedonia.pdf)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1868,12 +2887,22 @@
 
 ### Architecture & Infrastructure
 
+#### Theory
+
+##### 2026
+
+- [2026] **Pause, Understand, Respond: A Practical Behavioral Framework for Emotional Resilience, Personal Space, and Workplace Boundaries** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25648840)]
+
+[⬆ Back to top](#paper-list)
+
 ### Evaluation & Case Studies
 
 #### Method
 
 ##### 2026
 
+- [2026] **Local Authority Employees’ Experience of the Digitally Transformed Workplace: A Lynchian Analysis** *SocArXiv (OSF Preprints)* [[paper](https://doi.org/10.31235/osf.io/yk3rp_v1)]
+- [2026] **Development Of Student Internship Programs in Digital Era: A Case Study MBKM Program in The Sociology Department FISIP UIN Jakarta** *Jurnal Ilmu Sosial Indonesia (JISI)* [[paper](https://doi.org/10.15408/jisi.v7i2.53315)]
 - [2026] **The Influence of Digital Transformation on Employee Productivity and Workplace Efficiency in Modern Organizations** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i05.88987)]
 - [2026] **Injury patterns and workplace safety characteristics of traumatic upper limb amputations in industrial press workers** *Journal of Musculoskeletal Surgery and Research* [[paper](https://doi.org/10.25259/jmsr_340_2026)]
 - [2026] **A digital leadership cycle for strengthening primary teachers’ lesson planning** *Research and Development in Education (RaDEn)* [[paper](https://doi.org/10.22219/raden.v6i2.46285)]
@@ -1920,6 +2949,54 @@
 - [2026] **Study of financial growth and employee relations in major Indian fintech companies** *International Journal of Research in Management* [[paper](https://doi.org/10.33545/26648792.2026.v8.i5b.905)]
 - [2026] **INNOVATIVE APPROACHES TO THE EFFECTIVE USE OF INDUSTRIAL TERMINOLOGY IN ENGLISH LANGUAGE TEACHING THROUGH EXERCISE INTEGRATION** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20307224)]
 - [2026] **PTC PTC WCImpPr PDF** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20035919)]
+- [2026] **Generational conflict in the workplace: Case study in an Algerian University** *Journal of Awareness* [[paper](https://doi.org/10.26809/joa.3195)]
+- [2026] **Exploring The Impact of Incentives, Work Flexibility, And Workplace Safety on Job Satisfaction: A Case Study of Shopeefood Drivers in Denpasar City** *EMAS* [[paper](https://doi.org/10.36733/emas.v7i4.13815)]
+- [2026] **Report on the external exposome protocol development for the case studies** *CORDIS* [[paper](https://ec.europa.eu/research/participants/documents/downloadpublic?documentids=080166e5ed3ce245&appid=ppgms)]
+- [2026] **Employee Engagement in the Digital Age** *Digital Commons (Liberty University)* [[paper](https://digitalcommons.liberty.edu/doctoral/8189)]
+- [2026] **Workplace learning: a systematic review of antecedents** *Human Resource Management International Digest* [[paper](https://doi.org/10.1108/hrmid-02-2026-0040)]
+- [2026] **Optimizing Lifting Equipment Safety in Container Handling Operations: A Comprehensive Strategy to Minimize Workplace Accidents at PT Pelindo Terminal Petikemas New Makassar** *Jurnal Venus* [[paper](https://doi.org/10.48192/vns.v14i1.849)]
+- [2026] **Improving Workplace Health and Safety Through Digital Twins** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-83708-112-720261009)]
+- [2026] **Optimizing Molecular Tools for Bioaerosol Monitoring: A Case Study of Staphylococcus aureus in a Crowded Workplace** *Aerobiology* [[paper](https://doi.org/10.3390/aerobiology4010004)]
+- [2026] **Digital medarbetarupplevelse som komponent i IT-organisationers kravinsamling** *DiVA (Mälardalen University College)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:mdh:diva-78216)]
+- [2026] **Navigating the Matrix: A Temporal Comparative Analysis of Case Manager Workplace Stressors and Structural Decoupling** *Journal of Nursing Management* [[paper](https://doi.org/10.1155/jonm/2895209)]
+
+##### 2025
+
+- [2025] **Digital skills among students in tourism and hospitality studies: the case of North Macedonia** *KAIROS Media and Communication Review* [[paper](https://doi.org/10.64370/fwnx5309)]
+- [2025] **Analysis Of The Effectiveness Of The Digital Sap Report Application In Reducing Workplace Accidents At Pt Energi Batubara Lestari Coal Mine** *Journal Research of Social Science, Economics, and Management* [[paper](https://doi.org/10.59141/jrssem.v5i2.1097)]
+- [2025] **The Dual Impact of AI on Burnout and Technostress in Manufacturing Workplaces** *European Conference on Innovation and Entrepreneurship* [[paper](https://doi.org/10.34190/ecie.20.1.3863)]
+- [2025] **Generation Z in Workplace Human Capital Development Strategy: Case Study of Private Employee Skills Gen-Z Category** *IECON* [[paper](https://jurnal.amertainstitute.com/index.php/iecon/article/view/378)]
+- [2025] **Addressing Workplace Management Challenges with a System Engineering Approach to Digital Twin Environments** *Computing in construction* [[paper](https://doi.org/10.35490/ec3.2025.391)]
+- [2025] **Organizing digital competence development in preschools: Professionals’ insights from three Swedish municipalities** *Journal of Childhood, Education & Society* [[paper](https://doi.org/10.37291/2717638x.202562555)]
+- [2025] **Emotion AI as a Catalyst for Conflict Resolution: Enhancing Emotional Intelligence and Fairness in the Modern Workplace** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-3658-9.ch016)]
+- [2025] **Remote Work Reimagined: How Emotional Intelligence Strengthens Digital Collaboration** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-3658-9.ch012)]
+- [2025] **Bridging the Digital and Human Divide: Fostering Inclusion and Well-Being in Tech-Driven Workplaces** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-5127-8.ch005)]
+- [2025] **Exploring the Implications of Digital Tools for Participatory Ergonomics: Reflections Based on Three Case Studies** *IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC)* [[paper](https://doi.org/10.1109/ice/itmc65658.2025.11106640)]
+- [2025] **The Impact of Technology and Social Media on Discrimination and Harassment in the Workplace** *Journal Discrimination and Injustice* [[paper](https://doi.org/10.70992/yva9c438)]
+- [2025] **Enablers and Challenges in Digital Work Productivity and Sustainability: A Study in Finnish Organizations** *Journal of Sustainability Research* [[paper](https://doi.org/10.20900/jsr20250026)]
+- [2025] **Digital Transformation in the Labor Market for Disabled Persons (Case Study: an Industrial Company)** *The world of new economy* [[paper](https://doi.org/10.26794/2220-6469-2025-19-1-83-94)]
+- [2025] **DIGITAL TRANSFORMATION AND MIGRANT LABOR: THE ROLE OF TECHNOLOGY IN MIDDLE EASTERN WORKPLACES** *International Journal of Advanced Research* [[paper](https://doi.org/10.21474/ijar01/20654)]
+- [2025] **Managers’ experiences of the Workplace Dialogue: a digital support for detecting and acting on work-related ill-health** *International Journal of Workplace Health Management* [[paper](https://doi.org/10.1108/ijwhm-03-2024-0049)]
+- [2025] **Challenging the Ideal “Kyai” in the Digital Era 4.0: Gus Iqdam Case Study** *JOURNAL OF HUMANITIES SOCIAL SCIENCES AND BUSINESS (JHSSB)* [[paper](https://doi.org/10.55047/jhssb.v4i2.1651)]
+- [2025] **Leadership Paradigms for Sustainable Development: The Role of Digital Transformation and Workplace Gratitude in Emerging Markets** *Advances in logistics, operations, and management science book series* [[paper](https://doi.org/10.4018/979-8-3693-7175-6.ch010)]
+- [2025] **A Sociological Perspective on Computer Science in Enhancing Workplace Efficiency: Implications for the Digital Economy and Nation Building** *International Journal of Current Science Research and Review* [[paper](https://doi.org/10.47191/ijcsrr/v8-i1-25)]
+- [2025] **When the Algorithm Decides: Reimagining Title VII for the Digital Workplace** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5232131)]
+- [2025] **The Impact of an AI-Integrated Workplace on the Career Competence of Business English Majors: A Case Study of Nanjing Engineering Vocational College** *International Journal of New Developments in Education* [[paper](https://doi.org/10.25236/ijnde.2025.070506)]
+- [2025] **Technostress, technosuffering, and relational strain: a multi-method qualitative study of how remote and digital work affects staff in UK general practice** *British Journal of General Practice* [[paper](https://doi.org/10.3399/bjgp.2024.0322)]
+- [2025] **"Managing Workplace Distractions: The dual effect of Social Media on Employee Performance"** *International Journal of Scientific Development and Research* [[paper](https://doi.org/10.56975/ijsdr.v10i5.302558)]
+
+##### 2024
+
+- [2024] **Innovative culture and rewards-recognition: why they matter in linking transformational leadership to workplace digitalization** *Human Resource Management International Digest* [[paper](https://doi.org/10.1108/hrmid-11-2024-0268)]
+- [2024] **Workplace Environment and Health Effects of Ribbed Smoked Sheet Factory: A Case Study of Thung Yai Rubber Fund Cooperative** *Thai Environmental Engineering Journal* [[paper](https://so05.tci-thaijo.org/index.php/teej/article/view/273374)]
+- [2024] **The Impact of Virtual Workplaces on Employee Productivity: A Comprehensive Study** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.5.1024.3022)]
+- [2024] **Analysis of the Use of I-Nindya Digital Workplace in the Mailing System at PT X** *Proceeding of International Student Conference on Business, Education, Economics, Accounting, and Management* [[paper](https://dx.doi.org/10.21009/isc-beam.012.35)]
+- [2024] **Envisioning Industry 4.0 to 5.0: the Brazilian glass workplace** *The Learning Organization* [[paper](https://doi.org/10.1108/tlo-10-2023-0184)]
+- [2024] **The Human-Centred Workplace in Industry 4.0: Cultivating Well-Being and Engagement** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-83797-957-820241001)]
+- [2024] **The Effect of Digital Transformation and Workplace Effectiveness on Organizational Citizenship Behavior: A Case Study at Surabaya Personnel and Human Development Agency** *Quantitative Economics and Management Studies* [[paper](https://doi.org/10.35877/454ri.qems2789)]
+- [2024] **Team coaching to improve workplace communication: Benefits of a digital approach** *Human Resource Management International Digest* [[paper](https://doi.org/10.1108/hrmid-06-2024-0145)]
+- [2024] **Occupant-Centric Digital Twin: A Case Study on Occupant Engagement in Thermal Comfort Decision-Making** *Architecture* [[paper](https://doi.org/10.3390/architecture4020022)]
+- [2024] **Understanding Employee Voice Behavior Through the Use of Digital Voice Channel in Long-Term Care: Protocol for an Embedded Multiple-Case Study** *JMIR Research Protocols* [[paper](https://doi.org/10.2196/48601)]
 
 [⬆ Back to top](#paper-list)
 
@@ -1927,7 +3004,14 @@
 
 ##### 2026
 
+- [2026] **Development of a health promotion model for working-age population in workplaces through digital technology and policy mechanisms: a case study of Tri Trung, Kamphaeng Phet Province, Thailand** *Global Health Journal* [[paper](https://doi.org/10.1016/j.glohj.2026.12.006)]
+- [2026] **The cognitive price of participation: platform-mediated workplace learning and digital exclusion for neurodivergent workers** *International Journal of Organization Theory and Behavior* [[paper](https://doi.org/10.1108/ijotb-10-2026-0455)]
+- [2026] **Assessing the Workplace Applicability of the English Language Curriculum to Enhance Graduate Employability: A Case Study of Senior Interns at Saigon University** *International Journal of Research and Innovation in Applied Science* [[paper](https://doi.org/10.51584/ijrias.2026.11120068)]
+- [2026] **Out of sight, out of influence? Digital workplace politics, leadership communication, and employee responses in remote and hybrid work** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.2031895)]
+- [2026] **The Hidden Social Costs of Digitalization: Algorithmic Management, Employee Autonomy and Digital Inequality** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25139002)]
 - [2026] **Fostering professional readiness among tourism students through contextualized English language learning** *Лингвоспектр* [[paper](https://doi.org/10.5281/zenodo.23864345)]
+- [2026] **Beyond the Mosque: Institutional Daʿwah Mediation in the Digital Workplace** *DAWUH: Islamic Communication Journal* [[paper](https://siducat.org/index.php/dawuh/article/view/3452)]
+- [2026] **ORCHESTRATING HUMAN-AI HYBRID WORKFORCES IN DIGITAL WORKPLACE TRANSFORMATION** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftms2b1c16)]
 - [2026] **The ecosystemic workplace: Erotic content creation and the spatial transformation of digital labour** *Platforms & Society* [[paper](https://doi.org/10.1177/29768624261492473)]
 - [2026] **Socio-technical co-adaptation: Digital integration and workplace learning** *Human Technology* [[paper](https://doi.org/10.14254/1795-6889.2026.22-2.8)]
 - [2026] **Empirical Case Studies of Digital-Era Transformation in Higher Education Management** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781042001422-22)]
@@ -1989,6 +3073,9 @@
 - [2026] **Transformasi Peran Widyaiswara dalam Implementasi Corporate University untuk Penguatan Manajemen Talenta ASN (Studi Kasus di Kementerian Perhubungan)** *Jurnal Widyaiswara Indonesia* [[paper](https://ejournal.iwi.or.id/ojs/index.php/iwi/article/view/435)]
 - [2026] **Cost-effectiveness of a neurocognitive training video-game intervention for major depressive disorder: a health-economic analysis of a randomized clinical trial** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22824706)]
 - [2026] **Editorial: Challenges and opportunities for the long-term care workforce** *Frontiers in Sociology* [[paper](https://doi.org/10.3389/fsoc.2026.1976916)]
+- [2026] **The individualized and Adaptive Digital Workplace as a Key Use Case for Hybrid HCAI Platform** *Journal of Organizational Psychology* [[paper](https://doi.org/10.33423/4w4h6z97)]
+- [2026] **Improving employee health through workplace intervention: the “Watch our weight” (WOW) program – a case study** *UiTM Institutional Repositories (Universiti Teknologi MARA)* [[paper](https://ir.uitm.edu.my/id/eprint/145398)]
+- [2026] **AI-Enabled Human Resource Management in the Intelligent Workplace** [[paper](https://doi.org/10.59646/809/21)]
 - [2026] **Workplace Safety in the AI Era** *Chapman & Hall/CRC eBooks* [[paper](https://doi.org/10.1201/9781003754213-2)]
 - [2026] **Aligning Civil Service Training with Workplace Competencies: Examining the Law and Administration Course in Bangladesh** *Bangladesh Journal of Administration and Management* [[paper](https://doi.org/10.56379/bjam.v38i2.104)]
 - [2026] **Developing a Cybersecurity Education Framework to Prepare the Future Construction Workforce for Digital Resilience** *ASCE Construction Research Congress (CRC)* [[paper](https://doi.org/10.1061/9780784486993.013)]
@@ -2012,6 +3099,8 @@
 - [2026] **Barriers to Pursuing Professional Electrical Engineering License among Cagayan – Kalinga – Apayao - Batanes Chapter: Basis for Professional Organization Support Program** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21818682)]
 - [2026] **Micro-Credentials for STEM Competency Recognition in Vocational Education: A Systematic Review of Recognition Architectures and Evidence Gaps** *Jurnal Pendidikan Indonesia Gemilang* [[paper](https://doi.org/10.53889/jpig.v6i2.944)]
 - [2026] **Professional ethics** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21768868)]
+- [2026] **Artificial Intelligence Based Digital Inclusion in the Workplace: A DEIB Perspective on Remote and Hybrid Work** [[paper](https://doi.org/10.1109/icssetes69816.2026.11764954)]
+- [2026] **Information Security Awareness, Organisational Support and Job Performance of Secretarial Professionals in a Digital Workplace, a case of University of Ibadan, Oyo State, Nigeria.** *International Journal of Latest Technology in Engineering Management & Applied Science* [[paper](https://doi.org/10.51583/ijltemas.2026.150700013)]
 - [2026] **Chronic Workplace Interpersonal Trauma with Acute Psychological Manifestations: A Case Report Integrating Clinical Models and AI-Assisted Structured Reflective Digital Support** *Archives of Trauma and Emergency Medicine* [[paper](https://doi.org/10.33696/trauma.2.008)]
 - [2026] **Digital cohesion and organizational effectiveness in hybrid work: a multi-case qualitative study of digital social capital** *Journal of Organizational Effectiveness People and Performance* [[paper](https://doi.org/10.1108/joepp-12-2025-1107)]
 - [2026] **A BUDDHIST-APPROACH TRAINING PROGRAM FOR EMPLOYEE WELL-BEING IN TECHNOLOGY-OVERUSED WORKPLACE** *Journal of Buddhist Anthropology* [[paper](https://so04.tci-thaijo.org/index.php/JSBA/article/view/287308)]
@@ -2026,6 +3115,8 @@
 - [2026] **From Manufacturing Consent to Materializing Matters: Performing Control in Liquid Organizing** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2026.18760abstract)]
 - [2026] **Challenges and Innovations in Implementing Dual Mentorship for ESD: A Global Comparative Analysis** *Springer Link (Chiba Institute of Technology)* [[paper](https://www.e3s-conferences.org/10.1051/e3sconf/202672006002/pdf)]
 - [2026] **Designing for Dignity** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-5213-8.ch017)]
+- [2026] **A Study on Technology and Its Impact on Workplace Behaviour** *Contributions to Management Science* [[paper](https://doi.org/10.1007/978-3-032-24800-8_26)]
+- [2026] **Perceived vs. Actual Effects of Digital Monitoring on Stress and Performance: Evidence from a Controlled Experiment** *Communications in Computer and Information Science* [[paper](https://doi.org/10.1007/978-3-032-30826-9_4)]
 - [2026] **Towards an Inclusive Integration of Digital Technologies for Workplace Learning in Brunei** *innsbruck university press* [[paper](https://doi.org/10.15203/99106-195-3-04)]
 - [2026] **From Awareness to Action in Industry 5.0: A Qualitative Case-Based Study on the Influence of POSH Training on Workplace Behaviour** *International Journal on Research and Development - A Management Review* [[paper](https://doi.org/10.65521/ijrdmr.v15i2.3702)]
 - [2026] **Ergonomic governance and workplace integrity in workforce diversity: A digital approach to musculoskeletal risk assessment in Malaysian automotive manufacturing** *Journal of Governance and Integrity* [[paper](https://doi.org/10.15282/jgi.9.1.2026.14393)]
@@ -2072,6 +3163,114 @@
 - [2026] **Designing a Carbon-Aware Dashboard for Visualizing Environmental Costs of Digital Actions; The Environmental Impact of AI Development and Integration: An Analysis of Primary Contributors** *Libra* [[paper](https://doi.org/10.18130/84ta-fa37)]
 - [2026] **Cultivating Future Leaders** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-2155-4.ch004)]
 - [2026] **Strategic Human Resource Management in the Age of Generative AI and Platform-Based Services** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-1845-3.ch001)]
+- [2026] **Redefining Workplace Harassment Laws in the Digital and Remote Work Era: Challenges, Gaps, and Legal Reforms** *JOURNAL OF ADVANCE AND FUTURE RESEARCH* [[paper](https://doi.org/10.56975/jaafr.v4i4.507505)]
+- [2026] **Sustainable Work Performance in Digitally Connected Workplaces: Leisure Literacy, Work–Leisure Boundary Management, and a From Flow to Friction Perspective** *Sustainability* [[paper](https://doi.org/10.3390/su18094147)]
+- [2026] **AI-Powered Ergonomic Innovation to Improve Workplace Wellbeing and Productivity** *Lecture Notes in Computer Science* [[paper](https://doi.org/10.1007/978-981-95-6304-3_17)]
+- [2026] **Smart Workplaces: Integrating Artificial Intelligence and Health Management for Sustainable Productivity** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-032-14186-6_41)]
+- [2026] **Beyond Automation: Designing Synergistic Workplaces Where Humans and AI Co-Evolve** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-2878-2.ch015)]
+- [2026] **The Impact of Workplace Stress on Employee Mental Health: A Case Study of Daily Monitor, Uganda** *Uganda Christian University Scholar* [[paper](https://scholar.ucu.ac.ug/handle/20.500.12311/3199)]
+- [2026] **Inclusive Design in Ergonomics 5.0 for an Enhanced Workplace Experience** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003559399-6)]
+- [2026] **Capturing change: a quasi-longitudinal qualitative approach to motivation and engagement in workplace e-learning** *Journal of Work-Applied Management* [[paper](https://doi.org/10.1108/jwam-10-2025-0196)]
+- [2026] **Navigating Digital Transformation in Talent Acquisition: Impact of AI Screening Tools on Engineering Freshers' Entry into Industry 5.0 Workplaces A Case Study of Nagpur, India** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2026.10190009)]
+- [2026] **Sustainable Workplaces: Impact of Workplace Ostracism on Psychological Empowerment and Employee Voice in the Era of Digitalization** *RADS Journal of Business Management* [[paper](https://doi.org/10.37962/jbm.v7i2.222)]
+- [2026] **Digital Teaching for English Reading: A Case Study** *Educational Innovation Research* [[paper](https://doi.org/10.18063/eir.v4i2.1539)]
+- [2026] **DIGITAL WORKPLACE MONITORING: CONTROL, FAIRNESS AND TRUST IN ALGORITHMIC MANAGEMENT** *Revue Européenne du Droit Social* [[paper](https://doi.org/10.53373/reds.2026.71.2.0242)]
+- [2026] **Digital job demands and healthcare workers' workplace well-being: the mediating role of job and personal resources** *Frontiers in Health Services* [[paper](https://doi.org/10.3389/frhs.2026.1743364)]
+- [2026] **A Study on Cybersecurity Education in Reducing Digital Fraud Cases** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18218556)]
+- [2026] **Artificial Intelligence and the Rise of Digital Empathy: Transforming Well-Being in Modern Workplaces** *International Journal of Management Studies and Social Science Research* [[paper](https://doi.org/10.56293/ijmsssr.2026.6225)]
+- [2026] **WORKPLACE SURVEILLANCE, HUMAN RIGHTS DUE DILIGENCE, AND PRIVACY BY DESIGN: A CASE STUDY ANALYSIS** *EU and comparative law issues and challenges series* [[paper](https://doi.org/10.25234/eclic/44781)]
+- [2026] **Orchestrating relationships in hybrid workplaces: An empirical study of leaders’ leadership behaviours** *ARCA (Università Ca' Foscari Venezia)* [[paper](https://hdl.handle.net/10278/5123867)]
+- [2026] **Employees’ Perceptions of AI Adoption during digital transformation: : A Case Study on Ethiopian Airlines** *DiVA (Linnaeus University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-148807)]
+- [2026] **Digital Transformation in Governance: The Case of the Bureau of Internal Revenue** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6826918)]
+- [2026] **From Training to Everyday Digital Practice: Digital Competence Development in Home-Based ElderlyCare : A Qualitative Case Study of Caregivers’ Situated Learning and Technology Use** *DiVA at Umeå University (Umeå University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-259674)]
+- [2026] **From Sustainability Knowledge to Workplace Practice : A Critical Realist Study of Knowledge Translation in a Cosmetics SME** *DiVA - Jönköping University* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:hj:diva-73856)]
+- [2026] **Towards a digital factory twin: systematization of material flow simulation use cases** *Procedia Computer Science* [[paper](https://doi.org/10.1016/j.procs.2026.02.100)]
+- [2026] **Improving digital maturity in Allstad AS** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/161963)]
+- [2026] **Artificial Intelligence and Organizational Transformation in Hybrid Workplaces: Evidence from Grace Marketing** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7221040)]
+- [2026] **Examining digital toolkits for employee co-creation of workspaces** *Procedia CIRP* [[paper](https://doi.org/10.1016/j.procir.2026.05.354)]
+
+##### 2025
+
+- [2025] **Experiencing Burnout in the Digital Workplace: Insights into Meaning, Identity, and Connection among Hybrid Employees** *Proceedings of the Multidisciplinary Research Community* [[paper](https://proceeding.ai-mrc.com/index.php/pmrc/article/view/164)]
+- [2025] **Language ideologies in digitally mediated interaction at the workplace: Resistance and acceptance of migrant workers in Norway** *Journal of Modern Languages* [[paper](https://doi.org/10.22452/jml.vol35no2.3)]
+- [2025] **THE PERVASIVE IMPACT OF DIGITAL BULLYING ACROSS SCHOOLS, TERTIARY INSTITUTIONS, AND WORKPLACES: GENDER INCLUSIVE PERSPECTIVES ON PSYCHOLOGICAL, SOCIAL, AND PROFESSIONAL OUTCOMES** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.06.1225.4174)]
+- [2025] **Evaluating the Role of Emergency Preparedness Plans in Strengthening Workplace Safety: A Literature-Based Case Analysis** *Osuva (University of Vaasa)* [[paper](https://osuva.uwasa.fi/handle/11111/19410)]
+- [2025] **Politeness Adaptation in Email vs. Enterprise Messaging Apps in Chinese Workplaces** *Journal of Linguistics and Communication Studies* [[paper](https://doi.org/10.56397/jlcs.2025.10.05)]
+- [2025] **Drivers and Barriers of Generative and Conversational Artificial Intelligence for the Workplace: Organizational and Design Considerations** *TUbilio (Technical University of Darmstadt)* [[paper](https://tubiblio.ulb.tu-darmstadt.de/160745)]
+- [2025] **Occupational and Diversity Intelligence: Unlocking Talent in the Digital Era** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-83708-884-320251001)]
+- [2025] **Synchronized Work System Through Digital Media as a Modern Workplace Solution** *Eduvest - Journal Of Universal Studies* [[paper](https://doi.org/10.59188/eduvest.v5i11.52166)]
+- [2025] **Reputational Gaslighting and Leadership Silence in the Digital Workplace: A Survivor-Led Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17526392)]
+- [2025] **The Impact of Organizational Pressure on Employee Performance: Mediating Effects of Digital Workplace and Organizational Alienation** *EUROPEAN RESEARCH STUDIES JOURNAL* [[paper](https://doi.org/10.35808/ersj/4201)]
+- [2025] **Development of a Case Study-Based Digital Book to Enhance Learning in Office Management Education** *International Journal of Studies in International Education* [[paper](https://doi.org/10.62951/ijsie.v2i4.436)]
+- [2025] **WORKPLACE LEARNING AND TRAINING AS DRIVERS OF MOTIVATION AND ENGAGEMENT OF GEN Z EMPLOYEES: A CASE STUDY ON COMPETENCE DEVELOPMENT IN THE MANUFACTURING SECTOR** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2025.1752)]
+- [2025] **Digital technologies and employee wellbeing : navigating the complexities of digital transformation** *LUTPub (LUT University)* [[paper](https://lutpub.lut.fi/handle/10024/170739)]
+- [2025] **Digital Communicative Media Unionism** *Dynamics of Virtual Work* [[paper](https://doi.org/10.1007/978-3-032-02238-7_7)]
+- [2025] **DIGITAL WORKPLACE CULTURE: AN ANALYTICAL STUDY BASED ON SECONDARY DATA** *Royal Book Publishing* [[paper](https://doi.org/10.26524/300.25)]
+- [2025] **Workplace Cyborgification in Maritime Onshoring: An Ethnographic Case Study** *ACM Conference on Computer Supported Cooperative Work (CSCW)* [[paper](https://doi.org/10.1145/3715070.3749226)]
+- [2025] **Adapting to AI-mediated workplaces: how STEM trainees navigate new challenges and opportunities** *Information Technology and People* [[paper](https://doi.org/10.1108/itp-02-2025-0163)]
+- [2025] **Workplace Mental Health Management and Its Influence on Staff Engagement** *Journal of Business and Economic Research* [[paper](https://doi.org/10.63887/jber.2025.1.6.24)]
+- [2025] **Workplace Productivity Analytics: Measuring the Impact of Hybrid Work Using Collaboration Data** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2025.914mg00152)]
+- [2025] **Enhancing workplace e-learning with branching scenarios: an action case study** *International Journal of Organization Theory and Behavior* [[paper](https://doi.org/10.1108/ijotb-04-2025-0103)]
+- [2025] **"Workplace Digital Empathy : Reimagining employee well-being through AI "** *The Business & Management Review* [[paper](https://doi.org/10.24052/bmr/v16nu02/art-22)]
+- [2025] **Managing Digital Fatigue and Maintaining Employee Engagement in Technology-Intensive Workplaces** *International Academic Journal of Organizational Behavior and Human Resource Management* [[paper](https://doi.org/10.71086/iajobhrm/v12i3/iajobhrm1245)]
+- [2025] **The Psychology of Digital Hoarding in Workplace Cloud Storage: Examining Behavioral Drivers, Information Anxiety, and Productivity** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20761442)]
+- [2025] **Preventing Social Ostracism at Workplace Through Cultural Sensitive Programmes** *PUBLIC ADMINISTRATION AND LAW REVIEW* [[paper](https://doi.org/10.36690/2674-5216-2025-3-91-100)]
+- [2025] **Digital Transformation and Employee Well-Being: Toward a Conceptual Framework in the Banking Sector** *International Journal of Accounting, Finance, Auditing, Management and Economics* [[paper](https://ijafame.org/index.php/ijafame/article/view/2011)]
+- [2025] **Productivity Performance of Digital Workplaces: Insights from Selected APO Member Economies** [[paper](https://doi.org/10.61145/ttjh7881)]
+- [2025] **Digital Empathy and AI: Can Machines Support Employee Well Being in the Workplace?** *Journal of Media & Management* [[paper](https://doi.org/10.47363/jmm/2025(7)197)]
+- [2025] **Spiritual Values in a Digital Workplace: The Integration of Islamic Ethics Into Human Resource Development at Bank Syariah Indonesia** *QIJIS (Qudus International Journal of Islamic Studies)* [[paper](https://doi.org/10.21043/qijis.v13i1.33522)]
+- [2025] **Advocating linguistic justice through digital multimodal composing against GenAI biases: a case study of multilingual youths in an EMI university** *Journal of Multilingual and Multicultural Development* [[paper](https://doi.org/10.1080/01434632.2025.2526103)]
+- [2025] **Human-Centered Workplaces In The Age Of AI And Hybrid Models: Challenges And Opportunities For HRM** *International Journal of Environmental Sciences* [[paper](https://theaspd.com/index.php/ijes/article/view/4059)]
+- [2025] **The Influence of Workplace Branding, Company Reputation, Digital Social Platforms Information Concerning Generation Z’s Job-Seeking Behavior** *Moneter: Jurnal Keuangan dan Perbankan* [[paper](https://doi.org/10.32832/moneter.v13i2.1822)]
+- [2025] **Digital control in the workplace: the interest of the employer and the right to privacy of the employee** *Analytical and Comparative Jurisprudence* [[paper](https://doi.org/10.24144/2788-6018.2025.03.1.81)]
+- [2025] **A Data-as-an-Asset Facility Management Framework to Support Hybrid Workplaces and Advance Sustainable Development: Case Studies at Hospitals in China** *CIB Conferences* [[paper](https://doi.org/10.7771/3067-4883.2088)]
+- [2025] **Digital Engineering Approach for Automation Education: A Case Study in Using Digital Learning Factory** *Lecture Notes in Mechanical Engineering* [[paper](https://doi.org/10.1007/978-3-031-93891-7_85)]
+- [2025] **Innovations in Ergonomic Design: Enhancing Workplace Safety** *Research Output Journal of Engineering and Scientific Research* [[paper](https://doi.org/10.59298/rojesr/2025/4.2.4451)]
+- [2025] **THE FUTURE OF MEETINGS AND EDUCATION IN PHYSICAL, DIGITAL, OR HYBRID FORMATS, THE CASE OF LIBERAL ADULT EDUCATION** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2025.1436)]
+- [2025] **5 Days, 5 Stories: Using Technology to Promote Empathy in the Workplace** *arXiv* [[paper](https://arxiv.org/abs/2506.19495)]
+- [2025] **Sustainable practices for using digital technology in informal workplace learning** *Studies in Continuing Education* [[paper](https://doi.org/10.1080/0158037x.2025.2511225)]
+- [2025] **The impact of social media on digital guanxi development in the Chinese workplace: A technology affordance perspective** *International Journal of Information Management* [[paper](https://doi.org/10.1016/j.ijinfomgt.2025.102933)]
+- [2025] **Motivation and Retention in the Modern Workplace: Adapting Maslow, Herzberg, and Vroom for Retention Strategies in the Digital Era** *RESEARCH REVIEW International Journal of Multidisciplinary* [[paper](https://doi.org/10.31305/rrijm.2025.v10.n5.020)]
+- [2025] **Smart Buildings and Digital Twin to Monitoring the Efficiency and Wellness of Working Environments: A Case Study on IoT Integration and Data-Driven Management** *Applied Sciences* [[paper](https://doi.org/10.3390/app15094939)]
+- [2025] **Study of Employee Privacy Rights in the Digital Age** *Journal of Information Systems Engineering & Management* [[paper](https://doi.org/10.52783/jisem.v10i45s.9036)]
+- [2025] **Breaking Barriers Redefining Gender Roles in the Digital Age Workforce** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-9836-4.ch002)]
+- [2025] **Embracing Emotional Intelligence in Digital Workspaces** *Auerbach Publications eBooks* [[paper](https://doi.org/10.1201/9781032715377-15)]
+- [2025] **Neurophysiological Data Collection at the Digital Workplace** *Lecture Notes in Information Systems and Organisation* [[paper](https://doi.org/10.1007/978-3-031-71385-9_16)]
+- [2025] **Digital Twin Use Case in Telecommunications Transport Network** *IEEE Wireless Communications and Networking Conference* [[paper](https://doi.org/10.1109/wcnc61545.2025.10978331)]
+- [2025] **Effective Workplace Communication: Organizational Subcultures and Communication Preferences for Gen Z’s** *Journal of the Kenya National Commission for UNESCO* [[paper](https://doi.org/10.62049/jkncu.v5i1.234)]
+- [2025] **The Role of digital workplace transformation in enhancing organizational sustainability: A post-pandemic analysis** *JOURNAL OF CONTEMPORARY ECONOMICS* [[paper](https://doi.org/10.7251/joce2509017m)]
+- [2025] **Digital anxiety the psychological toll of constant technological change in the workplace** *International Conference of Management and Industrial Engineering* [[paper](https://doi.org/10.56177/12icmie2025.117)]
+- [2025] **A Comprehensive Review of Cyber Hygiene Practices in the Workplace for Enhanced Digital Security** *JOIV: International Journal on Informatics Visualization* [[paper](https://doi.org/10.62527/joiv.9.1.3787)]
+- [2025] **LIABILITY IN A DIGITALIZED WORKPLACE: THE ROLE OF THE EU’S NEW AI FRAMEWORK BETWEEN INNOVATION AND SECURITY** *EU and comparative law issues and challenges series* [[paper](https://doi.org/10.25234/eclic/38128)]
+- [2025] **The Digital Co-Pilot: Navigating Ethical Dilemmas and Redefining Leadership Competencies in an AI-Augmented Workplace** *Falcons Journal of Advanced Research* [[paper](https://doi.org/10.63287/690239)]
+- [2025] **Differences in Violence among Professional and Non-Professional Females: A Study of Workplace Violence against Women in Bangladesh** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5276142)]
+- [2025] **Human-Artificial Intelligence Collaboration In The Modern Workplace: Maximizing Productivity And Transforming Job Roles** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5057414)]
+- [2025] **Towards organisations as learning workplaces: moving beyond certified, institutionalised continuing vocational education and training** [[paper](https://doi.org/10.2801/2218024)]
+- [2025] **The implementation of Digital Rights in the Work Environment in Selected EU Countries. The Implementation of The European Declaration on Digital Rights and Principles and the European Social Partners Framework Agreement in Germany, Italy, Luxembourg, Polan, Spain and Sweden** *RUIdeRA - Institutional University Repository (University of Castilla-La Mancha)* [[paper](https://hdl.handle.net/10578/47601)]
+- [2025] **PERAN DOSEN DIGITAL IMMIGRANT DALAM KOMUNIKASI VIRTUAL** *ALFIHRIS: Jurnal Inspirasi Pendidikan* [[paper](https://doi.org/10.59246/alfihris.v3i1.1195)]
+- [2025] **Generative AI in the Workplace: Adoption Patterns, Innovation Attributes, and Equity Implications at BHSSC** *Open PRAIRIE (South Dakota State University)* [[paper](https://openprairie.sdstate.edu/etd2/1865)]
+
+##### 2024
+
+- [2024] **OAIS CASE STUDY: A COMPARISON OF THE NUVOLO SOFTWARE PLATFORM USING THE “AUDIT AND CERTIFICATION OF TRUSTWORTHY DIGITAL REPOSITORIES, RECOMMENDED PRACTICE”** *Carolina Digital Repository (University of North Carolina at Chapel Hill)* [[paper](https://doi.org/10.17615/qtke-ke55)]
+- [2024] **Integration of Lean Six Sigma and IOT-Based Real-Time Monitoring for Workplace Hazard Reduction in Industrial Facilities** [[paper](https://doi.org/10.63125/xmhyhj07)]
+- [2024] **Cultivating Workplace Innovation: Establishing a Common Technical Language for Knowledge Management in a Digital Transformation Perspective - A UK-Based Global Consulting Firm Case Study** *IEEE International Conference on Technology Management, Operations and Decisions (ICTMOD)* [[paper](https://doi.org/10.1109/ictmod63116.2024.10878215)]
+- [2024] **(Im)politeness Strategies in Workplace Interviews –A Case Study of Characterization in The Pursuit of Happyness** *Proceedings of The International Conference on Future of Social Sciences and Humanities* [[paper](https://dx.doi.org/10.33422/fshconf.v2i1.572)]
+- [2024] **RETHINKING COURSE DESIGN IN THE DIGITAL ERA: A CASE STUDY IN ESP TEACHING** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2024.2461)]
+- [2024] **Balancing Act: The Psychological Effects of Remote Work on Employee Well-Being and Workplace Culture** [[paper](https://doi.org/10.62311/nesx/17908)]
+- [2024] **Identifying the role of active learning toward employee skill development and product development processes (A qualitative case study of digital start-ups in Indonesia)** *UBIR (University of Greater Manchester)* [[paper](https://ub-ir.bolton.ac.uk/esploro/outputs/conferenceproceeding/identifying-the-role-of-active-learning/9916296808841)]
+- [2024] **Problematic Workplace Behaviours in the Software Development Profession: Using Transactional Analysis to Diagnose Toxicity and Improve Relationships at Work** *Group & Organization Management* [[paper](https://doi.org/10.1177/10596011241276586)]
+- [2024] **Interactive Digitally Supported Design of Human-Centric Workplaces in Learning Factories** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-031-65411-4_29)]
+- [2024] **Reconfiguring digital embeddedness in hybrid work: The case of employee experience management platforms** *Information Systems Journal* [[paper](https://doi.org/10.1111/isj.12545)]
+- [2024] **A GLOBAL PERSPECTIVE: DIGITAL INSIGHTS INTO CRISIS COMMUNICATION DURING THE COVID-19 PANDEMIC - LESSONS LEARNED FOR WORKERS, WORKPLACES AND OUR COMMUNITY OF PRACTICE** *Occupational Medicine* [[paper](https://dx.doi.org/10.1093/occmed/kqae023.0078)]
+- [2024] **Digital Human Resource and Employee Wellbeing: A Case for Responsible Digital Work Engagement in Nigeria** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-58912-6_6)]
+- [2024] **Search Inside Yourself: Google, Mindfulness, and Workplace Wellbeing** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-80455-584-220241006)]
+- [2024] **Design of sociotechnical systems with the aspect of creating workplaces for people with reduced mobility** *Management of Development of Complex Systems* [[paper](https://dx.doi.org/10.32347/2412-9933.2024.58.93-102)]
+- [2024] **Differential attrition in randomized controlled trials of digital mental health interventions in the workplace: A systematic review and meta-analysis (EMPOWER H2020 project)** *European Psychiatry* [[paper](https://doi.org/10.1192/j.eurpsy.2024.338)]
+- [2024] **Digital Human Modeling in Improving the Ergonomics of Industrial Workplace – a Methodological framework** *Management and Production Engineering Review* [[paper](https://doi.org/10.24425/mper.2024.149999)]
+- [2024] **Digital Employee Monitoring and Its Implications for Workplace Trust and Psychological Safety** *International Academic Journal of Organizational Behavior and Human Resource Management* [[paper](https://doi.org/10.71086/iajobhrm/v11i1/iajobhrm1116)]
+- [2024] **Digital Tech Innovation: Transforming Society** [[paper](https://doi.org/10.62311/nesx/97897)]
+- [2024] **Artificial intelligence adoption in extended HR ecosystems: enablers and barriers. An abductive case research** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2023.1339782)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2089,6 +3288,30 @@
 - [2026] **Human–AI Collaboration and Intelligent Automation: The Role of AI Readiness and Digital Skills** *Turing Ledger Journal of Engineering & Technology* [[paper](https://scholarclub.org/index.php/TLJET/article/view/298)]
 - [2026] **Compliance with mandatory ID badge policies in Tanzanian public hospitals: A case study of Dar-es-Salaam referral hospitals** *International Journal of Research in Business and Social Science (2147-4478)* [[paper](https://doi.org/10.20525/ijrbs.v15i3.4935)]
 - [2026] **Executive Brief 02: When One Employee Downloads Free Software — How a Small Convenience Can Become an Enterprise Risk** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20785804)]
+- [2026] **Innovative Bargaining and Epistemic Leverage in the Digital Transformation: The Case of Lamborghini** *Forum for Social Economics* [[paper](https://doi.org/10.1080/07360932.2026.2662293)]
+- [2026] **An Investigation on the Impact of Digital Transformation of Education on the Employment Prospects of English Major Students: A Case Study of Zhengzhou Business University** *Educational Innovation Research* [[paper](https://doi.org/10.18063/eir.v4i2.1572)]
+- [2026] **Shaping Digital Employee Experience (DEX) in Swedish Municipalities : A Multiple Case Study of the Perceived Digital Workplace** *Högskolan Kristianstad Publikationer* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-227302)]
+- [2026] **Workplace mental health challenges and coping strategies of digital missionaries in the Philippines** [[paper](https://doi.org/10.63201/lndl9116)]
+- [2026] **Case Study of the Digital Transformation of HRM** *Routledge eBooks* [[paper](https://doi.org/10.1201/9781003606604-20)]
+- [2026] **Interpersonal relationships and career development competencies: a case study of the dynamic self-ball digital game** *International Journal of Innovation and Learning* [[paper](https://doi.org/10.1504/ijil.2026.154615)]
+- [2026] **Emotional Intelligence as a Human Leadership Capability in the AI-Driven Technology Workplace** *International Journal of Economics Business and Management Research* [[paper](https://doi.org/10.51505/ijebmr.2026.10921)]
+
+##### 2025
+
+- [2025] **The Romantic Workplace: How Coworking Spaces Drive Post-Digital Consumption** *Media and Communication* [[paper](https://doi.org/10.17645/mac.11281)]
+- [2025] **Introduction—Imagining the Post-COVID Workplace** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003396604-1)]
+- [2025] **Creating a Digital Dashboard in a Garment Manufacturing Unit—A Case Study** *Lecture Notes in Mechanical Engineering* [[paper](https://doi.org/10.1007/978-981-97-7150-9_28)]
+- [2025] **The Impact of Digital Divide on Women: A Rural Community Case** *Procedia Computer Science* [[paper](https://doi.org/10.1016/j.procs.2025.07.095)]
+- [2025] **Surveillance for Fun: A Qualitative Case Study of the Ethical Implications of Digital Trends in the Construction Sector** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5293892)]
+
+##### 2024
+
+- [2024] **Exploring Technology's Impact on Digitalization, Leadership, and Employee Performance: A Case Study of Local Authorities in Mauritius** *Annals of Dunarea de Jos University of Galati Fascicle I Economics and Applied Informatics* [[paper](https://doi.org/10.35219/eai15840409430)]
+- [2024] **Enhancing workplace safety and ergonomics with motion capture systems: Present state and a case study** *Advances in Production Engineering & Management* [[paper](https://doi.org/10.14743/apem2024.3.510)]
+- [2024] **Crafting a Winning Workplace Culture: Understanding Organizational Dynamics Using AI Tools** *Advances in business information systems and analytics book series* [[paper](https://doi.org/10.4018/979-8-3693-6447-5.ch002)]
+- [2024] **Research on the Impact of Digital Transformation on Corporate ESG - A Case Study of Jingdong Logistics** *Highlights in Business, Economics and Management* [[paper](https://dx.doi.org/10.54097/v7z3v670)]
+- [2024] **Digital and innovative tools for better health and productivity at the workplace** *OECD health working papers* [[paper](https://doi.org/10.1787/2ce05eb6-en)]
+- [2024] **Employees’ Experiences of Using a Mobile Health Application: A Qualitative Study Based on Digital Intervention** *Advances in Intelligent Systems and Computing* [[paper](https://doi.org/10.1007/978-3-031-56599-1_58)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2108,6 +3331,16 @@
 - [2026] **Law Enforcement and Media Responses to VAW in Tajikistan** *Central Asian Affairs* [[paper](https://doi.org/10.30965/22142290-12340050)]
 - [2026] **Occupational Accidents and the Transformation of Social Security Law in the Digital Workplace: The Case of Kazakhstan** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22031018)]
 - [2026] **The Impact of Oracle HCM Cloud on Employee Retention Strategies in Digital Workplaces** *E-Journal of Science and Emerging Technologies (EJSET)* [[paper](https://ejset.org/index.php/index/article/view/55)]
+- [2026] **From Classroom to Workplace: Common Pitfalls in Written Business Communication** *International Journal of Humanities Social Sciences and Education* [[paper](https://doi.org/10.20431/2349-0381.1302006)]
+
+##### 2025
+
+- [2025] **Healthcare Systems, Digital Transformation and Workplace Safety** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-031-99699-3_10)]
+- [2025] **Technological Integration and Human Resource Psychology: Examining the Interrelationship and Its Implications in the Digital Workplace** *Journal of Organizational and Human Resource Development Strategies* [[paper](https://doi.org/10.56741/ohds.v2i02.1143)]
+- [2025] **AI as a Collaborative Tool: Enhancing Workplace Efficiency Without Replacing Human Jobs** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem45217)]
+- [2025] **Sustainable Employee Engagement and Retention: A Review of Green HRM and Digital Integration for Modern Workplaces** *Advances in logistics, operations, and management science book series* [[paper](https://doi.org/10.4018/979-8-3693-8492-3.ch017)]
+- [2025] **Balancing Digital Efficiency With Human Connection in the Workplace** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-8171-7.ch002)]
+- [2025] **Artificial Intelligence and Workplace Inclusivity in the Information Technology Sector: Enhancing Access for Digitally Nascent Employees** *Journal of Emerging Technologies and Innovative Research* [[paper](https://doi.org/10.56975/jetir.v12i9.568912)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2123,12 +3356,25 @@
 
 ##### 2026
 
+- [2026] **Digital workplace accessibility and remote work as instruments of labour inclusion of persons with disabilities: Ukraine, the Republic of Moldova and the European context** *Ius et Societas: Interdisciplinary Journal* [[paper](https://doi.org/10.52326/ies.2026.2.01)]
 - [2026] **Detoxifying Toxic Communication: A Design Science Approach to Responsible AI** [[paper](https://arxiv.org/abs/2609.00361)]
 
 ##### 2024
 
 - [2024] **Revolutionising Role-Playing Games with ChatGPT** [[paper](https://arxiv.org/abs/2407.02048)]
 - [2024] **WorkR: Occupation Inference for Intelligent Task Assistance** [[paper](https://arxiv.org/abs/2407.18518)]
+
+[⬆ Back to top](#paper-list)
+
+#### Mechanism
+
+##### 2025
+
+- [2025] **Work in the green and digital transition : Insights from case studies in Spain and Sweden** *DiVA (Linkoping University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-219967)]
+
+##### 2024
+
+- [2024] **Managing the 3 Ps in Workplace Disruption: People, Place, and Process in the Case of Co-working Space** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-99-9371-0_10)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2139,6 +3385,8 @@
 ##### 2026
 
 - [2026] **Digital Transformation and the Ageing Workforce in the UK** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003643043-23)]
+- [2026] **Workplace ostracism in remote, hybrid and digitally mediated work: a scoping review protocol** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/mpdsz)]
+- [2026] **Literature Review on Industrial Safety, Occupational Health, and AI-Enabled Workplace Risk Management** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23938764)]
 - [2026] **Digital Fatigue in the Digital Workplace: Emerging Occupational Risks and the Georgian Context** *MODERN ISSUES OF MEDICINE AND MANAGEMENT* [[paper](https://doi.org/10.56580/geomedi87)]
 - [2026] **Digital Health Among Educators: A Scoping Review** *Healthcare* [[paper](https://doi.org/10.3390/healthcare14193313)]
 - [2026] **Technical education in the development of labor and business skills: A systematic review** *Multidisciplinary Reviews* [[paper](https://malque.pub/ojs/index.php/mr/article/view/18399)]
@@ -2182,6 +3430,33 @@
 - [2026] **DIGITAL DISRUPTIONS AND THE FUTURE OF WORK** *International Journal of Arts Humanities & Social Sciences* [[paper](https://doi.org/10.56815/irjahs/2026.v(2026)i1.55-68)]
 - [2026] **On methodological fit and interpretive boundaries in qualitative synthesis within the recent article: How do female healthcare staff experience the menopause transition in the workplace? A critical meta-synthesis** *Maturitas* [[paper](https://doi.org/10.1016/j.maturitas.2026.109012)]
 - [2026] **Literature Review: Peran Komunikasi Interpersonal dalam Menjembatani Gap Generasi pada Era Digital di Dunia Kerja** *MUKASI Jurnal Ilmu Komunikasi* [[paper](https://doi.org/10.54259/mukasi.v5i2.6365)]
+- [2026] **Review of "Digital Self-Guided Mental Health Interventions to Prevent Workplace Burnout and Enhance Psychological Wellness: Protocol for a Systematic Review"** [[paper](https://doi.org/10.14293/s2199-1006.1.sor-uncat.a12795410.v1.rfnhaj)]
+- [2026] **Review of Research on Work-Life Balance in the Digital Workplace Environment** *International Scientific Conference Region in the Development of Society* [[paper](https://doi.org/10.11118/978-80-7701-082-5-0130)]
+- [2026] **Organizational and Institutional Strategies Including Digital Solutions for Preventing Workplace Violence Against Nurses in Healthcare Settings: A JBI-Guided Scoping Review** *Open Science Framework* [[paper](https://osf.io/2snu5)]
+- [2026] **GENERATIONAL DIFFERENCES IN WORKPLACE MOTIVATION: A SYSTEMATIC LITERATURE REVIEW** *Scientific Papers of Silesian University of Technology Organization and Management Series* [[paper](https://doi.org/10.29119/1641-3466.2026.256.13)]
+
+##### 2025
+
+- [2025] **Toward Safer Workplaces: A Review of Digital Twin-Enabled Safety Training** *International Conference on Computer and Information Technology (ICCIT)* [[paper](https://doi.org/10.1109/iccit68739.2025.11491474)]
+- [2025] **Employee Adoption and Leverage of Generative AI in the Workplace: A Systematic Review** *The Journal of Information Systems* [[paper](https://doi.org/10.5859/kais.2025.34.4.97)]
+- [2025] **Optimizing Workplace Digital Mental Health Interventions: Systematic Review and Meta-Analysis** *Journal of Medical Internet Research* [[paper](https://doi.org/10.2196/71253)]
+- [2025] **Exploring Mentor and Supervisor Views on Newly Qualified Nurses in Digital Workplaces: A Qualitative Review** *International Journal of Environmental Sciences* [[paper](https://theaspd.com/index.php/ijes/article/view/6199)]
+- [2025] **Barriers and facilitators impacting the implementation of digital interventions targeted at mental health and musculoskeletal disorders in the workplace: a scoping review protocol** *Systematic Reviews* [[paper](https://doi.org/10.1186/s13643-025-02881-5)]
+- [2025] **The Dual Impact of Digital Connectivity: Balancing Productivity and Well-Being in the Modern Workplace** *International Journal of Environmental Research and Public Health* [[paper](https://doi.org/10.3390/ijerph22060845)]
+- [2025] **Digital transformation era: Impact of cybersecurity on workplace mental health** *Scientific Studios on Social and Political Psychology* [[paper](https://doi.org/10.61727/sssppj/1.2025.06)]
+- [2025] **A comprehensive overview of Generation Z in the workplace: Insights from a scoping review** *SA Journal of Industrial Psychology* [[paper](https://doi.org/10.4102/sajip.v51i0.2263)]
+- [2025] **Strategies to Enhance Team Performance in Digital Workplaces: Review of Empirical Evidences** *Scholedge International Journal of Management & Development* [[paper](https://doi.org/10.19085/sijmd100801)]
+- [2025] **The impact of digital fatigue on employee productivity and well-being: A scoping literature review** *Environment and Social Psychology* [[paper](https://doi.org/10.59429/esp.v10i2.3420)]
+- [2025] **Impact of digitalization in workplace mindfulness-based interventions : a systematic review** *Digital Library of the University of Innsbruck (University of Innsbruck)* [[paper](https://resolver.obvsg.at/urn:nbn:at:at-ubi:1-178791)]
+
+##### 2024
+
+- [2024] **A Recent Systematic Review of Digital Workplace Adoption: Digital Competencies, Impacts and Challenges** *Journal of Advanced Research in Applied Sciences and Engineering Technology* [[paper](https://doi.org/10.37934/araset.54.1.154175)]
+- [2024] **Millennial Innovations In The Modern Workplace: A Systematic Literature Review** *PROSENAMA* [[paper](https://prosenama.upnjatim.ac.id/index.php/prosenama/article/view/65)]
+- [2024] **Exploring the Impact of Organizational Citizenship Behaviour on Workplace Performance: A Literature Review** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2024.8090301)]
+- [2024] **Workplace Well-Being in Industry 5.0: A Worker-Centered Systematic Review** *Sensors* [[paper](https://doi.org/10.3390/s24175473)]
+- [2024] **Evaluating the Impact of Digital Health Interventions on Workplace Health Outcomes: A Systematic Review** *Administrative Sciences* [[paper](https://doi.org/10.3390/admsci14060131)]
+- [2024] **Effectiveness of workplace interventions with digital elements to reduce sedentary behaviours in office employees: a systematic review and meta-analysis** *International Journal of Behavioral Nutrition and Physical Activity* [[paper](https://doi.org/10.1186/s12966-024-01595-6)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2189,7 +3464,14 @@
 
 ##### 2026
 
+- [2026] **CYBERSECURITY AWARENESS AND HUMAN RESOURCE POLICIES IN THE ERA OF DIGITAL WORKPLACES: A CRITICAL REVIEW** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24858683)]
+- [2026] **The Digital Training Alignment Cycle (DTAC): A Critical Integrative Review of Emerging Workplace Competencies** *Pensamiento Americano* [[paper](https://doi.org/10.21803/penamer.19.41.1211)]
+- [2026] **Burnout among nurses and doctors through the Job Demands-Resources lens: A review of causes, community health impact and prevention in a digital workplace** [[paper](https://doi.org/10.54878/njm9bs40)]
+- [2026] **Technostress in AI-Enabled Workplaces: A Systematic Literature Review and Conceptual Framework for the Digital Strain Mechanism** *International Journal of Education, Vocational and Social Science* [[paper](https://e-journal.citakonsultindo.or.id/index.php/ijevss/article/view/7368)]
 - [2026] **Human-Centered AI for Maritime Safety Culture** *Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)* [[paper](https://doi.org/10.2118/235967-ms)]
+- [2026] **Generation and regulation of workplace stress in digitally mediated work: An integrative review** *Human Resources Management and Services* [[paper](https://doi.org/10.18282/hrms6596)]
+- [2026] **Understanding Stress and Strain in the Digital Workplace** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-7739-1.ch001)]
+- [2026] **THE ROLE OF ARTIFICIAL INTELLIGENCE IN HYBRID AND DIGITAL WORKPLACE TRANSFORMATION** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftms2b2c12)]
 - [2026] **Innovative Job Performance in Digitally Enabled Workplaces: A Systematic Review and Bibliometric Synthesis of Individual-Level Innovative Work Behavior** *Indonesian Journal of Business and Entrepreneurship Research* [[paper](https://doi.org/10.62794/ijober.v4i4.545)]
 - [2026] **Peer Review Report For: Bridging the Electronic Surveillance Gap: A Comparative Legal Analysis of Workplace Privacy in the Digital Age. [version 1; peer review: 1 approved with reservations]** [[paper](https://doi.org/10.5256/f1000research.201366.r530562)]
 - [2026] **The Impact of Communication Overload and Fragmented Messaging on Productivity in Digital Workplaces** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23103478)]
@@ -2237,6 +3519,10 @@
 - [2026] **A Conceptual Design Framework for Integrating Smart PPE Monitoring with Proposed Predictive Analytics in Smart Manufacturing Safety Management** *Asia-pacific Journal of Convergent Research Interchange* [[paper](https://doi.org/10.47116/apjcri.2026.10.23)]
 - [2026] **Generative AI in aging societies: the risk of a double divide** *Frontiers in Artificial Intelligence* [[paper](https://doi.org/10.3389/frai.2026.1973907)]
 - [2026] **Wisdom at Work: Indian Knowledge Systems and Emerging Management Paradigms** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23365621)]
+- [2026] **A Scoping Review of Women in the Engineering Workplace** *IEEE Frontiers in Education Conference (FIE)* [[paper](https://doi.org/10.1109/fie68827.2026.11807224)]
+- [2026] **Employee Surveillance Technologies: Balancing Organizational Performance, Digital Governance, and Workplace Rights** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.07.1026.34010)]
+- [2026] **PET-FRIENDLY WORKPLACES AS AN EMERGING ORGANIZATIONAL RESPONSE TO CHANGING SOCIETAL EXPECTATIONS: A SYSTEMATIC REVIEW** *Yildiz Technical University - AVESIS* [[paper](https://avesis.yildiz.edu.tr/publication/details/1f7a125b-ff4b-459c-ae50-004bae9e7e0e/oai)]
+- [2026] **A Narrative Literature Review on the Adoption of Artificial Intelligence in the Nigerian Workplace: Prospects and Challenges** *Journal of Industrial and Organisational Behaviour in Africa* [[paper](https://doi.org/10.68422/jioba.jioba.v2i2.006)]
 - [2026] **Intersectionality, legitimacy and women's digital leadership in AI-enabled workplaces: a systematic review** *Equality Diversity and Inclusion An International Journal* [[paper](https://doi.org/10.1108/edi-02-2026-0125)]
 - [2026] **Technostress in the Digital Workplace: A Systematic Literature Review of Antecedents, Employee Outcomes, and Mitigation Strategies** *Journal of Economic Education and Entrepreneurship Studies* [[paper](https://doi.org/10.62794/je3s.v7i5.515)]
 - [2026] **From emergency telework to hybrid workplace learning: a systematic review of digital upskilling, organisational support and performance** *European journal of training and development* [[paper](https://doi.org/10.1108/ejtd-06-2026-0179)]
@@ -2273,6 +3559,8 @@
 - [2026] **Competency-based Nursing Education in Community, Mental Health, Midwifery, and Child Health: A Comprehensive Review** *Natural Resources for Human Health* [[paper](https://doi.org/10.53365/nrfhh.1488)]
 - [2026] **Effectiveness of self-instructional modules and other educational strategies on breastfeeding outcomes among working mothers: A systematic review and meta-analysis** *International Journal of Advance Research in Nursing* [[paper](https://doi.org/10.33545/nursing.2026.v9.i9.a.781)]
 - [2026] **SCIENTIFIC LITERATURE REVIEW: GENERATIONAL SHIFTS AND COMPARATIVE ANALYSIS OF PERSONALITY TRAITS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22668748)]
+- [2026] **Mapping Workplace Cyberbullying in Digital Work Environments: Toward an Organizational Perspective** *IEEE International Symposium on Intelligent Systems and Informatics (SISY)* [[paper](https://doi.org/10.1109/sisy71351.2026.11738514)]
+- [2026] **Artificial Intelligence as a Workplace Coping Resource for Healthcare Workers: A Review** *Health Economics and Management Review* [[paper](https://doi.org/10.61093/hem.7(3).22-36.2026)]
 - [2026] **The algorithmic management paradox: a structured integrative review of perceived autonomy on performance in digital workplaces** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.1829522)]
 - [2026] **Visual Presenteeism in the digital workplace: A scoping review of dry eye disease, digital eye strain and work productivity** *Journal of Medical and Biosciences Research.* [[paper](https://doi.org/10.70164/jmbr.v3i4.1298)]
 - [2026] **Toward a multilevel understanding of knowledge hiding in digital workplaces: Insights and opportunities** *Technology in Society* [[paper](https://doi.org/10.1016/j.techsoc.2026.103524)]
@@ -2309,6 +3597,8 @@
 - [2026] **Comprehensive Literature Review: Artificial Intelligence and Corporate Culture** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21966158)]
 - [2026] **Developing a Competency-Based Assessment Kit for Malaysian Culinary Arts Vocational Education: A PRISMA-Guided Systematic Review and CiteSpace Knowledge Mapping Analysis** *International Journal of Computer Information Systems and Industrial Management Applications* [[paper](https://doi.org/10.70917/ijcisim-2026-5138)]
 - [2026] **Language proficiency and literary competence as career capital: Employment, career mobility, and participation in the global economy—a critical literary review of english literature education** *Research Journal in Advanced Humanities* [[paper](https://royalliteglobal.com/advanced-humanities/article/view/2862)]
+- [2026] **Technostress and Productivity in the Digital Workplace: A Narrative Review** *International Journal of Management and Sustainability Practices* [[paper](https://doi.org/10.83949/ijmsp.v1.i3.000023)]
+- [2026] **Digital Monitoring in the Workplace: A Critical Review of Trust, Autonomy, and Stress in the Era of Performance Management Tools** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2026.100700989)]
 - [2026] **Digital workplace competencies and their outcomes: A systematic literature review** *Technological Forecasting and Social Change* [[paper](https://doi.org/10.1016/j.techfore.2026.124832)]
 - [2026] **AI governance and employee well-being in digital workplaces: A systematic literature review** *Digital Theory Culture & Society* [[paper](https://doi.org/10.61126/dtcs.v4i1.152)]
 - [2026] **Fear of Digital Exclusion and Workplace Anxiety in Contemporary Organisations: A Conceptual Review and Research Agenda** *Intercontinental Journal of Social Sciences* [[paper](https://doi.org/10.62583/62fqcc68)]
@@ -2371,6 +3661,80 @@
 - [2026] **Humans as Objects and Subjects in Digital Human Resource Management: A Systematic Literature Review** *JURISMA Jurnal Riset Bisnis & Manajemen* [[paper](https://doi.org/10.34010/jurisma.v16i1.19070)]
 - [2026] **Technology-driven workplace transformation: changes, challenges, and opportunities** *Management & Sustainability An Arab Review* [[paper](https://doi.org/10.1108/msar-08-2025-0295)]
 - [2026] **Application of Health Informatics in Workplace Violence Surveillance and Prevention in Nursing Practice: Implications for Low-Resource Settings** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/irev9i10-1716914)]
+- [2026] **Human Resource Management in the Digital Workplace: Challenges and Future Directions** *Journal of Golden Generation Economic* [[paper](https://ejournal.lppnusantara.com/index.php/jggeconomic/article/download/635/555)]
+- [2026] **Managing Human AI Collaboration: Strategic HR Approaches in Digital Workplaces** *World Journal of Arts, Education and Literature* [[paper](https://doi.org/10.65336/wjael.2026.3401)]
+- [2026] **Understanding Digital Fatigue in the Workplace: A Systematic Literature Review** *Indonesian Interdisciplinary Journal of Sharia Economics (IIJSE)* [[paper](https://e-journal.uac.ac.id/index.php/iijse/article/view/9286)]
+- [2026] **Technostress and Coping in the Digital Workplace: A Systematic Review of Stress Creators, Coping Strategies, and Organizational Moderators** *Policy Journal of Social Science Review* [[paper](https://policyjssr.com/index.php/pjssr/article/view/808)]
+- [2026] **Digital Self-Guided Mental Health Interventions to Prevent Workplace Burnout and Enhance Psychological Wellness: Systematic Review of Theory, Content, and Effectiveness (Preprint)** [[paper](https://doi.org/10.2196/preprints.95845)]
+- [2026] **The Impact of Digitalization and Remote Work on Workplace Isolation and Employees’ Performance** *International Journal of Science and Management Studies (IJSMS)* [[paper](https://doi.org/10.51386/25815946/ijsms-v9i2p102)]
+- [2026] **Transformational Leadership, Employee Well-Being, and Organizational Resilience in Digitally Evolving Workplaces** *Research Consortium Archive* [[paper](https://rcresearcharchive.com/index.php/journal/article/view/994)]
+- [2026] **SAFETY KNOWLEDGE AND ITS IMPACT ON WORKPLACE ACCIDENTS: A SYSTEMATIC LITERATURE REVIEW** *International Journal of Innovation and Industrial Revolution* [[paper](https://doi.org/10.35631/ijirev.824002)]
+- [2026] **Playing for better health: Gamification in digital workplace health promotion – A structured review of design elements, outcomes, and mechanisms from a self-determination theory perspective** *Digital Health* [[paper](https://doi.org/10.1177/20552076261481633)]
+- [2026] **Investigating Psychosocial Risk Factors in the Workplace: A Systematic Review** *Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT & NCON)* [[paper](https://doi.org/10.1109/ectidamtncon67592.2026.11460093)]
+- [2026] **Social Structures and Digital Platforms: The Dynamics of Individual Behaviour in the Workplace** *International Journal of Service Science, Management, Engineering, and Technology* [[paper](https://ejournalisse.com/index.php/isse/article/view/255)]
+- [2026] **Review of Research: The Impact of Modern Technologies and Artificial Intelligence on Internal Communication in the Digital Workplace** *International Scientific Conference Region in the Development of Society* [[paper](https://doi.org/10.11118/978-80-7701-082-5-0147)]
+- [2026] **Mapping Knowledge Creation in Digital and Workplace Environments: A Data-Driven Scoping Review of Trialogical Learning** *AHFE international* [[paper](https://doi.org/10.54941/ahfe1007288)]
+- [2026] **Digital Self-Guided Mental Health Interventions to Prevent Workplace Burnout and Enhance Psychological Wellness: Protocol for a Systematic Review** *JMIR Research Protocols* [[paper](https://doi.org/10.2196/80417)]
+- [2026] **Digital interventions for mental health at work: A review of recent advances** *Huanjing yu zhiye yixue* [[paper](https://doaj.org/article/bafbf5f5ef2f4a2ebb13136c60ec1cc1)]
+- [2026] **A Contemporary Review on Stress and Coping Strategies in the Workplace: Recent Perspectives (2020–2025)** *Shanlax International Journal of Management* [[paper](https://doi.org/10.34293/management.v13i3.9735)]
+
+##### 2025
+
+- [2025] **Workplace Digitalization and Organizational Efficiency in Manufacturing Firms in Nigeria: A Theoretical Review of Digital Frontiers** *International Journal of Advanced Academic Research* [[paper](https://doi.org/10.46654/ijaar1112-1760)]
+- [2025] **Beyond Workplace Boundaries: A Systematic Review of Fintech Adoption Determinants in the Digital Era** *Architecture Image Studies* [[paper](https://doi.org/10.62754/ais.v6i4.680)]
+- [2025] **Generational Perceptions of Digital Ethics and Employee Well-Being in AI-Enabled Health and IT Workplaces: A Systematic Review** *The Maldives National Journal of Research* [[paper](https://doi.org/10.62338/0rw0jt51)]
+- [2025] **Workplace Loneliness Experience Among Older Professionals (Aged ≥50 Years) in the Context of Digitalization: Protocol for a Scoping Review** *JMIR Research Protocols* [[paper](https://doi.org/10.2196/81843)]
+- [2025] **MOTIVATION IN THE DIGITAL WORKPLACE: CHALLENGES AND OPPORTUNITIES** *Annals - Economy Series* [[paper](https://doaj.org/article/a715fde3845543efa318f7b96d770dea)]
+- [2025] **Workplace Monitoring, Digital Tracking and Employee Privacy: A Legal Assessment** *International Journal of Research & Technology* [[paper](https://ijrt.org/j/article/view/726)]
+- [2025] **Digital Communication Social Norms in the Workplace and Their Relationship with Employee Collective Solidarity** *International Journal of Service Science, Management, Engineering, and Technology* [[paper](https://ejournalisse.com/index.php/isse/article/view/267)]
+- [2025] **Unifying the threads of workplace digitalization: a bibliometric analysis of research tenor between 2014 and 2024** *Global Knowledge, Memory and Communication* [[paper](https://doi.org/10.1108/gkmc-10-2024-0684)]
+- [2025] **When Creativity Meets Technology: A Systematic Review of Digital Creativity in the Workplace** *Human Resource Development Review* [[paper](https://doi.org/10.1177/15344843251397184)]
+- [2025] **A Method for Implementing Engaging Digital Workplaces Using Design Science Research** *Proceedings of the International Conference on Information Systems Development* [[paper](https://doi.org/10.62036/isd.2025.86)]
+- [2025] **A Systematic Literature Review and Bibliometric Analysis of Workplace Coaching** *F1000Research* [[paper](https://doi.org/10.12688/f1000research.171808.2)]
+- [2025] **Renewing Labour Process Theory in the Digital Workplace** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-95-2689-5_2)]
+- [2025] **Developing knowledge in digital workplaces: a sociomaterial-SECI integrative framework** *Journal of Knowledge Management* [[paper](https://doi.org/10.1108/jkm-03-2025-0306)]
+- [2025] **Sustainable IT Practices for Employee Workplace Happiness: A Bibliometric Review** *International Journal of Innovative Research and Growth* [[paper](https://doi.org/10.26671/ijirg.2025.4.14.184)]
+- [2025] **The consequences and theoretical explanation of workplace AI on employees: a systematic literature review** *Journal of Digital Management* [[paper](https://doi.org/10.1007/s44362-025-00016-3)]
+- [2025] **Factors and consequences of loneliness in the digital workplace: A systematic literature review and framework for empirical testing** *CEUR Workshop Proceedings* [[paper](https://ceur-ws.org/vol-4034/paper85.pdf)]
+- [2025] **What drives workplace learning: a systematic review of key antecedents** *Journal of Workplace Learning* [[paper](https://doi.org/10.1108/jwl-05-2025-0119)]
+- [2025] **Enterprise social media in contemporary workplaces: a computational literature review** *Frontiers in Communication* [[paper](https://doi.org/10.3389/fcomm.2025.1616365)]
+- [2025] **HRM Implementation, gig work, and the amo framework: A systematic review of evolving dynamics in the modern digital workplace** *Multidisciplinary Reviews* [[paper](https://doi.org/10.31893/multirev.2026113)]
+- [2025] **Workplace Stress in the Era of Digital Transformation: A Psychological Approach to Employee Well-Being** *RIGGS: Journal of Artificial Intelligence and Digital Business* [[paper](https://doi.org/10.31004/riggs.v4i3.2493)]
+- [2025] **Enhancing sustainable innovation through workplace well-being and digital capability: A systematic literature review toward responsible and cleaner consumption** *Cleaner and Responsible Consumption* [[paper](https://doi.org/10.1016/j.clrc.2025.100305)]
+- [2025] **Bridging the Digital Skills Gap: A Systematic Literature Review of Technology Adaptability in Vocational Education and Training** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2025.906000219)]
+- [2025] **(Re)Framing the Relationship of Age and Digital Technology Use at Work: A Scoping Review** *Open Science Framework* [[paper](https://osf.io/z3htj)]
+- [2025] **Systematic review of digital health interventions to support self-management of low back pain in the workplace** *Digital Health* [[paper](https://doi.org/10.1177/20552076251336281)]
+- [2025] **Exploring the Factors Influencing Productivity in the Digital Workplace** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-76902-3_10)]
+- [2025] **Does Digitalization Benefit Employees? A Systematic Meta-Analysis of the Digital Technology–Employee Nexus in the Workplace** *Systems* [[paper](https://doi.org/10.3390/systems13060409)]
+- [2025] **Understanding Cyberloafing: A Systematic Literature Review of Workplace Antecedents and Behavioural Theories** *International Journal of Social Science and Human Research* [[paper](https://doi.org/10.47191/ijsshr/v8-i5-62)]
+- [2025] **Digital Disconnection Psychology: Impact on Workplace Wellbeing and Productivity** *Journal of Wellbeing Management and Applied Psychology* [[paper](https://doi.org/10.13106/jwmap.2025.vol8.no2.39)]
+- [2025] **Happiness management and workplace well-being: Evolution, key insights, and future directions. A systematic review** *methaodos revista de ciencias sociales* [[paper](https://doi.org/10.17502/mrcs.v13i1.848)]
+- [2025] **Unveiling ChatGPT's Role as a Digital Assistant: A Systematic Literature Review on Workplace Training and Skill Development** *The Institute of Management and Economy Research* [[paper](https://doi.org/10.32599/apjb.16.1.202503.63)]
+- [2025] **Leveraging employee experience for employee retention at workplace 4.0-a systematic review** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003616306-62)]
+- [2025] **Developing the Digital Communication Acceptance Scale (DICAS) for Measuring Employee Acceptance of Digital Communication Technologies in the Workplace** *International Journal of Business Communication* [[paper](https://doi.org/10.1177/23294884251322492)]
+- [2025] **Effectiveness of Digital Mental Health Interventions in the Workplace: Umbrella Review of Systematic Reviews** *JMIR Mental Health* [[paper](https://doi.org/10.2196/67785)]
+- [2025] **Managing cyber incivility in digital workplaces: a systematic review and HR strategies** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-09-2024-4789)]
+- [2025] **Unplugging beyond the workplace: A scoping review of non-work digital detox strategies** *Social Sciences & Humanities Open* [[paper](https://doi.org/10.1016/j.ssaho.2025.101812)]
+- [2025] **Evaluating the Efficacy of Biometric-Enabled Digital Health Platforms in Employee Well-Being Programs: A Review of Predictive Mental Health Analytics in Workplace Settings** *International Journal of Multidisciplinary Evolutionary Research* [[paper](https://doi.org/10.54660/ijmer.2025.6.2.75-83)]
+- [2025] **Exploring Human–AI Dynamics in Enhancing Workplace Health and Safety: A Narrative Review** *International Journal of Environmental Research and Public Health* [[paper](https://doi.org/10.3390/ijerph22020199)]
+- [2025] **AI's Role in Digital Transformation and Workplace Spirituality Enhancement** *AIMS International Conference on Management (AIMS)* [[paper](https://doi.org/10.26573/2025.22.1.37)]
+- [2025] **The impact of workplace digitalization, digital competencies, and artificial intelligence empowermt on individual job performance.** *Vilnius University Institutional Repository* [[paper](https://repository.vu.lt/vu:elabaetd238880974&preflang=en_us)]
+- [2025] **DEX -Digital Employee Experience at Digital Workplace; Challenges and Strategic Implications for Organization Practicality** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5340857)]
+- [2025] **AI Integration in the IT Professional Workplace: A Scoping Review and Interview Study with Implications for Education and Professional Competencies** *ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)* [[paper](https://doi.org/10.1145/3689187.3709607)]
+
+##### 2024
+
+- [2024] **Exploring Leadership in the Hybrid Workplace** *International Journal of Advanced Corporate Learning (iJAC)* [[paper](https://doi.org/10.3991/ijac.v17i4.50857)]
+- [2024] **A Systematic Review of Learning Opportunities Within the Crowdworkers’ Workplace** *Journal of Education and Learning* [[paper](https://doi.org/10.5539/jel.v14n2p19)]
+- [2024] **Workplace cyberbullying: a systematic literature review on its definition, theories, and the role of HRD** *Cogent Business & Management* [[paper](https://doi.org/10.1080/23311975.2024.2408443)]
+- [2024] **The Impact of Work from Home on Digitalization and Workplace Trends: A Comprehensive Study** *International Journal of Innovations in Science Engineering And Management* [[paper](https://ijisem.com/journal/index.php/ijisem/article/view/94)]
+- [2024] **Workplace Safety and Efficiency in Laboratories: A Comprehensive Review** *Journal of Posthumanism* [[paper](https://doi.org/10.63332/joph.v4i2.3751)]
+- [2024] **Investigating the Existing Principle of Obedience in Workplaces: A Bibliometric Review** *International Journal of Academic Research in Business and Social Sciences* [[paper](https://dx.doi.org/10.6007/ijarbss/v14-i8/22374)]
+- [2024] **Workplace nomophobia: a systematic literature review** *Current Psychology* [[paper](https://doi.org/10.1007/s12144-024-06222-y)]
+- [2024] **Exploring Barriers and Engagement in Digital Workplaces: An Analysis Spanning the Periods Before, During, and After COVID** *Lecture Notes in Information Systems and Organisation* [[paper](https://doi.org/10.1007/978-3-031-57189-3_7)]
+- [2024] **THE ROLE OF EDUCATION AND TRAINING IN FOSTERING WORKPLACE DIVERSITY AND INCLUSION IN DIGITALLY ORIENTED ORGANIZATIONS** *AGORA INTERNATIONAL JOURNAL OF ECONOMICAL SCIENCES* [[paper](https://doi.org/10.15837/aijes.v18i1.6721)]
+- [2024] **Navigating Through the Digital Workplace: Measuring Leader Digital Competence** *Journal of Business and Psychology* [[paper](https://doi.org/10.1007/s10869-024-09947-6)]
+- [2024] **A novel Conceptualization of AI Literacy and Empowering Employee Experience at Digital Workplace Using Generative AI and Augmented Analytics: A Survey** *Journal of Electrical Systems* [[paper](https://doi.org/10.52783/jes.2031)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2386,19 +3750,45 @@
 - [2026] **AN OBSERVATORY STUDY ON DIGITAL HR ECOSYSTEMS: FROM E-HRM TO SMART WORKPLACES** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurnhhrb2p3c1)]
 - [2026] **Virtual Workplace and Employee Engagement** *Journal of Fundamental & Applied Business Research* [[paper](https://doi.org/10.70623/pewy7418)]
 
+##### 2025
+
+- [2025] **Personal Datafication in the Workplace – Are Modern Digital Work Surveillance Practices Reinventing Taylorism** *AIS Electronic Library (AISeL)* [[paper](https://aisel.aisnet.org/icis2025/is_good/is_good/10)]
+- [2025] **Nomophobia and FOMO Syndrome: Emerging Psychosocial Risks in the Digital Workplace** *Book Publisher International (a part of SCIENCEDOMAIN International)* [[paper](https://doi.org/10.9734/bpi/dhrd/v7/4837)]
+
 [⬆ Back to top](#paper-list)
 
 #### Survey
 
 ##### 2026
 
+- [2026] **Digital Transformation in Workplace Studies** [[paper](https://doi.org/10.83842/digitaltrawor)]
 - [2026] **THE IMPACT OF AI ON EVERYDAY LIFE** [[paper](https://doi.org/10.58168/intinfsys2026_117-123)]
 - [2026] **Connected Across Oceans, Disconnected at Arm’s Length: A Qualitative Meta-Synthesis of Phubbing and Human Relationships** *International Journal on Science and Technology* [[paper](https://doi.org/10.71097/ijsat.v17.i4.11653)]
 - [2026] **Androgynous leadership: a scoping literature review and critical analysis** *Management Review Quarterly* [[paper](https://doi.org/10.1007/s11301-026-00642-9)]
 - [2026] **Digital Workplace Technologies and the Inclusion of Disabled Workers: A Realist Review and Synthesis of Evidence and Workers' Perspectives** *New Technology Work and Employment* [[paper](https://doi.org/10.1111/ntwe.70042)]
+- [2026] **Understanding and Defining Ambidextrous Leadership in the Digital Workplace: A Follower-Centric Integrative Review** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-27166-2_2)]
 - [2026] **TACIT KNOWLEDGE TRANSFER IN WORKPLACE LEARNING: A SCOPING REVIEW OF HUMAN-CENTRED PRACTICES, DIGITAL SUPPORT, AND RESEARCH GAPS** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2026.0805)]
 - [2026] **Addressing workplace practices: combating the rising prevalence of computer vision syndrome** *Annals of Medicine and Surgery* [[paper](https://doi.org/10.1097/ms9.0000000000005204)]
 - [2026] **Adaptabilitas Generasi Z dalam Menghadapi Era Disrupsi Digital Menuju Indonesia Emas 2045: Literatur Review** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.32825015)]
+- [2026] **Organizational Culture in the Digital Workplace: A Bibliometric Review** *West Science Social and Humanities Studies* [[paper](https://doi.org/10.58812/wsshs.v4i04.2820)]
+- [2026] **Peer Review Report For: The Role of the Digital Workplace in Enhancing Productive Organizational Energy: An Analytical Study at the University of Fallujah [version 1; peer review: 1 approved, 1 approved with reservations]** *F1000Research* [[paper](https://doi.org/10.5256/f1000research.191963.r463594)]
+- [2026] **Computational Biomechanics for Ergonomic Workplace Design: A Review** *Augmented Human Research* [[paper](https://doi.org/10.1007/s41133-025-00090-2)]
+- [2026] **Artificial intelligence and techno-stress at workplaces: A scoping review** *University Library Linz repository (Johannes Kepler Universitat Linz)* [[paper](https://epub.jku.at/doi/10.35011/idimt-2026-409)]
+- [2026] **How Well-being in the Digital Workplace Shapes Employee Experience: A Socio-Technical Study on Loyalty and Performance** *Hawaii International Conference on System Sciences (HICSS)* [[paper](https://doi.org/10.24251/hicss.2026.760)]
+
+##### 2025
+
+- [2025] **Generative AI and Generation Z: Redefining Language, Identity, and Communication in the Digital Workplace** *Discourses on Culture* [[paper](https://doi.org/10.2478/doc-2025-0014)]
+- [2025] **Digital Accessibility in the Professional Workplace** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-5322-7.ch011)]
+- [2025] **Emotional Intelligence in the Digital Workplace key to Enhancing Retention & Reducing Resignations: A Literature Review** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-9944-6.ch001)]
+- [2025] **Workplace cyberbullying: A multidisciplinary review and agenda for future research in the era of artificial intelligence** *International Journal of Information Management* [[paper](https://doi.org/10.1016/j.ijinfomgt.2025.102910)]
+- [2025] **EMPLOYEE WELL-BEING IN THE DIGITAL ERA: BALANCING TECHNOLOGY AND MENTAL HEALTH IN THE WORKPLACE** *Journal of Economic, Bussines and Accounting (COSTING)* [[paper](https://doi.org/10.31539/costing.v8i2.14549)]
+
+##### 2024
+
+- [2024] **Digital trust and social interactions among employees in the workplace** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781032633749-10)]
+- [2024] **The Future Digital Workplace:** *Gading Journal for the Social Sciences* [[paper](https://doi.org/10.24191/gading.v27i1.426)]
+- [2024] **Work readiness of graduates in the digital age: A literature review** *Ho Chi Minh City Open University Journal of Science - Social Sciences* [[paper](https://doi.org/10.46223/hcmcoujs.soci.en.14.2.2820.2024)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2415,9 +3805,32 @@
 - [2026] **Transformational Leadership and Employee Engagement: A Systematic Review in the Digital Age** *Greenation International Journal of Economics and Accounting* [[paper](https://doi.org/10.38035/gijea.v4i4.1086)]
 - [2026] **AI TOOLS IN THE WORKPLACE: PRODUCTIVITY GAINS, DESKILLING RISKS AND THE ROLE OF CONTINUOUS EMPLOYEE EDUCATION** *SCIENCE International Journal* [[paper](https://doi.org/10.35120/sciencej0503369p)]
 - [2026] **AI Literacies for Adults in a GenAI Intensive Workforce: A Thematic Literature Review (2022–2026)** *Journal of Adolescent & Adult Literacy* [[paper](https://doi.org/10.1002/jaal.70075)]
+- [2026] **A Systematic Review of the Barriers to Workplace Participation for Marginalized Groups in Virtual Environments** *International Journal of Research and Innovation in Applied Science* [[paper](https://doi.org/10.51584/ijrias.2026.11070077)]
 - [2026] **Workplace Interventions to Improve Physical Activity, Reduce Sedentary Behavior, and Promote Healthy Diet Among Employees in Low- and Middle- Income Countries: A Systematic Review** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-9730653/v1)]
 - [2026] **A Literature Review on the Impact of Digital Hindrance Stressors on Employees' Psychological Need Satisfaction** *Academic journal of management and social sciences* [[paper](https://doi.org/10.54097/fmpy4s62)]
 - [2026] **Mapping the digital landscape of competency recognition: findings from a systematic review of RPL tools and practices** *R-libre (Université Téluq)* [[paper](https://r-libre.teluq.ca/4127/1/Mapping_the_Digital_Landscape_of_Competency_Recognition_.pdf)]
+- [2026] **Digital Platforms for Inclusive Workplaces: A Review of Social Media's Role in Organizational Inclusion** *INTERNATIONAL JOURNAL OF ADVANCE RESEARCH IN COMPUTER SCIENCE AND MANAGEMENT STUDIES* [[paper](https://doi.org/10.61161/ijarcsms.v14i3.6)]
+- [2026] **Generation Z in AI-Enabled Workplaces: A Systematic Review of Technostress, Digital Readiness, and Workplace Micro-Conflicts** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6479223)]
+- [2026] **Negotiations in the Digital Workplace: A Systematic Literature Review of Technology’s Impact on Conflict Dynamics** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6153187)]
+- [2026] **Leadership Competency Gaps in the Digital and Post-Pandemic Workplace: A Systematic Review of Emerging Skills, Challenges, and Organizational Outcomes** [[paper](https://doi.org/10.13140/rg.2.2.35377.34400)]
+
+##### 2025
+
+- [2025] **Literature Review: Business Communication In The Workplace** *HUMANUS: Jurnal Sosiohumaniora Nusantara* [[paper](https://jurnal.yp2n.org/index.php/humanus/article/view/310)]
+- [2025] **Psychological safety in software workplaces: A systematic literature review** *Information and Software Technology* [[paper](https://arxiv.org/abs/2508.03369)]
+- [2025] **Gen-X to Zoomers: A Systematic Review on Intergenerational Digital Tensions During Digitalisation** *Journal of Public Administration and Governance* [[paper](https://doi.org/10.5296/jpag.v14i2s.22591)]
+
+##### 2024
+
+- [2024] **The Role of ChatGpt in Knowledge Sharing and Collaboration Within Digital Workplaces: A Systematic Review** *Studies in Big Data* [[paper](https://doi.org/10.1007/978-3-031-52280-2_17)]
+
+[⬆ Back to top](#paper-list)
+
+#### Development
+
+##### 2026
+
+- [2026] **Beyond the Beaver: A Manager's Toolkit for Neuroinclusion in Digital Workplaces** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7412509)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2425,6 +3838,7 @@
 
 ##### 2026
 
+- [2026] **MOBILE DIGITAL DEVICE USE, WORKPLACE DISTRACTIONS, AND OCCUPATIONAL SAFETY: A SCOPING REVIEW** *International Archives of Medical Sciences and Public Health* [[paper](https://doi.org/10.53806/iamsph.v7i2.1748)]
 - [2026] **A COMPREHENSIVE REVIEW OF USING LSRW SKILLS FOR BETTER CAREER PREPAREDNESS** *International Journal of Novel Research and Development* [[paper](https://doi.org/10.56975/ijnrd.v11i9.328393)]
 
 [⬆ Back to top](#paper-list)
@@ -2435,6 +3849,9 @@
 
 ##### 2026
 
+- [2026] **The Impact of Generational Differences in Digital Skills on Workplace Collaboration, Leadership Effectiveness, and Organizational Productivity** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25155453)]
+- [2026] **Pilot randomized evaluation of a remotely supported, EMDR ‐informed digital adjunct for workplace‐related trauma symptoms** *Psychology and Psychotherapy: Theory, Research and Practice* [[paper](https://doi.org/10.1111/papt.70125)]
+- [2026] **Workplace Wellbeing Technology: Exploring Trust Pairs for Workplace Mental Health** *Australian Conference on Human-Computer Interaction (OzCHI)* [[paper](https://doi.org/10.1145/3847401.3857183)]
 - [2026] **Enriching Learning at Work Through the Inclusive Use of Digital Technologies and Innovation** *VETNET Conference Series* [[paper](https://doi.org/10.21240/vetcon/2026/ecer/80)]
 - [2026] **Teacher-Facing Generative AI and Workplace Mental Health in Higher Education: Perceived Demands and Resources** *Mental Health Global Challenges Journal* [[paper](https://doi.org/10.56508/mhgcj.v9i1.374)]
 - [2026] **A PRELIMINARY STUDY OF AI-BASED PSYCHIATRIC COUNSELLING TO MANAGE EMPLOYEES STRESS AND TO ASSESS WORKPLACE MENTAL HEALTH BY THE END OF THIS DECADE (2030)** *Advances in Clinical Medical Research* [[paper](https://doi.org/10.5281/zenodo.23333736)]
@@ -2496,6 +3913,7 @@
 - [2026] **Assessing hospital workers’ health: a tool for longitudinal health monitoring in a public tertiary hospital in Brazil’s Unified Health System (SUS)** *medRxiv* [[paper](https://doi.org/10.64898/2026.08.27.26361318)]
 - [2026] **Strategic Human Resource Management in the Georgian Hotel Industry: Current Trends and Talent Development Prospects** *InterConf* [[paper](https://doi.org/10.51582/interconf.19-20.08.2026.002)]
 - [2026] **Pemberdayaan Masyarakat Dalam Memahami Dan Mengoperasikan Alat Ukur Gps Geodetik** *Journal of Innovative and Creativity (Joecy)* [[paper](https://doi.org/10.31004/joecy.v6i2.13999)]
+- [2026] **PENGARUH KNOWLEDGE MANAGEMENT DAN DIGITAL WORKPLACE TERHADAP EMPLOYEE PERFORMANCE DI KANTOR PUSAT PT POS INDONESIA CILAKI** *Repository at Universitas Pendidikan Indonesia (Universitas Pendidikan Indonesia)* [[paper](https://repository.upi.edu/163803/1/s_pem_2204152_title.pdf)]
 - [2026] **Mixed-Method Process Evaluation of a Mobile Technology-Based Tailored Workplace Health Promotion Program** *Advances in Nursing Science* [[paper](https://doi.org/10.1097/ans.0000000000000655)]
 - [2026] **G²LM|LIC - LinkinOut Harassment: A Targeted Social Media Experiment to Reduce Workplace Harassment towards Women** [[paper](https://doi.org/10.15185/glmlic.1048.1)]
 - [2026] **Acquisition of workplace knowledge through individual and cooperative self-regulated learning** *International Journal of Mechanical Engineering Education* [[paper](https://doi.org/10.1177/03064190261468488)]
@@ -2511,6 +3929,7 @@
 - [2026] **Utilizing Digital Transformation for Enhancing Service Delivery in Well Construction Oil & Gas** *Midocean Journal for Research and Studies* [[paper](https://doi.org/10.71335/kzbjqt90)]
 - [2026] **Physiotherapists Experience With and View on Digital Health Technologies; a Qualitative Study From Norway (Preprint)** [[paper](https://doi.org/10.2196/preprints.105613)]
 - [2026] **E-recruitment Vs. Poaching in Recruitment: a Comparative Analysis of Digital Efficiency and Ethical Considerations** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i03.80192)]
+- [2026] **Prevalence of Text Neck Syndrome and Its Impact on Workplace Productivity and Activities of Daily Living among the Digital Workforce: A Cross-sectional Study** [[paper](https://doi.org/10.9734/ajmpcp/2026/v9i2452)]
 - [2026] **Generation Z Work Experience In The Digital Workplace** *Journal of Business Management* [[paper](https://doi.org/10.70963/jbusman.v2i2.767)]
 - [2026] **PUBLIC SPEAKING 5.0: EFFECTIVE COMMUNICATION TRAINING FOR GEN Z IN THE COMPETITIVE DIGITAL WORKPLACE** *IRPITAGE JOURNAL* [[paper](https://radjapublika.com/index.php/IRPITAGE/article/view/5622)]
 - [2026] **AN EMPIRICAL ANALYSIS: WORK–LIFE IMBALANCE AND ORGANISATIONAL WORKPLACE CULTURE AMONG BANKING EMPLOYEES IN THENI DISTRICT** *JOURNAL OF MANAGEMENT* [[paper](https://doi.org/10.34218/jom_13_02_001)]
@@ -2518,6 +3937,65 @@
 - [2026] **Transformasi dan Tantangan Karir di Era Digital: Strategi dan Pendekatan Bimbingan Karir** *Jurnal Konseling Komprehensif Kajian Teori dan Praktik Bimbingan dan Konseling* [[paper](https://doi.org/10.36706/jkk.v13i1.30)]
 - [2026] **Empowering Batik Bambu Mujur MSMEs with Smart Canting, Production Ergonomics, Digital Management, and Marketing 4.0** *Engagement Jurnal Pengabdian Kepada Masyarakat* [[paper](https://engagement.fkdp.or.id/index.php/engagement/article/view/2255)]
 - [2026] **When digital systems meet human-centred work: a qualitative study of information behaviour** *Information Research* [[paper](https://doi.org/10.47989/ir31isic65231)]
+- [2026] **Rethinking Workplace Safety: An Integrated AI System for Detecting Harassment Across Digital Communication Channels** *International Journal of Science and Research (IJSR)* [[paper](https://doi.org/10.21275/mr26419200919)]
+- [2026] **Digital wellbeing experience in the workplace: development and validation of the Work-Related Human Computer Interaction Questionnaire** *Frontiers in Public Health* [[paper](https://doi.org/10.3389/fpubh.2026.1778040)]
+- [2026] **Analyzing Digital Code Switching and Professional Linguistic Patterns on Workplace Messaging Platforms like Slack** *International Journal of English and Education* [[paper](https://doi.org/10.67050/ijee/v15i1/ijee261021)]
+- [2026] **When Workplace Sexual Harassment Goes Digital: Virtual Versus In-Person Sexual Harassment, Disability, and Occupational Harm Among University Employees** *Open Science Framework* [[paper](https://osf.io/8cmeq)]
+- [2026] **THE ROLE OF ENGLISH PROFICIENCY IN IMPROVING ACCOUNTING WORKPLACE PERFORMANCE** *Journal of Language Education (JoLE)* [[paper](https://doi.org/10.69820/jole.v4i1.524)]
+- [2026] **Uptake and engagement with digital mental health in the workplace: A mixed-methods analysis of the EMPOWER trial** *Internet Interventions* [[paper](https://doi.org/10.1016/j.invent.2026.100911)]
+- [2026] **Digital Workplace Dynamics: A Mixed-Methods Exploration of Technological, Cultural and Organizational Influences** *Social Sciences & Humanities in Asia* [[paper](https://doi.org/10.65098/ssha.02.2026.27.32)]
+- [2026] **Burnout: Building a balanced digital workplace: An empirical analysis** *International Journal of Commerce and Management Research* [[paper](https://doi.org/10.66856/ijcmr.2026.12.4.12334)]
+- [2026] **Reflections of Employees' Digital Addiction Experiences on Workplace Distraction, Safety Perception, and Collective Responsibility: A Phenomenological Study** *Human Factors and Ergonomics in Manufacturing & Service Industries* [[paper](https://doi.org/10.1002/hfm.70028)]
+
+##### 2025
+
+- [2025] **Recent Progress in Digital Mental Health: Focusing on Emerging Technology Interventions in the Workplace (Preprint)** [[paper](https://doi.org/10.2196/preprints.89827)]
+- [2025] **The digital workplace and meeting accessibility: A qualitative study on listening effort in video meetings for employees with hearing loss** *Work* [[paper](https://doi.org/10.1177/10519815251398498)]
+- [2025] **From Stress to Success: Understanding Employee Well-being in the Digitally Evolving Workplace** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.06.1125.38170)]
+- [2025] **Are counselling or psychological services more effective for improving mental health in the workplace?** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17729085)]
+- [2025] **Job Boredom and Cyberloafing Behavior: The Dynamics of Generation Z in the Digital Workplace** *Psikostudia: Jurnal Psikologi* [[paper](https://doi.org/10.30872/psikostudia.v14i4.21028)]
+- [2025] **Digital Insights into Workplace Breastfeeding in Indonesia: A Google Trends Analysis of Barriers and Opportunities** *Nutrients* [[paper](https://doi.org/10.3390/nu17213433)]
+- [2025] **Women's Leadership Communication Style in Overcoming Sexual Violence in the Workplace in the Digital Era** *Proceeding of The 5th ASPIKOM International CommunicationConference (AICCON 2025)* [[paper](https://doi.org/10.31947/aiccon2025.v1i1.47727)]
+- [2025] **Digital Workplace and Gender (In)equality among Working Parents in Post-COVID-19 Britain** *SocArXiv (OSF Preprints)* [[paper](https://doi.org/10.31235/osf.io/zs5bw_v1)]
+- [2025] **Changes in Neurodivergent Employees’ Wellbeing and Workplace Outcomes Over Time with use of Digital Support Tool Brain in Hand – A Mixed-Methods Explorative Study** *PsyArXiv (OSF Preprints)* [[paper](https://doi.org/10.31234/osf.io/tk9e4_v1)]
+- [2025] **Mindfulness in the digital workplace: an explorative study of the compatibility of mindfulness and technology** *BMC Digital Health* [[paper](https://doi.org/10.1186/s44247-025-00186-0)]
+- [2025] **Resilience of Generation Z in Workplace** *Jurnal Ilmiah Pendidikan Lingkungan dan Pembangunan* [[paper](https://doi.org/10.21009/plpb.v26i02.58431)]
+- [2025] **The Role of Workplace Spirituality in Enhancing Teacher’s Psychological Empoerment in the Digital Era** *Proceeding Conference On Psychology and Behavioral Sciences* [[paper](https://doi.org/10.61994/cpbs.v4i1.206)]
+- [2025] **Assessing the impact of virtual workplaces on collaboration and learning** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1581029)]
+- [2025] **LEARNING E-HEALTH IN RURAL PRIMARY CARE: A QUALITATIVE STUDY ON WORKPLACE AFFORDANCES** *EDULEARN proceedings* [[paper](https://doi.org/10.21125/edulearn.2025.0825)]
+- [2025] **Evaluation of the clinical use of a digital support app for employees with musculoskeletal pain and their employers in an industrial workplace. A mixed methods study** *Digital Health* [[paper](https://doi.org/10.1177/20552076251342014)]
+- [2025] **Being an ethnographic researcher in a modern workplace: advantages and challenges of digital ethnography** *Journal of Organizational Ethnography* [[paper](https://doi.org/10.1108/joe-11-2024-0085)]
+- [2025] **Can Digital CBT-I Be as a Scalable Workplace Solution for Insomnia-Related Productivity Losses?** *SLEEP* [[paper](https://doi.org/10.1093/sleep/zsaf090.0197)]
+- [2025] **Digital Transformation and Organizational Culture: A Sociological Examination of Employee Interactions in Modern Workplaces** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-7398-9.ch012)]
+- [2025] **Digital Age Workplace Security: Cyber Hygiene Approach in Remote Work** *İşletme Bilimi Dergisi* [[paper](https://doi.org/10.22139/jobs.1623655)]
+- [2025] **Mindfulness Interventions for Enhancing Mental Health Support in the Workplace** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0325.1184)]
+- [2025] **Digital CBT for insomnia and emotion regulation in the workplace: a randomised waitlist-controlled trial** *Psychological Medicine* [[paper](https://doi.org/10.1017/s0033291725000194)]
+- [2025] **Exploring Workplace Discrimination Through Digital Ethnography** *IRIS - University of Messina* [[paper](https://hdl.handle.net/11570/3334329)]
+- [2025] **Digital Working Environments. The De-Socialization of Workplaces** *Hawaii International Conference on System Sciences (HICSS)* [[paper](https://doi.org/10.24251/hicss.2025.575)]
+- [2025] **Brain in Hand Workplace Evaluation** *Open Science Framework* [[paper](https://osf.io/ukecg)]
+- [2025] **The effect of manager phubbing on workplace morale and sense of belonging** *Middle East J of Management* [[paper](https://doi.org/10.1504/mejm.2026.153670)]
+
+##### 2024
+
+- [2024] **REALITY AND ASPIRATIONS OF FILIPINO ESL TEACHERS IN THE DIGITAL WORKPLACE: A DESCRIPTIVE PHENOMENOLOGICAL STUDY** *Southeast Asian Journal of Multidisciplinary Studies* [[paper](https://research.cmc.edu.ph/index.php/journals/article/view/192)]
+- [2024] **Mentors' and supervisors' perspectives regarding newly qualified nurses' practice in digitally enabled workplaces: A qualitative study** *International Journal of Nursing Studies* [[paper](https://doi.org/10.1016/j.ijnurstu.2024.104968)]
+- [2024] **Adapting to the Digital Shift: Skills Development and Workplace Transformation in the Era of Human-Technology Collaboration** *Croatian Regional Development Journal* [[paper](https://doi.org/10.2478/crdj-2024-0010)]
+- [2024] **THE ROLE OF HAPPINESS IN THE WORKPLACE IN MEDIATING THE INFLUENCE OF DIGITAL TECHNOLOGY AND JOB SECURITY ON LECTURER PERFORMANCE** *International Conference of Business and Social Sciences* [[paper](https://dx.doi.org/10.24034/icobuss.v4i1.546)]
+- [2024] **The Digital Transformation of Work: How Will Automation Alter Future Workplaces?** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3693-5380-6.ch001)]
+- [2024] **Diversity, Equity and Inclusion: Best Practices for Fostering an Inclusive Workplace Culture in the Digital Age** *Economic Sciences.* [[paper](https://doi.org/10.69889/a2defb90)]
+- [2024] **Newly Qualified Canadian Nurses’ Experiences With Digital Health in the Workplace: Comparative Qualitative Analysis** *JMIR Medical Education* [[paper](https://doi.org/10.2196/53258)]
+- [2024] **User perceptions and utilisation of features of an AI-enabled workplace digital mental wellness platform ‘mindline at work’** *BMJ Health & Care Informatics* [[paper](https://doi.org/10.1136/bmjhci-2024-101045)]
+- [2024] **GDPiR: Managing Data Processing in the Workplace Through Industrial Relations: Slovakia** *RePEc: Research Papers in Economics* [[paper](https://celsi.sk/media/research_reports/celsi_rr_58_hbynnti.pdf)]
+- [2024] **GDPiR: Managing Data Processing in the Workplace Through Industrial Relations: Czech Republic** *RePEc: Research Papers in Economics* [[paper](https://celsi.sk/media/research_reports/celsi_rr_59_rnqp5fs.pdf)]
+- [2024] **IS DIGITAL MENTAL HEALTH INTERVENTION IN WORKPLACE A PARADIGM OF EAP (EMPLOYEE ASSISTANCE PROGRAM)?- A META-ANALYSIS** *Occupational Medicine* [[paper](https://dx.doi.org/10.1093/occmed/kqae023.1151)]
+- [2024] **DEVELOPMENT OF A REMOTE PARTICIPATORY WORKPLACE ENVIRONMENT PROGRAM FOR STRESS REDUCTION IN JAPAN** *Occupational Medicine* [[paper](https://dx.doi.org/10.1093/occmed/kqae023.1123)]
+- [2024] **Workplace performance measurement: digitalization of work observation and analysis** *Journal of Intelligent Manufacturing* [[paper](https://doi.org/10.1007/s10845-024-02419-x)]
+- [2024] **Analysis of the Effect Adoption Digital Technology on Workplace Digitalisation Transformation at PT Indosat Ooredoo Hutchison** *International Journal of Business and Management* [[paper](https://doi.org/10.5539/ijbm.v19n4p16)]
+- [2024] **Beyond workplace‐related issues: How Global Unions use digital activism to engage in social agenda‐setting** *Global Networks* [[paper](https://doi.org/10.1111/glob.12485)]
+- [2024] **Enhancing Employee Performance Within the Digital Workplace is a Key Focus** *Siber International Journal of Digital Business (SIJDB)* [[paper](https://doi.org/10.38035/sijdb.v1i3.29)]
+- [2024] **Mapping digital competencies in the business domain – an empirical workplace analysis using job advertisements** *Zeitschrift für Hochschulentwicklung* [[paper](https://doi.org/10.21240/zfhe/19-01/04)]
+- [2024] **The Significant Impact of Workplace Environment on Gen Z Performance in Indonesia** *Jurnal Manajemen* [[paper](https://doi.org/10.46806/jm.v13i1.1096)]
+- [2024] **Ethnographic data on the use of digital technology in informal learning within knowledge work** [[paper](https://dx.doi.org/10.17011/jyx/dataset/93419)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2525,8 +4003,15 @@
 
 ##### 2026
 
+- [2026] **How Digital Leadership Impacts Employee Performance in the Virtual Workplace of Dongguan Rural Commercial Bank** *Business Administration and Management Journal Review* [[paper](https://so01.tci-thaijo.org/index.php/bahcuojs/article/view/285302)]
+- [2026] **Human capital investment and employee outcomes in technology-intensive workplaces: The mediating role of digital work strain** *Problems and Perspectives in Management* [[paper](https://doi.org/10.21511/ppm.25(1).2027.03)]
+- [2026] **Unequal access, comparable benefit: clinical diagnosis, workplace adjustments, and outcomes of digital-human support in autistic and ADHD employees** *Research in Neurodiversity* [[paper](https://doi.org/10.1016/j.rin.2026.100105)]
+- [2026] **Towards a Sustainable Workplace: Effect of AI-enabled performance feedback, Learning Tools, Perceived Usefulness, and Digital Literacy on Employee Engagement in a Service Organization** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-11765793/v1)]
 - [2026] **Privacy Concern, Cognitive Trust and Employee Well-Being in Digital Workplace Information Systems** *Journal of Logistics Informatics and Service Science* [[paper](https://doi.org/10.33168/jliss.2026.1107)]
 - [2026] **Problem-based learning as innovation in basic accounting education: Achieving deep learning** *DOAJ (DOAJ: Directory of Open Access Journals)* [[paper](https://doaj.org/article/90b7936f0f7d4bdb82b4db9dafa32b3b)]
+- [2026] **WORKPLACE NEOLOGISMS IN CONTEMPORARY ENGLISH** *Linguistic and Conceptual Views of the World* [[paper](https://doi.org/10.17721/2520-6397.2026.2.05)]
+- [2026] **The Impact of Perceived Digital Workplace Surveillance on Work Alienation: The Mediating Role of Psychological Reactance and the Moderating Role of Leader Emotional Intelligence** *Perspectives in Social Sciences* [[paper](https://doi.org/10.63468/pss.299)]
+- [2026] **THE IMPACT OF WORKPLACE ENVIRONMENT ON HEALTHCARE PROFESSIONALS’ PERFORMANCE** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.vi.3676)]
 - [2026] **INSTRUCTIONAL DESIGN OF A WORKPLACE-ORIENTED GENERAL AIGC COURSE IN THE ERA OF DIGITAL INTELLIGENCE** *Educational research and human development.* [[paper](https://doi.org/10.61784/erhd3064)]
 - [2026] **Explainable AI for resource-aware intervention prioritization of digital burnout in healthcare workplaces** *Health Information Science and Systems* [[paper](https://doi.org/10.1007/s13755-026-00485-4)]
 - [2026] **RELEVANCE OF TRADITIONAL HR METHODS IN THE CONTEMPORARY WORKPLACE: ADVOCATING FOR A HYBRID HUMAN-CENTRIC MODEL** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18139718)]
@@ -2638,6 +4123,7 @@
 - [2026] **Pengaruh Penggunaan Artificial Intelligence terhadap Kinerja Karyawan di Era Transformasi Digital** *Jurnal Manajemen dan Ekonomi Kreatif* [[paper](https://doi.org/10.59024/jumek.v4i3.792)]
 - [2026] **Digital stress, employee performance, and mental well-being: examining the moderated mediation role of social media use** *Frontiers in Human Dynamics* [[paper](https://doi.org/10.3389/fhumd.2026.1828819)]
 - [2026] **Työasennon analysointi metaversumympäristössä** *Aaltodoc (Aalto University)* [[paper](https://aaltodoc.aalto.fi/handle/123456789/146960)]
+- [2026] **A Design Framework for Context-Aware Digital Micro-Interventions: Integrating Emotion Recognition and Just-in-Time Adaptive Intervention for Workplace Stress Management** *IEEE Transactions on Affective Computing* [[paper](https://doi.org/10.1109/taffc.2026.3711335)]
 - [2026] **Determinants of implementation success for a digital single-session intervention for workplace mental health: Mixed methods evaluation in a cluster trial** *Internet Interventions* [[paper](https://doi.org/10.1016/j.invent.2026.100970)]
 - [2026] **Dynamic Capability Framework for Digital Workplaces and Innovation Driven Performance** *Aptisi Transactions On Technopreneurship (ATT)* [[paper](https://doi.org/10.34306/att.v8i2.1004)]
 - [2026] **Connectivity expectations as psychological contract terms in the digital workplace** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.1852486)]
@@ -2670,6 +4156,85 @@
 - [2026] **The Future of Work in the Age of Ai and Automatlon: A Christian Criticism of Digital Capitalism** *Scholar Commons (Santa Clara University)* [[paper](https://scholarcommons.scu.edu/jst_dissertations/170)]
 - [2026] **Assessing nurses’ digital competence for public health systems: validation of a brief instrument and factors associated with competence** *Frontiers in Public Health* [[paper](https://doi.org/10.3389/fpubh.2026.1808439)]
 - [2026] **Legal Issues Facing the Termination of Employment Contracts in the Digital Work Environment: A Descriptive and Analytical Study** *Majallah al-dawlīyah lil-buḥūth wa-al-dirāsāt al-qānūnīyah =* [[paper](https://doi.org/10.59992/ijlrs.2026.v5n5p10)]
+- [2026] **Human AI Collaboration Competence and Employee Productivity in Digital Workplaces: Evidence From the Mekong Delta, Vietnam** *International Conference on Electronics, Computer and Computation* [[paper](https://doi.org/10.1109/icecco67619.2026.11488777)]
+- [2026] **A Study on Workplace Communication and Productivity** *International Journal for Research in Applied Science and Engineering Technology* [[paper](https://doi.org/10.22214/ijraset.2026.80248)]
+- [2026] **AI-Driven Autoencoder–LightGBM Framework for Workplace Mental Health Screening** *IEEE International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)* [[paper](https://doi.org/10.1109/qpain69676.2026.11546366)]
+- [2026] **Digital insomnia therapeutic as a workplace performance solution for improving productivity** *Sleep Medicine* [[paper](https://doi.org/10.1016/j.sleep.2026.108896)]
+- [2026] **Enhancing Workplace Outcomes Through Digital Behavioral Health Programs: Retrospective Real-World Study** *JMIR Formative Research* [[paper](https://doi.org/10.2196/88335)]
+- [2026] **Decoding workplace gossip: a mixed-methods analysis through the SOR framework** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-08-2025-5874)]
+- [2026] **Use of digital health interventions by outdoor workplaces in Australia: A focus on skin cancer prevention interventions** *Digital Health* [[paper](https://doi.org/10.1177/20552076261452162)]
+- [2026] **Exploring Design Methods to Reduce Digital Workplace Violence in Healthcare Communication Systems** *Uppsala University Publications (Uppsala University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-588733)]
+- [2026] **Workplace digitalization and employee digital literacy: links to job satisfaction and innovative behavior.** *Vilnius University Institutional Repository* [[paper](https://repository.vu.lt/vu:elabaetd308331064&preflang=en_us)]
+- [2026] **Digital Distraction in the Workplace : A Study of Digital Interruptions and Technostress** *Dalarna University College Electronic Archive* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:du-54308)]
+- [2026] **Digital stress in the modern workplace: Assessment, antecedents, and consequences** *NVA (Nasjonalt vitenarkiv)* [[paper](https://nva.sikt.no/registration/019bb676a4c0-f67c467a-a892-4687-83c0-60088d4b9b7f)]
+- [2026] **Digital Mental Health in the Workplace: A Pragmatic Study of Real-World Use and Outcomes** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6791336)]
+- [2026] **The Paradox-creativity Nexus: A Moderated Mediation Model of Digital Engagement and Techno-invasion in the Workplace** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7699601)]
+- [2026] **Personalized AI for workplace health promotion: performance management and healthcare worker engagement through digital analytics** *Frontiers in Public Health* [[paper](https://doi.org/10.3389/fpubh.2025.1718474)]
+- [2026] **Digitalization of Workplace Certification Processes for Occupational Safety : Integrating Working Conditions and Equipment-Related Injury Risk Assessment** *Digitalen Hochschulbibliothek Sachsen-Anhalt (Universitäts- und Landesbibliothek Sachsen-Anhalt)* [[paper](https://doi.org/10.25673/125501)]
+- [2026] **A Hybrid Behavioral-Organizational Model for Enhancing the Effectiveness of Digital Marketing of Energy-Efficient Products: The Mediating Role of Informal Learning, Organizational Trust, and Workplace Positivity in Manufacturing Firms** *Future of Work and Digital Management Journal* [[paper](https://doi.org/10.61838/fwdmj.202)]
+
+##### 2025
+
+- [2025] **Exploring the effect of digital hoarding in the workplace on employee work performance** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1198825)]
+- [2025] **Context obtaining method in sustainable workplaces** *INFORMATICS AND MATHEMATICAL METHODS IN SIMULATION* [[paper](https://doi.org/10.15276/imms.v16.no1.34)]
+- [2025] **Digital narratives on workplace bullying and the role of human resource development: topic modelling and sentiment analysis** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-06-2025-5595)]
+- [2025] **The Legal Boundary and Regulation of Intelligent Workplace Surveillance** [[paper](https://doi.org/10.22397/wlri.2025.41.4.115)]
+- [2025] **Empowering women in the digital workplace: Evaluating cyber resilience frameworks in Mumbai** *EPJ Web of Conferences* [[paper](https://doi.org/10.1051/epjconf/202534101005)]
+- [2025] **The Impact of Digital Intelligence Systems on Workplace Loneliness Based on K-Means Machine Learning** *International Conference on Artificial Intelligence and Sustainable Development* [[paper](https://doi.org/10.1145/3786484.3786530)]
+- [2025] **The impact of leader–follower power distance congruence on employees’ job role performance in the digital workplace** *Digital Economy and Sustainable Development* [[paper](https://doi.org/10.1007/s44265-025-00073-6)]
+- [2025] **Studi Kajian: Workplace Communication Skills** *HUMANUS: Jurnal Sosiohumaniora Nusantara* [[paper](https://jurnal.yp2n.org/index.php/humanus/article/view/298)]
+- [2025] **AI Based Strategies for Sustainable Engagement And Productivity in Workplace Management** *International Conference on Intelligent & Innovative Practices in Engineering & Management (IIPEM)* [[paper](https://doi.org/10.1109/iipem65914.2025.11548031)]
+- [2025] **Digitally dedicated nurses: a nationwide cross-sectional study of associated career and digital factors in the workplace** *BMC Health Services Research* [[paper](https://doi.org/10.1186/s12913-025-13333-0)]
+- [2025] **Sectoral Disparities in the Digital Workplace: A Comparative Statistical Analysis of Remote Work Patterns and Productivity Scores in the Evolving Digital Society** *Journal of Digital Society* [[paper](https://doi.org/10.63913/jds.v1i3.11)]
+- [2025] **Values-driven employee engagement: Integrating workplace spirituality, HR practices, and organisational performance in contemporary workplace** *Human Systems Management* [[paper](https://doi.org/10.1177/01672533251377880)]
+- [2025] **Unveiling the nexus of the relationship between multiplayer digital game-playing experience and workplace loneliness: a moderated serial mediation analysis** *BMC Psychology* [[paper](https://doi.org/10.1186/s40359-025-03408-2)]
+- [2025] **Toward a human-centric digital workplace: a Shingo-based framework bridging Industry 4.0 and 5.0** *International Journal of Lean Six Sigma* [[paper](https://doi.org/10.1108/ijlss-05-2025-0112)]
+- [2025] **The Quiet Quitting Phenomenon in Digital Workplaces: A Legal-Theoretical and Comparative Analysis** *Review of European and Comparative Law* [[paper](https://doi.org/10.31743/recl.18618)]
+- [2025] **A Digital Tool for Assessing Well-Being at the Workplace and in Personal Life: Development and Validation of the Quan Well-Being Index** *JMIR Formative Research* [[paper](https://doi.org/10.2196/73713)]
+- [2025] **Workplace violence and digital management in the era of modern Sisyphe** *HAL* [[paper](https://hal.science/hal-05511558)]
+- [2025] **Assimilating talent-centric approaches to digital workplace engagement behaviours** *SA Journal of Human Resource Management* [[paper](https://doi.org/10.4102/sajhrm.v23i0.2947)]
+- [2025] **Perils of perpetual connectivity: Navigating the ‘always-on’ culture in the modern workplace** *SA Journal of Human Resource Management* [[paper](https://doi.org/10.4102/sajhrm.v23i0.3019)]
+- [2025] **Attracting talent: understanding generation Z’s expectations of technology-driven workplaces** *Vilakshan – XIMB Journal of Management* [[paper](https://doi.org/10.1108/xjm-08-2024-0129)]
+- [2025] **Evaluating the effects of remote leadership approaches on individual outcomes in Türkiye’s digital creative workplaces** *journal of Original Studies* [[paper](https://doi.org/10.47243/jos.2825)]
+- [2025] **Anchor identification – navigating the digital workplace as a novice ethnographer** *Journal of Organizational Ethnography* [[paper](https://doi.org/10.1108/joe-10-2024-0074)]
+- [2025] **Digital Transformation in the Workplace: A Bibliometric Exploration of Co-Occurrence Networks and Emerging Themes in Scholarly Literature** *International Journal of Humanities, Education, and Social Sciences* [[paper](https://doi.org/10.58578/ijhess.v3i2.5288)]
+- [2025] **Optimizing Workplace Digital Mental Health Interventions: A Comprehensive Framework Based on Bayesian Meta-Analysis and Meta-Regression** *European Psychiatry* [[paper](https://doi.org/10.1192/j.eurpsy.2025.304)]
+- [2025] **Future-proof human resource competencies as synergetic boosters of workplace stewardship capability** *SA Journal of Human Resource Management* [[paper](https://doi.org/10.4102/sajhrm.v23i0.2862)]
+- [2025] **WORKPLACE LEARNING NEEDS OF GREEK POSTAL SECTOR EMPLOYEES REGARDING DIGITAL AND GREEN COMPETENCIES** *INTED proceedings* [[paper](https://doi.org/10.21125/inted.2025.1746)]
+- [2025] **The Impact of Technology on Islamic Workplaces** *Journal International Dakwah and Communication* [[paper](https://ejournal.staialhikmahpariangan.ac.id/journal/index.php/judastaipa/article/view/768)]
+- [2025] **The Influence of Women's Leadership Policy on Challenges and Opportunities in the Digital Age** *Journal of Human Rights, Culture and Legal System* [[paper](https://doi.org/10.53955/jhcls.v5i1.503)]
+- [2025] **The Intelligent Workplace: AI and Automation Shaping the Future of Digital Workplaces** *International Journal of Scientific Research in Computer Sciences and Engineering* [[paper](https://doi.org/10.26438/ijsrcse.v13i1.607)]
+- [2025] **Employees’ attitudes and work-related stress in the digital workplace: an empirical investigation** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2025.1546832)]
+- [2025] **The Two Faces of Workplace Digital Surveillance: A Mixed-Method Study of Monitoring Technologies' Affordances and Employee Experiences** *Scholars Archive - University at Albany (University at Albany, State University of New York)* [[paper](https://doi.org/10.54014/aj5e-hcwa)]
+- [2025] **Digital Adaptability in the Workplace: Implications for Performance, Self-Regulation, and Integrity** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5773903)]
+- [2025] **How Green Mindful Leadership Drives Employee Green Creativity: The Role of Employee Resilience, Green Identity, and Workplace Digitalization** *SAGE Open* [[paper](https://doi.org/10.1177/21582440251366007)]
+- [2025] **Addressing workplace cyberbullying: Key challenges and the evolving role of labour law** *Pravo - teorija i praksa* [[paper](https://doi.org/10.5937/ptp2504187g)]
+- [2025] **The role of bystander behavior and employee resilience in mitigating workplace cyberbullying impacts on employee innovative performance** *Human Systems Management* [[paper](https://doi.org/10.1177/01672533251317066)]
+
+##### 2024
+
+- [2024] **Digital workplace technology intensity: qualitative insights on employee wellbeing impacts of digital workplace job demands** *Frontiers in Organizational Psychology* [[paper](https://doi.org/10.3389/forgp.2024.1392997)]
+- [2024] **Cybersecurity and Digital Threats in the Workplace: Evaluating the Imperative for OSHA Integration in to Employee Safety Standards in Malaysia** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18130499)]
+- [2024] **Anthropometry, Neuroergonomics and Immersive Technologies for the Workplace’s Future: Safer, Self-Sustainable and Digital** *Revista de Gestão Social e Ambiental* [[paper](https://doi.org/10.24857/rgsa.v18n12-032)]
+- [2024] **Investigating Digital Workspaces: Ethnographic Obstacles and Insights** *International Journal For Multidisciplinary Research* [[paper](https://dx.doi.org/10.36948/ijfmr.2024.v06i06.30018)]
+- [2024] **Developing a Digital Mental Health Ecosystem for Workplaces: Rationale, Objectives, and Methods of the MetrikaMind Project** *OSF Preprints (OSF Preprints)* [[paper](https://doi.org/10.31219/osf.io/yqra6)]
+- [2024] **Shadows and lights: disabled workers’ use of digital technologies in the workplace** *Equality, Diversity and Inclusion: An International Journal* [[paper](https://doi.org/10.1108/edi-06-2024-0246)]
+- [2024] **Enhancing Sustainability and Workplace Safety Management Systems in the Manufacturing Industry through Digitalization** *International Journal of Academic Research in Business and Social Sciences* [[paper](https://dx.doi.org/10.6007/ijarbss/v14-i10/23499)]
+- [2024] **A mixed-method randomised controlled feasibility trial of digital CBT and emotion regulation skills training for employees in the workplace (REST)** *BMC Digital Health* [[paper](https://dx.doi.org/10.1186/s44247-024-00114-8)]
+- [2024] **Job demands, workplace anxiety and psychological capital: Moderation by gender and technology** *SA Journal of Industrial Psychology* [[paper](https://doi.org/10.4102/sajip.v50i0.2197)]
+- [2024] **EHR ESSENTIALS: A LEARNING PACKAGE TO PREPARE HEALTHCARE STUDENTS FOR THE DIGITAL WORKPLACE** *EDULEARN proceedings* [[paper](https://dx.doi.org/10.21125/edulearn.2024.1190)]
+- [2024] **Navigating autonomy: unraveling the dual influence of job autonomy on workplace well-being in the gig economy** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2024.1369495)]
+- [2024] **Stress from Digital Work: Toward a Unified View of Digital Hindrance Stressors** *Information Systems Research* [[paper](https://doi.org/10.1287/isre.2022.0691)]
+- [2024] **Digital Accessibility Education in Context: Expert Perspectives on Building Capacity in Academia and the Workplace** *ACM Transactions on Accessible Computing* [[paper](https://doi.org/10.1145/3649508)]
+- [2024] **Efficacy of a digital mental health training program for workplace managers: a randomized controlled trial** *PsyArXiv (OSF Preprints)* [[paper](https://doi.org/10.31234/osf.io/26jch)]
+- [2024] **Law Students' Professional Competences Assessment Model in the Context of Digitalization of Education and Workplace** *International Conference on Technology Enhanced Learning in Higher Education (TELE)* [[paper](https://doi.org/10.1109/tele62556.2024.10605645)]
+- [2024] **Innovative methods in collaborative research: mediagrams in the study of digital multilingual workplace communication and home-school interaction** *Journal of Multilingual and Multicultural Development* [[paper](https://doi.org/10.1080/01434632.2024.2334745)]
+- [2024] **Medical secretaries’ fears and opportunities in an increasingly digitalised workplace environment** *Journal of Health Organization and Management* [[paper](https://doi.org/10.1108/jhom-04-2023-0127)]
+- [2024] **The Model of Worker’s Quality of Life During Covid-19 Pandemic: The Role of Perceived Organizational Support (POS), Digital Literacy, Covid-19-Related Workplace Policy, Quality Culture, and Safety Culture** *SAGE Open* [[paper](https://doi.org/10.1177/21582440241247036)]
+- [2024] **Data mining model for scientific research classification: the case of digital workplace accessibility** *DECISION* [[paper](https://doi.org/10.1007/s40622-024-00378-z)]
+- [2024] **Employee Cognitive Workaholism and Emotional Exhaustion in a Digital Workplace: What Is the Role of Organisations?** *Humanistic Management Journal* [[paper](https://doi.org/10.1007/s41463-023-00164-6)]
+- [2024] **Understanding IT professional innovative work behavior in the workplace: A sequential mixed-methods design** *Journal of Open Innovation: Technology, Market, and Complexity* [[paper](https://doi.org/10.1016/j.joitmc.2024.100231)]
+- [2024] **Digital career competencies: A co-created scale for the digital employability competencies we’ve overlooked** *Industry and Higher Education* [[paper](https://doi.org/10.1177/09504222241231265)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2724,6 +4289,31 @@
 - [2026] **Hostile Algorithms: Platform Labour and the Digital Bordering of West African and Moroccan Migrant Workers in Post-Brexit London** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21842443)]
 - [2026] **Digital Communication Tools and Preferences in the Work Environment** *Media Literacy and Academic Research* [[paper](https://doi.org/10.34135/mlar-26-01-13)]
 - [2026] **Role of Digital Training and Development in Enhancing Employee Performance** *International Scientific Journal of Engineering and Management* [[paper](https://doi.org/10.55041/isjem07118)]
+- [2026] **The Impact of Digital Learning Platforms on Employee Skill Development** *International Journal of Science Architecture Technology and Environment* [[paper](https://doi.org/10.63680/ijsate0426175.117)]
+- [2026] **Facilitating organisational development through digital workplace in the railway industry: A serial mediation of digital leadership and psychological safety** *International Journal of Research in Business and Social Science (2147-4478)* [[paper](https://doi.org/10.20525/ijrbs.v14i10.4675)]
+
+##### 2025
+
+- [2025] **Digital Transformation and Collaborative Work in Morocco: The Role of Digital Platforms and Literacy** *Echos Jeunes Chercheurs* [[paper](https://journals.imist.ma/index.php/ejc/article/view/6779)]
+- [2025] **Digital Burnout and Social Evaluation: The Role of Instagram’s Tools in Shaping Workplace Mental Health and Body-Image Stress** *Vidhyayana* [[paper](https://doi.org/10.58213/99dfpz34)]
+- [2025] **Burnout in Users of a Digital Mental Health Platform: A Longitudinal Outcomes Study of Risk Factors and Impact (Preprint)** [[paper](https://doi.org/10.2196/preprints.88201)]
+- [2025] **Building a Secure Digital Workplace Through Cybersecurity Awareness** *Global Tech Management Digest* [[paper](https://doi.org/10.66027/gtmd/v2/gtmd25203)]
+- [2025] **Investigating Ethical Issues for Workplace Lifelong Learning Digital Technologies: A Survey Study** *International Conference on Education Research* [[paper](https://doi.org/10.34190/icer.2.1.4180)]
+- [2025] **From Silence to Hashtags: Digital Resistance and Discursive Struggles in Nigerian Workplaces Through #Horribleboss** *Howard Journal of Communications* [[paper](https://doi.org/10.1080/10646175.2025.2541762)]
+- [2025] **Digital Exclusion, Social Exclusion, the Workplace Digital Divide, Algorithmic Decision-Making, and the Digital Transformation of the Enterprise from a Legal-Social Perspective** *Diversity and Inclusion Research* [[paper](https://doi.org/10.1007/978-3-031-90602-2_18)]
+- [2025] **XR4HEALTH – A DIGITAL PLATFORM FOR ENHANCED XR-TRAINING TOOLS FOR NURSES** *INTED proceedings* [[paper](https://doi.org/10.21125/inted.2025.0316)]
+
+##### 2024
+
+- [2024] **Digital Transformation of Teacher Support: Exploring the Potential of Digitized Workplace Counseling** *Iterative International Publishers eBooks* [[paper](https://dx.doi.org/10.58532/v3bflt6p2ch427)]
+- [2024] **Sustainability and Equity in Inclusive Digital Work through Social Media Platforms** *Journal of Global Sustainability and Development (JGSD)* [[paper](https://doi.org/10.57017/jgsd.v1.i1.06)]
+- [2024] **Psychosocial work conditions and health status of digital platform workers in Taiwan: A mixed method study** *Safety Science* [[paper](https://doi.org/10.1016/j.ssci.2024.106722)]
+- [2024] **Digital Educational Platforms and their Importance for Vocational Training in Modern Enterprises** *Mathematics and Informatics* [[paper](https://doi.org/10.53656/math2024-5-4-dig)]
+- [2024] **NEED FOR USE REGULATIONS ALGORITHMS AT THE WORKPLACE** *Revue Européenne du Droit Social* [[paper](https://doi.org/10.53373/reds.2024.64.3.0162)]
+- [2024] **The efficacy of digital platforms in the development and relevance of fashion business: Aftermath of COVID-19** *Indonesian Journal of Education and Social Sciences* [[paper](https://dx.doi.org/10.56916/ijess.v3i2.634)]
+- [2024] **Analyzing Employee Perspectives on Social Media Use in the Workplace** *Экономика: реалии времени* [[paper](https://doi.org/10.15276/etr.02.2024.6)]
+- [2024] **Labor‐capital relations on digital platforms: Organization, algorithmic discipline and the social factory again** *Sociology Compass* [[paper](https://doi.org/10.1111/soc4.13192)]
+- [2024] **Acceptability and Usability of a Digital Platform Promoting Mental Health at Work: A Qualitative Evaluation** *International Journal of Human-Computer Interaction* [[paper](https://doi.org/10.1080/10447318.2024.2313892)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2731,6 +4321,8 @@
 
 ##### 2026
 
+- [2026] **Internal social media and work engagement in the digital workplace: the mediating role of four employee perceptions** *International Journal of Business and Sustainable Economics* [[paper](https://doi.org/10.1142/s3082896126500073)]
+- [2026] **The Effects of Digital Platform Utilization, Pedagogical Competence, and Work Climate on Teacher Performance in Public Elementary Schools of Banding Agung** *Green Inflation: International Journal of Management and Strategic Business Leadership* [[paper](https://doi.org/10.61132/greeninflation.v3i4.790)]
 - [2026] **Crowd Discrimination in the Digital Workplace: How AI and Platforms Translate Public Bias into Employment Practices** *SMU Law Review* [[paper](https://doi.org/10.25172/smulr.79.3.8)]
 - [2026] **Rethinking Continuance Intentions in the AI-Augmented Digital Workplace** *Journal of Computer Information Systems* [[paper](https://doi.org/10.1080/08874417.2026.2745888)]
 - [2026] **Employee narcissism and online workplace interpersonal capitalization: insights from trait activation theory** *Baltic Journal of Management* [[paper](https://doi.org/10.1108/bjm-02-2026-0147)]
@@ -2758,6 +4350,7 @@
 - [2026] **Mobile-Accessible MOOCs, Design Thinking, and Self-Directed Learning** *International Journal of Interactive Mobile Technologies (iJIM)* [[paper](https://doi.org/10.3991/ijim.v20i20.62299)]
 - [2026] **Emotional Engagement with AI Chatbots and Subjective Well-Being Among Young Adults: Extending the S–O–R Model Through Psychological Mechanisms** *Behavioral Sciences* [[paper](https://doi.org/10.3390/bs16111983)]
 - [2026] **Artificial Intelligence Anxiety and Employee Engagement in the Indian Real Estate Sector** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23418484)]
+- [2026] **Mourning for Meta? Platform obsolescence and the professionalization of loss** *Platforms & Society* [[paper](https://doi.org/10.1177/29768624261501715)]
 - [2026] **Yoga-based workplace health promotion: an organizational framework for employee well-being and sustainable workplace performance** *PHINISI* [[paper](https://doi.org/10.64282/phi.v3i3.134)]
 - [2026] **What constitutes a comprehensive workplace-based assessment programme?** [[paper](https://doi.org/10.4102/aosis.2026.bk586.02)]
 - [2026] **Engagement to Quiet Quitting: The Workplace Behavior Life Cycle and the Re-stabilization of the Effort Bargain** *DergiPark (Istanbul University)* [[paper](https://dergipark.org.tr/en/pub/ssad/article/1984961)]
@@ -2827,6 +4420,8 @@
 - [2026] **Development and evaluation of a competency-based Electronic ICAO English Language Proficiency (E-IELP) platform in aviation vocational education** *Jurnal Pendidikan Vokasi* [[paper](https://doi.org/10.21831/jpv.v16i2.100458)]
 - [2026] **Child Influencers and Social Media: Need for Legal Protection in Nepal** *AMC Multidisciplinary Research Journal* [[paper](https://doi.org/10.3126/amrj.v5i1.98032)]
 - [2026] **The Impact of Artificial Intelligence on the Job Market among Youths in Lubaga Division, Kampala, Uganda** [[paper](https://doi.org/10.68598/mjaar.699)]
+- [2026] **Evaluating Digital Workplace Practices and their Effects on Employee Engagement and Productivity Outcomes** *Shanlax International Journal of Management* [[paper](https://doi.org/10.34293/management.v14i1.11272)]
+- [2026] **The Role of E-Learning Platforms in Enterprise Workplace Learning: A Systematic Literature Review** *International STEM Education Conference (iSTEM-Ed)* [[paper](https://doi.org/10.1109/istem-ed69857.2026.11734498)]
 - [2026] **Business Plan for a Gamified Digital Platform for Occupational Health and Safety, eLearning, and Workplace Well-Being** *Repositorio Académico UPC (Universidad Peruana de Ciencias Aplicadas)* [[paper](https://hdl.handle.net/10757/691790)]
 - [2026] **Consent, Privacy and the Digital Employee: Ethical Boundaries of AI Data Collection in Workplace Learning Platforms** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20638887)]
 - [2026] **The Impact of Generative AI on Knowledge Creation and Retention: Strategies for the Modern Digital Workplace** *OTS Canadian Journal* [[paper](https://doi.org/10.58840/r3h00k79)]
@@ -2857,6 +4452,63 @@
 - [2026] **Delegation and Retention of Public Functions in the Digital Environments for Career Adaptation of War Veterans** *State Formation* [[paper](https://doi.org/10.26565/1992-2337-2026-1-24)]
 - [2026] **Synergising Employer Branding with Sustainable Leadership and Employee Performance in the Digital Era** *Journal of Modern Management & Entrepreneurship* [[paper](https://doi.org/10.62823/jmme/16.02.8892)]
 - [2026] **Manage One AI: A Unified AI-Driven Productivity and Collaboration Platform for Intelligent Task and Workflow Management** *International Research Journal on Advanced Engineering and Management (IRJAEM)* [[paper](https://doi.org/10.47392/irjaem.2026.0235)]
+- [2026] **Revisiting intellectual capital in the digital workplaces: the role of employee capabilities, digital infrastructure and platform literacy** *Journal of Intellectual Capital* [[paper](https://doi.org/10.1108/jic-06-2025-0264)]
+- [2026] **Digital Platforms and Workplace Interactions: Shaping Social Identity in the Contemporary Office** *Communications of the Association for Information Systems* [[paper](https://doi.org/10.17705/1cais.05859)]
+- [2026] **Dignity Without Walls: Workplace Sexual HarassmentLaw in the Age of Digital Labor** *National Journal of Labour and Industrial Law* [[paper](https://lawjournals.celnet.in/index.php/jlil/article/download/1987/2559)]
+- [2026] **Digital Creators and Gender Dynamics in the Workplace: Exploring the Experiences of Female Bookstagrammers in Indonesia** *Moussons* [[paper](https://doi.org/10.4000/16guo)]
+- [2026] **Human Digital Shadow for Employees’ Workplace Safety and Health Monitorization** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-032-10728-2_19)]
+- [2026] **Content moderation as worker management: digital labour on erotic webcam platforms** *Information, Communication & Society* [[paper](https://doi.org/10.1080/1369118x.2025.2604666)]
+- [2026] **Artificial Intelligence Misconduct and Digital Evidence in Workplace Investigations: Emerging Risks for Organizations and Legal Counsel** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6367599)]
+- [2026] **Navigating Aging and Technology: A Person-Organization-Technology Model of Intergenerational Knowledge Seeking in the Digital Workplace** *Open Science Framework* [[paper](https://osf.io/8fcn6)]
+- [2026] **Global Team Collaboration Software Market: Driving the Future of Digital Workplaces** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18137215)]
+- [2026] **From Digital Job Resources to Workplace Attachment: Understanding Intelligent Automation Acceptance among Airport Employees** *International Journal of Humanities Social Sciences and Education* [[paper](https://doi.org/10.20431/2349-0381.1301009)]
+- [2026] **The Silent Impact of AI: Unveiling Motivational Side Effects in the Digital Workplace** *AHFE international* [[paper](https://doi.org/10.54941/ahfe1007094)]
+- [2026] **Decent work in the digital age: A legal perspective on platform-based employment in Bangladesh** *Humanities and Social Sciences Letters* [[paper](https://doi.org/10.18488/73.v14i1.4667)]
+- [2026] **Digital Violence Against Women in the Workplace A Gender-Responsive Governance Framework Aligned with the United Nations Sustainable Development Goals** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6020034)]
+
+##### 2025
+
+- [2025] **Building sustainable workplaces in the digital age** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003541967-10)]
+- [2025] **Tonal Surveillance and the Atrophy of Affect in Platform and Workplace Environments** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17981135)]
+- [2025] **Influence of Indian Knowledge Systems Practices on Corporate Digital Wellbeing and Employee Outcomes: Evidence from the Digital Workplace** *Research Review Journal of Indian Knowledge Systems* [[paper](https://doi.org/10.31305/rrjiks.2025.v2.n2.010)]
+- [2025] **Inclusive digital training systems and learning equity in the workplace: evidence from a neurodiverse workforce** *Journal of Workplace Learning* [[paper](https://doi.org/10.1108/jwl-06-2025-0178)]
+- [2025] **Redefining subordination in the digital workplace: regulation of teleworking in the United Arab Emirates** *Jurídicas CUC* [[paper](https://doi.org/10.17981/juridcuc.21.1.2025.17)]
+- [2025] **Rethinking communication and training with Snapchat in the workplace** *Mental Health and Digital Technologies* [[paper](https://doi.org/10.1108/mhdt-07-2025-0051)]
+- [2025] **Workplace platforms and the affordances of the alleloptic vision** *Work in the Global Economy* [[paper](https://doi.org/10.1332/27324176y2025d000000051)]
+- [2025] **University as a Digital Workplace: Implications for Teaching, Research, and Skills Development** *Economia Marche - Journal of Applied Economics* [[paper](https://economiamarche.univpm.it/index.php/em/article/view/201)]
+- [2025] **LabourLink: A Digital Platform for Connecting Informal Laborers and Workplaces in Sri Lanka** [[paper](https://doi.org/10.64701/irc2025/345/9174)]
+- [2025] **Towards a feminist understanding of digital platform work** *arXiv* [[paper](https://arxiv.org/abs/2510.19450)]
+- [2025] **The Right Amount of Sex: Digital Labor in the Grey Zone of Platform Governance** *Work and Occupations* [[paper](https://doi.org/10.1177/07308884251374687)]
+- [2025] **Challenges and Prospects for Legal Regulation of Working Time (Connection Time) for Digital Platform Workers** *Legal Issues in the Digital Age* [[paper](https://doi.org/10.17323/2713-2749.2025.3.125.148)]
+- [2025] **Time for Transformation: Embedding Workplace Spirituality and Fit Theories in Digital Job Platforms** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.12639abstract)]
+- [2025] **The Dynamics of Digital Workplace Incivility: Insights and Implications** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.16485poster)]
+- [2025] **The Improvement of Teachers' Digital Competencies through Informal Learning Motivation in the Workplace** *Jurnal Ilmiah Global Education* [[paper](https://doi.org/10.55681/jige.v6i2.3764)]
+- [2025] **Exploring Digital Responsibility Enactment: An Evaluation of the Social Implications of Digitally Responsive Employee Advocacy Platform** *Information Systems Frontiers* [[paper](https://doi.org/10.1007/s10796-025-10621-2)]
+- [2025] **Use of a digital health benefit to maintain employees’ productivity while trying to conceive** *Social Science & Medicine* [[paper](https://doi.org/10.1016/j.socscimed.2025.118329)]
+- [2025] **Social choices in platform design: technology from a workers’ standpoint in digital platform cooperatives** *Work in the Global Economy* [[paper](https://doi.org/10.1332/27324176y2025d000000038)]
+- [2025] **When Digital Platforms Intrude Into the Regulation of Paid Domestic Work: The Case of Formalisation in Argentina** *Comparative labor law & policy journal* [[paper](https://doi.org/10.60082/2819-2567.1027)]
+- [2025] **Gig economy: workplace incivility’s impact through culture, digital skills, and well-being** *Proceedings of the Institution of Civil Engineers - Management Procurement and Law* [[paper](https://doi.org/10.1680/jmapl.24.00065)]
+- [2025] **‘Misbehaving for Deliveroo. How couriers’ digital manipulation boosts the platform’s business’** *Organization* [[paper](https://doi.org/10.1177/13505084251334994)]
+- [2025] **Development of Digital Twin Environment through Integration of Commercial Metaverse Platform and IoT Sensors of Smart Building** *IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)* [[paper](https://arxiv.org/abs/2505.15089)]
+- [2025] **How does platform leadership promote employee commitment to digital transformation? — A moderated serial mediation model from the stress perspective** *International Journal of Information Management* [[paper](https://doi.org/10.1016/j.ijinfomgt.2025.102900)]
+- [2025] **The Effect of Learning and Development Programs, Digital Communication Platforms, and Performance Management Systems on Employee Productivity in Digital Work Environments in Indonesia** *The Eastasouth Journal of Social Science and Humanities* [[paper](https://doi.org/10.58812/esssh.v2i02.478)]
+- [2025] **Platform Fissurisation and Regulatory Challenges in China’s Gig Economy: The Case of Food Delivery Platform Work** *China: An International Journal* [[paper](https://doi.org/10.56159/chn.2025.a953050)]
+- [2025] **Digital Strategies for Fostering Workplace Creativity** *International Journal of Product Development* [[paper](https://doi.org/10.1504/ijpd.2025.148401)]
+- [2025] **(Narrating) digital surveillance in the workplace : employee experiences of privacy, autonomy, and trust in hospitality and tourism organizations** *Digital Library of the University of Innsbruck (University of Innsbruck)* [[paper](https://resolver.obvsg.at/urn:nbn:at:at-ubi:1-188415)]
+- [2025] **Inclusive Digital Health Solution for Ensuring Employee Well-Being, Women's Health, and Workplace Rights** *Gender and Technology Conference (GTC)* [[paper](https://doi.org/10.1109/gtc64325.2025.11478237)]
+
+##### 2024
+
+- [2024] **Collaborative development on a digital learning platform: The potential of AI tools for facilitation** *Human Technology* [[paper](https://doi.org/10.14254/1795-6889.2024.20-3.5)]
+- [2024] **EU privacy law and B2B digital manufacturing platforms in mental health** *Innovation and Green Development* [[paper](https://doi.org/10.1016/j.igd.2024.100196)]
+- [2024] **Global digital overload: how Snapchat communication cycles influence workplace efficiency** *Strategic HR Review* [[paper](https://doi.org/10.1108/shr-10-2024-0077)]
+- [2024] **Beyond the Water Cooler: Leading Multicultural Teams and Navigating Challenges in a Digital Workplace—A Perspective of SMEs in Singapore** *Studies in Big Data* [[paper](https://doi.org/10.1007/978-3-031-70855-8_23)]
+- [2024] **Motivation in the Gig Economy: The Incentive Effect of Digital Platforms. A Literature Review** *Kwartalnik Nauk o Przedsiębiorstwie* [[paper](https://doi.org/10.33119/knop.2024.72.2.7)]
+- [2024] **Tangible Interaction: Physical to digital collaboration for the design of commercial workplace interiors** *Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)* [[paper](https://doi.org/10.26686/smen-b2zg)]
+- [2024] **Future Skills Frameworks for Sustainable Employment** *Recent Issues In Human Resource Management* [[paper](https://crcltd.org/index.php/rihrm/article/view/178)]
+- [2024] **Analysis of Behavioral Acceptance and Security Behavior on Implementation of Digital Workplace** *Asian Journal of Research in Business and Management* [[paper](https://doi.org/10.55057/ajrbm.2024.6.1.4)]
+- [2024] **Transforming workplace English in distance education: Exploring e-learning preferences and experiences in the digital age** *Journal of Research on English and Language Learning (J-REaLL)* [[paper](https://doi.org/10.33474/j-reall.v5i1.21168)]
+- [2024] **‘You can book an interpreter the same way you order your Uber': (re)interpreting work and digital labour platforms** *Perspectives* [[paper](https://doi.org/10.1080/0907676x.2023.2298910)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2878,6 +4530,11 @@
 - [2026] **Impact Of Digital Workload On Employee Stress Management: An Empirical Study** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.07.0526.c1338)]
 - [2026] **An Examination of Customer Perceptions of Online Food Delivery Platforms in the Klang Valley, Malaysia** *International Journal of Academic Research in Economics and Management Sciences* [[paper](https://doi.org/10.6007/ijarems/v15-i2/28020)]
 - [2026] **E-commerce as a battlefield in the US–China tech race: Effects on the global workplace in Brazil** *Journal of Industrial Relations* [[paper](https://doi.org/10.1177/00221856261454712)]
+- [2026] **The Role of Digital Literacy in Enhancing Job Performance, Workplace Adaptability, and Career Advancement Among Employees in Higher Education Institutions** *NOLEGEIN-Journal of Consumer Behavior & Market Research* [[paper](https://mbajournals.in/index.php/jocbmr/article/download/1825/1748)]
+
+##### 2025
+
+- [2025] **Point-of-Care Testing (POCT) for Cancer and Chronic Disease Management in the Workplace: Opportunities and Challenges in the Era of Digital Health Passports** *Applied Sciences* [[paper](https://doi.org/10.3390/app15126906)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2885,6 +4542,7 @@
 
 ##### 2026
 
+- [2026] **More Tools, Less Traction: Why Only One in Five Employees Has a Good Digital Workplace Experience, and How Leaders Can Build the Digital Culture That Makes Technology Work** *Human Capital Leadership Review* [[paper](https://doi.org/10.70175/hclreview.2020.42.1.5)]
 - [2026] **MIHealth+Enterprise-Wide Risk Reduction Through Quantified Occupational Health Insight** *Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)* [[paper](https://doi.org/10.2118/236295-ms)]
 - [2026] **Dismantling the Digital Nudge: A Three-Arm Pragmatic Randomized Controlled Trial Evaluating Individual, Competitive, and Collaborative WhatsApp-Driven Gamification to Disrupt Workplace Sedentary Behavior.** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/gzdra)]
 - [2026] **Socializing Our Research: Using Team Communication Platforms to Build Collaboration and Professionalization in Early-Career Researchers** *ACM International Conference on Design of Communication (SIGDOC)* [[paper](https://doi.org/10.1145/3772063.3841679)]
@@ -2918,13 +4576,45 @@
 - [2026] **X-SYNTH: Beyond Retrieval -- Enterprise Context Synthesis from Observed Digital Human Attention** [[paper](https://arxiv.org/abs/2605.15505)]
 - [2026] **CyberAId: AI-Driven Cybersecurity for Financial Service Providers** [[paper](https://arxiv.org/abs/2605.01892)]
 - [2026] **Automation-Exploit: A Multi-Agent LLM Framework for Adaptive Offensive Security with Digital Twin-Based Risk-Mitigated Exploitation** [[paper](https://arxiv.org/abs/2604.22427)]
+- [2026] **Digital Surveillance in the Workplace: Trust, Discipline, and Respect** *Textile & Leather Review* [[paper](https://doi.org/10.31881/tlr.2026.1628)]
+- [2026] **Moderating the Workplace: Governing Communication Channels for Platform Workers** *CHI Conference on Human Factors in Computing Systems* [[paper](https://doi.org/10.1145/3772318.3790554)]
 - [2026] **A Context Engineering Framework for Improving Enterprise AI Agents based on Digital-Twin MDP** [[paper](https://arxiv.org/abs/2603.22083)]
+- [2026] **DIGITIZATION OF ATTESTATION OF WORKPLACES REGARDING THE RISK OF INJURY OF WORKING CONDITIONS AND EQUIPMENT** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18825712)]
+- [2026] **Enhancing Workplace Integration of Canadian Newcomers through Social Media** [[paper](https://doi.org/10.32920/31864378)]
 - [2026] **Enabling End-to-End APT Emulation in Industrial Environments: Design and Implementation of the SIMPLE-ICS Testbed** [[paper](https://arxiv.org/abs/2602.22082)]
+- [2026] **Remente: The Leading and Science-Based Digital Platform for Mental Health and Workplace Well-Being** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-08980-9_25)]
+- [2026] **The Role of Digital Transformation in Enhancing Employee Engagement: Analysing the Impact of Employee Experience Platforms in Indian Workplace** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003755005-14)]
+- [2026] **Hungarian Trade Unions, Platform Workers and Workplace Democracy: New Challenges for Post-Socialist Labour Movements** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-02774-0_7)]
+- [2026] **Decent Work in the Platform Economy Convention, 2026 (No. 193): Rethinking Labour Governance for Digital Platform Workers in Nigeria** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7180100)]
+- [2026] **Designing a Cross-Domain Digital Health Platform: A Feasibility Study to Support Dietary Awareness in Corporate Canteens** *Hawaii International Conference on System Sciences (HICSS)* [[paper](https://doi.org/10.24251/hicss.2026.439)]
 
 ##### 2025
 
 - [2025] **Cost and Complexity as Barriers to RTLS Adoption in SMEs: A Survey and Analysis** [[paper](https://arxiv.org/abs/2512.10074)]
+- [2025] **ENHANCING EMOTIONAL INTELLIGENCE THROUGH ICT AND DIGITAL TOOLS IN EDUCATION AND WORKPLACES** *Archives: The Journal of the British Records Association* [[paper](https://archives.publishing.org.in/index.php/archives/article/view/2290)]
 - [2025] **Digital Twins and Their Applications in Modeling Different Levels of Manufacturing Systems: A Review** [[paper](https://arxiv.org/abs/2511.06119)]
+- [2025] **LEVERAGING AI-BASED DIGITAL PLATFORMS IN HIGHER EDUCATION** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2025.1214)]
+- [2025] **AUTISM AND EMPLOYMENT: DIGITAL JOB PLATFORMS AND SUPPORT** *Education* [[paper](https://doi.org/10.62792/ut.education.v7.i13-14.p2995)]
+- [2025] **A Brave New Workplace: Digital Platforms as Catalysts for Engagement and Citizenship** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.18232abstract)]
+- [2025] **Digital Culture Catalyst: Unveiling the Powerful Influence of Social Media on Organizational Ethics and Workplace Dynamics** *Apple Academic Press eBooks* [[paper](https://doi.org/10.1201/9781003614326-4)]
+- [2025] **Women in the Digital Workplace: Gendered Challenges and Strategies for Work-Family Balance** *Journal of Contemporary Sociological Issues* [[paper](https://doi.org/10.19184/csi.v5i1.53189)]
+- [2025] **The Future of Work is Hybrid: Implications of Digital Platform Use in the Workplace** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5144798)]
+- [2025] **Trends and best practices for ensuring digital accessibility in the workplace** *Journal of Process Management. New Technologies* [[paper](https://doi.org/10.5937/jpmnt13-57500)]
+
+##### 2024
+
+- [2024] **Peer Influence in the Workplace: Evidence from an Enterprise Digital Platform** *MIS Quarterly* [[paper](https://doi.org/10.25300/misq/2024/16308)]
+- [2024] **Cyberbullying and digital exclusion as new forms of workplace mobbing** *Collection Regional Law Review* [[paper](https://doi.org/10.56461/iup_rlrc.2024.5.ch19)]
+- [2024] **USE OF A DIGITAL HEALTH PLATFORM TO MAINTAIN WORKPLACE PRODUCTIVITY WHILE TRYING TO CONCEIVE** *Fertility and Sterility* [[paper](https://doi.org/10.1016/j.fertnstert.2024.07.412)]
+- [2024] **Evaluating the efficacy of audio-based digital tools to improve sleep on the Unmind workplace wellbeing platform** *ISRCTN* [[paper](https://doi.org/10.1186/isrctn13426045)]
+- [2024] **Making Sense of Digital Nomadism, Workplace Surveillance and Resistance** *SocArXiv (OSF Preprints)* [[paper](https://doi.org/10.31235/osf.io/jz54n)]
+- [2024] **Indicating engagement in online workplace meetings: The role of backchannelling head nods** *International Journal of Corpus Linguistics* [[paper](https://doi.org/10.1075/ijcl.24060.kni)]
+- [2024] **Effects of Flexibility on Digital Platform-Mediated Work in Five Ibero-American Countries** *Social Sciences* [[paper](https://doi.org/10.3390/socsci13070340)]
+- [2024] **Relational Work in Digital Employer–Employee Interaction at the Multilingual Workplace** *BRILL eBooks* [[paper](https://doi.org/10.1163/9789004694453_013)]
+- [2024] **Transforming Workplace Wellness in the Next-Generation Hospitality Industry by Leveraging Transformational Digital Technologies and Tools** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003488248-20)]
+- [2024] **Empowering Digital Collaboration and Remote Workspaces with Workplace** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets53567)]
+- [2024] **Young Workers on Digital Platform Work: A Review of Rights and Protection in Malaysia** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-031-54019-6_44)]
+- [2024] **Translators in the platform economy: a decent work perspective** *Perspectives* [[paper](https://doi.org/10.1080/0907676x.2024.2323213)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2952,6 +4642,7 @@
 - [2026] **Neurodiversity, work structure, and support in Research Software Engineering: an InclusiveRSE and SSI Fellowship survey study** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22228421)]
 - [2026] **Final Reflections on Employee Engagement** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003684572-6)]
 - [2026] **The Workforce’s Judgement about a full Return to the Office Mandates: a transnational data analysis** *MONTENEGRIN JOURNAL OF ECONOMICS* [[paper](https://doi.org/10.14254/1800-5845/2026.22-4.12)]
+- [2026] **When Home Becomes the Workplace: Causal Attribution and Compensability in Remote and Hybrid Work—A Scoping Review** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/y6vqd)]
 - [2026] **Human capital mobility in the digital economy: Features of remote work and its impact on spatial development** *Regional Economics Theory and Practice* [[paper](https://doi.org/10.24891/tdffba)]
 - [2026] **Human Resource Development Practices and Employee Performance in the Modern Workplace** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22951175)]
 - [2026] **Work-Life Balance Disclosure in European Corporate Reporting (2019-2024): Processed Dataset** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22081680)]
@@ -2960,8 +4651,28 @@
 - [2026] **SUSTAINABLE HRM IN HYBRID AND REMOTE WORK: TRANSLATING SDG STRATEGY INTO ORGANIZATIONAL PRACTICE** *International Journal of Innovation and Business Strategy (IJIBS)* [[paper](https://doi.org/10.11113/ijibs.v21.208)]
 - [2026] **Sickness presenteeism in remote work: Insights from a systematic review** *E+M Ekonomie a Management* [[paper](https://doi.org/10.15240/tul/001/2026-2-002)]
 - [2026] **Work Life Balance in India: An Urban Approach** *World Journal of Economics Business and Management* [[paper](https://doi.org/10.65336/wjebm.2026.3601)]
+- [2026] **Workplace Management and Experience: Strategy Development and People-Centric Implementation Methodology for Hybrid, Flexible Work Environments** *Classroom Companion: Business* [[paper](https://doi.org/10.1007/978-3-032-22881-9_7)]
 - [2026] **A personal network analysis of remote workers** *Social Networks* [[paper](https://doi.org/10.1016/j.socnet.2026.04.010)]
 - [2026] **A study on the impact of hybrid work environment on employee performance: The mediating role of social and technological** *Asian Journal of Management and Commerce* [[paper](https://doi.org/10.22271/27084515.2026.v7.i5a.1195)]
+- [2026] **Workplace alignment: company workplace strategies and employee work modality preferences** *Employee Relations* [[paper](https://doi.org/10.1108/er-08-2025-0712)]
+- [2026] **HYBRID WORK AND ITS IMPACT ON SOCIAL RELATIONSHIPS WITHIN THE WORKPLACE** *Journal of Social Science.* [[paper](https://doi.org/10.61796/ijss.v3i1.99)]
+- [2026] **Role of Remote Work Policies, Workplace Flexibility, and Organizational Culture on Employee Productivity: A Study of IT Professionals** *Asian Journal of Advanced Research and Reports* [[paper](https://doi.org/10.9734/ajarr/2026/v20i11262)]
+- [2026] **Hypnotherapy as a Workplace Intervention for Business Professionals: Addressing Stress, Burnout, and Productivity in Hybrid Organizations** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-2317-6.ch002)]
+
+##### 2025
+
+- [2025] **WORK-LIFE BALANCE IN HYBRID WORKPLACES: AN EMPIRICAL HRM STUDY ON EMPLOYEE PRODUCTIVITY** *Business and Economics Research Journal* [[paper](https://doi.org/10.5281/zenodo.17790453)]
+- [2025] **Making Remote Work Feel Like Home: Developing a Sense of Belonging in Remote and Hybrid Workplaces** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.19332poster)]
+- [2025] **Workplace Culture of Health, Remote Work, and Employee Well-being: A Mixed-Methods Study** *Journal of Occupational and Environmental Medicine* [[paper](https://doi.org/10.1097/jom.0000000000003473)]
+- [2025] **Role of Perceived Organizational Support and Social Connectedness in Employee Engagement among Remote and Hybrid Workers** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2025.v07i03.45157)]
+- [2025] **Conflict Management Strategies in Remote and Hybrid Work Environments** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-9556-1.ch001)]
+- [2025] **Experiences of Finnish Defence Forces personnel on equality related to remote work— Career development opportunities and remote work agreements** *Security and Defence Quarterly* [[paper](https://doi.org/10.35467/sdq/200794)]
+- [2025] **An Exploration and Interpretation of Employee’s Decision to Remote or Hybrid Work by Generational Differences** *NSUWorks (Nova Southeastern University)* [[paper](https://nsuworks.nova.edu/fse_etd/847)]
+
+##### 2024
+
+- [2024] **Balancing Trust and Surveillance in Hybrid Work: Insights from a Pilot Study on Workplace Monitoring** *European Conference on Knowledge Management* [[paper](https://doi.org/10.34190/eckm.25.1.2902)]
+- [2024] **REVISITING HR FOR HYBRID WORKPLACES** *ShodhKosh: Journal of Visual and Performing Arts* [[paper](https://doi.org/10.29121/shodhkosh.v5.i6.2024.3198)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2969,8 +4680,19 @@
 
 ##### 2026
 
+- [2026] **Ethical leadership in public relations in a remote/hybrid work environment** *Corporate Communications: An International Journal* [[paper](https://doi.org/10.1108/ccij-08-2026-0412)]
+- [2026] **Personality driven workforce design in hybrid and remote organizations** *Strategic HR Review* [[paper](https://doi.org/10.1108/shr-11-2026-0151)]
 - [2026] **Enhancing Employee Performance through Remote Working, Workforce Diversity Management, and Hybrid Workplace: The Mediating Role of Task Innovativeness and the Moderating Role of Gender Diversity** *International Review of Management and Marketing* [[paper](https://doi.org/10.32479/irmm.24565)]
 - [2026] **Changing Workplaces and Women's Mental Health: Challenges, Risks and Supportive Pathways** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23852979)]
+- [2026] **Work Loneliness in Remote and Hybrid Work** *Osuva (University of Vaasa)* [[paper](https://urn.fi/urn:isbn:978-952-395-324-6)]
+- [2026] **Hybrid And Remote Work: Transforming Human Capital, Leadership, and the Future of Work** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25033889)]
+- [2026] **Employee Engagement and Organizational Productivity in the Era of Hybrid and Remote Work** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem69248)]
+- [2026] **MANAGING HYBRID AND REMOTE WORKFORCE ENVIRONMENTS** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurnhhs2b1c3)]
+- [2026] **Inclusive Leadership in Culturally Diverse Hybrid Workplaces: Employee Insights** *Osuva (University of Vaasa)* [[paper](https://osuva.uwasa.fi/handle/11111/21654)]
+- [2026] **The Impact of Hybrid Work Models on Employee Engagement and Retention: A Comparative Study of Remote, On-Site, and Hybrid Employees in Pakistan’s Information Technology Sector** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i11.274)]
+- [2026] **The Social Structure of Remote Work: Trust and Autonomy** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://www.researchpublish.com/papers/the-social-structure-of-remote-work-trust-and-autonomy)]
+- [2026] **APPLYING THE INTEREST-BASED RELATIONAL (IBR) APPROACH TO CONFLICT MANAGEMENT IN HYBRID AND REMOTE WORK ENVIRONMENTS: A STUDY OF EFFECTIVENESS, CHALLENGES, AND ADAPTATIONS** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftss2b2c1)]
+- [2026] **REMOTE WORK POLICIES AND EMPLOYEE RETENTION: A POST-PANDEMIC ANALYSIS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24681104)]
 - [2026] **REMOTE WORK FATIGUE AND EMPLOYEE ENGAGEMENT IN HYBRID WORK ENVIRONMENTS: A REVIEW** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23205377)]
 - [2026] **IMPACT OF REMOTE AND HYBRID WORK MODELS ON EMPLOYEE PRODUCTIVITY AND JOB SATISFACTION** [[paper](https://doi.org/10.48047/ijss.5.9.2026.4)]
 - [2026] **Impact of Remote Work Visibility Pressure on Employee Burnout: The Moderating Role of Managerial Trust** *International Journal of Emerging Multidisciplinary Research and Innovation * [[paper](https://doi.org/10.65180/ijemri.2026.2.4.03)]
@@ -2993,6 +4715,8 @@
 - [2026] **Leveraging AI Technology to Combat Silent Quitting and Enhance Employee Engagement** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-80686-545-120261022)]
 - [2026] **From Classroom to Career: Use of Digital Collaboration Tools to Bridge Theory & Practice** *Marketing Education Review* [[paper](https://doi.org/10.1080/10528008.2026.2742368)]
 - [2026] **EMPLOYEE MOTIVATION AND PRODUCTIVITY IN THE DIGITAL WORKPLACE: EVIDENCE FROM UZBEKISTAN** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23813482)]
+- [2026] **Uzaktan ve Hibrit Çalışma Modelleri ve İş Yeri İzolasyonu** *Özgür Yayınları eBooks* [[paper](https://doi.org/10.58830/ozgur.pub1573.c6457)]
+- [2026] **Improving Employee Engagement: Strategies Used by IT Department Managers in Hybrid and Remote Work Settings** *ScholarWorks (Walden University)* [[paper](https://scholarworks.waldenu.edu/dissertations/20896)]
 - [2026] **A Study on Employee Retention in The Hybrid Work** *International Journal of Data Science and IoT Management System* [[paper](https://doi.org/10.64751/ijdim.2026.v5.n3.1316)]
 - [2026] **Brave New Workplace** [[paper](https://doi.org/10.1093/9780197692332.003.0010)]
 - [2026] **The Well-Being Ledger of Hybrid Work: A Concise Job Demands-Resources Review of HRM Practices for the PostPandemic Workplace** *Journal of Science Engineering Technology and Management Sciences* [[paper](https://doi.org/10.64771/jsetms.2026.v03.i09.pp113-119)]
@@ -3080,6 +4804,8 @@
 - [2026] **Bridging Distances: The Role of Growth Mindset and Psychological Safety in Enhancing Employee and Customer Experiences Across Work Arrangements** *Australasian Marketing Journal (AMJ)* [[paper](https://doi.org/10.1177/14413582261451274)]
 - [2026] **The Evolving Landscape of Work and Employment: a Study of Employee Well-being, Technology, and Organizational Adaptability** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i03.81794)]
 - [2026] **THE FUTURE OF WORK: LEADING THE HUMAN-AI CONVERGENCE THROUGH SKILLS, WELL-BEING, AND INCLUSION** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftmb1p3c1)]
+- [2026] **Human resource practices and social cohesion beyond the workplace in a remote work environment: A systematic review** *Journal of Contemporary Management* [[paper](https://doi.org/10.35683/jcman1186.335)]
+- [2026] **Employee Mental Health and Workplace Performance in Hybrid Work Models: A Study with Special Reference to The Information Technology Industry in Chennai** [[paper](https://doi.org/10.59646/708/26)]
 - [2026] **EMPLOYEE ENGAGEMENT AND WORKPLACE PRODUCTIVITY IN HYBRID WORK ENVIRONMENTS** *Research* [[paper](https://doi.org/10.5281/zenodo.20078990)]
 - [2026] **Measuring the Ins and Outs of Remote Work: New Evidence from the Gallup Workplace Panel** *AEA Papers and Proceedings* [[paper](https://doi.org/10.1257/pandp.20261013)]
 - [2026] **The Evolution of Hybrid and Remote Working** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003636281)]
@@ -3106,6 +4832,143 @@
 - [2026] **Tutkimus toimistojen yhteiskäyttötilojen vaikutuksesta työntekijöiden yhteenkuuluvuuden tunteeseen hybridityöympäristössä** *Aaltodoc (Aalto University)* [[paper](https://aaltodoc.aalto.fi/handle/123456789/145736)]
 - [2026] **Гибридная занятость в коммерческом банке: возможности и ограничения HR-технологий управления распределенными командами** *Industrial Economics* [[paper](https://doi.org/10.47576/2949-1886.2026.5.5.011)]
 - [2026] **Foundations of Retention** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-2287-2.ch001)]
+- [2026] **Hybrid Work as a Driver of the Green Transition: Graduate Student Perspectives on Flexibility and Future Workplace Development** *Green Transition and Sustainable Development* [[paper](https://doi.org/10.61093/gtsd.2(2).25-42.2026)]
+- [2026] **A Study on Remote Employee Engagement in the IT Sector: Measuring Engagement Levels and Identifying Strategies for Enhancing Productivity in Hybrid and Fully Remote Work Environments.** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem59172)]
+- [2026] **Understanding employee trade-offs in remote work: toward more sustainable workplace design** *The Journal of Strategic Information Systems* [[paper](https://doi.org/10.1016/j.jsis.2026.101970)]
+- [2026] **A Study of the Effect of Workplace Flexibility Models (WFH/Hybrid) on Employee Engagement and Retention** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets92266)]
+- [2026] **Managing Multi-Generational Culture in Hybrid Workplaces: Strategies for Inclusion, Engagement, and Knowledge Transfer** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-1313-7.ch006)]
+- [2026] **Challenges of Digital Privacy Protection for Employees in Hybrid Work Models** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-1313-7.ch010)]
+- [2026] **The Interplay of Remote Work, Technological Dependence, and Management Support in Achieving Work-Life Balance: Evidence from Hybrid Workplaces** *Economic Sciences.* [[paper](https://doi.org/10.69889/17g0a852)]
+- [2026] **Employee Well-Being During Remote Work Era: The Predictive Role of E-Work Self-Efficacy** *Indonesian Journal of Psychology* [[paper](https://doi.org/10.35730/xp6hpr15)]
+- [2026] **Impact of Remote Work on Employee Engagement and Organizational Commitment: A Post-Pandemic Perspective** *International Journal of Creative and Open Research in Engineering and Management* [[paper](https://doi.org/10.55041/ijcope.v2i3.172)]
+- [2026] **See me from behind the screen: minority ostracism in remote and hybrid work contexts** *Equality, Diversity and Inclusion: An International Journal* [[paper](https://doi.org/10.1108/edi-07-2025-0501)]
+- [2026] **Engaged at a distance: cohesion, culture and performance in remote and hybrid workforces** *Journal of Management Development* [[paper](https://doi.org/10.1108/jmd-12-2024-0432)]
+- [2026] **A Study on the Challenges, Adaptation Strategies, and Effectiveness of Office Administration Practices in Hybrid and Remote Work Environments** *International Journal of Innovative Research in Engineering & Multidisciplinary Physical Sciences* [[paper](https://doi.org/10.37082/ijirmps.v14.i1.232933)]
+- [2026] **Motives for interrupting sedentary behaviour among office workers in onsite, remote, and hybrid work models** *Journal of Public Health* [[paper](https://doi.org/10.1007/s10389-026-02710-6)]
+- [2026] **Employee Engagement and Remote Work Productivity Metrics: An Empirical Study of Digital Workplaces** *International Research Journal on Advanced Engineering and Management (IRJAEM)* [[paper](https://doi.org/10.47392/irjaem.2026.0025)]
+- [2026] **Ai-Enabled Monitoring Tools And Employee Perception In Remote It Workplaces: A Governance And Ethics Study** *Frontiers in Health Informatics* [[paper](https://healthinformaticsjournal.com/index.php/ijmi/article/view/2944)]
+- [2026] **Leadership in Remote Work Models: Shaping the Future of Work for a Digital Era** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i01.68408)]
+- [2026] **Revisiting the “workplace“ definition: challenges in the era of hybrid and remote work** *Boloka Institutional Repository (North-west University)* [[paper](https://hdl.handle.net/10394/47515)]
+- [2026] **Transformational Leadership in Remote and Hybrid Work Environments** *Scriptora International Journal of Research and Innovation (SIJRI)* [[paper](https://doi.org/10.65579/sijri.2025.v2i1.03)]
+- [2026] **Mapping workplace characteristics against a backdrop of hybrid work life – An explorative comparison between office workplaces & home workplaces** *reposiTUm (TU Wien)* [[paper](https://doi.org/10.34749/jfm.2026.4835)]
+- [2026] **Analyzing Procrastination Behavior in Remote, Hybrid, and Office-Based Work Environments** *International Research Journal of Modernization in Engineering Technology and Science* [[paper](https://doi.org/10.56726/irjmets85245)]
+- [2026] **The Impact of Remote and Hybrid Work on Employee Productivity: A Systematic Literature Review** *British Research Review* [[paper](https://doi.org/10.67177/ncx9nk80)]
+- [2026] **Impact of Remote Work on Organizational Culture in IT Industry: Analyzing changes in Workplace Dynamics Post-Pandemic** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/328105)]
+- [2026] **Work–Life Balance Challenges Among HR Professionals in the Era of Remote and Hybrid Work** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22787508)]
+- [2026] **Examining the Effects of Remote and Hybrid Work Stress and Work–Life Balance on Employee Productivity: Evidence from Uttarakhand** *International Journal of Management and Organizational Research* [[paper](https://doi.org/10.54660/ijmor.2026.5.5.49-58)]
+- [2026] **Reimagining Work: Bridging Innovation and Human Dignity in Remote and Hybrid Workspaces** *Vernon Press eBooks* [[paper](https://doi.org/10.54094/b-2b96f9ec96)]
+- [2026] **Employee Perspectives on Remote Work Culture and Leadership in Hybrid Organisations** *The Critical Review of Social Sciences Studies* [[paper](https://doi.org/10.59075/dtb1am90)]
+- [2026] **Enhancing Workplace Connection and Reducing Isolation Among Remote Employees** *CORALS’ Journal of Applied Research* [[paper](https://doi.org/10.58593/cjar.v4i1.61)]
+- [2026] **Impact of hybrid work models on job performance: a study through the lens of workplace flexibility and self-determination theories** *International Journal of Organization Theory and Behavior* [[paper](https://doi.org/10.1108/ijotb-07-2025-0215)]
+- [2026] **The Future of Organizations: Nine Evidence-Based Practices to Address Hybrid Workplace Challenges** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6916258)]
+- [2026] **The Changing Dynamics Of Work-Life Balance In The Era Of Remote Work** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19016271)]
+- [2026] **Burnout in hybrid work arrangements: unpacking the role of technostress, psychological detachment, and organisational supports** *Internet Research* [[paper](https://doi.org/10.1108/intr-01-2025-0041)]
+- [2026] **Towards an Understanding of the Impacts of Hybrid Work Technologies on Racialized and Underrepresented People** *Hawaii International Conference on System Sciences (HICSS)* [[paper](https://doi.org/10.24251/hicss.2026.762)]
+
+##### 2025
+
+- [2025] **Employee Well-being, Remote Work, and Productivity in Hybrid Work Models** *Journal of Business Development and Management Research* [[paper](https://doi.org/10.70382/ajbdmr.v10i7.055)]
+- [2025] **Sustaining Support in Remote and Hybrid Work Environments: Organizational, Leader, and Peer Perspectives** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18073140)]
+- [2025] **The Impact of Remote and Hybrid Work Models on Employe Engagements: A comprehensive Evidence Based Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18069808)]
+- [2025] **Decoding the Hybrid Workplace: Practical Approach To Work-From-Home Policies** *Management Practice Insights* [[paper](https://doi.org/10.59571/mpi.v3i2.8)]
+- [2025] **The Effect of Remote Work Culture on Work-Life Balance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18410706)]
+- [2025] **REMOTE WORK, ORGANIZATIONAL CULTURE, AND SOCIAL BONDS IN ABUJA ORGANIZATIONS** *African Journal of Social and Behavioural Sciences* [[paper](https://journals.aphriapub.com/index.php/ajsbs/article/view/3490)]
+- [2025] **The Impact of Remote Work on Employee Engagement, Motivation, and Performance** *Anuarul Universitatii Petre Andrei din Iasi - Fascicula: Asistenta sociala, sociologie, psihologie* [[paper](https://doi.org/10.63331/upasw/33/12)]
+- [2025] **The Hidden Cost of Remote Work: The Dynamics of Cynicism and Employee Engagement** *Journal of international commercial law and technology* [[paper](https://doi.org/10.61336/jiclt/25-01-130)]
+- [2025] **Remote and hybrid work research: key trends and thematic developments over two decades** *Management Review Quarterly* [[paper](https://doi.org/10.1007/s11301-025-00563-z)]
+- [2025] **Remote Work and the Loneliness Epidemic: Is There a Connection?** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-80592-228-520251005)]
+- [2025] **Adapting ILO Occupational Safety and Health Standards to New Challenges: Remote Work and Hybrid Employment Models** *Journal of Law, Market & Innovation* [[paper](https://ojs.unito.it/index.php/jlmi/article/view/12841)]
+- [2025] **DIGITAL BURNOUT IN THE HYBRID AGE: REDEFINING WORK–LIFE BALANCE FOR THE FUTURE WORKPLACE** *Royal Book Publishing* [[paper](https://doi.org/10.26524/300.40)]
+- [2025] **Prevalence of Burnout and Emotional Exhaustion in Remote or Hybrid Workers** *Journal of Health and Rehabilitation Research* [[paper](https://doi.org/10.61919/jhrr.v5i10.1893)]
+- [2025] **Transforming Learning and Development Strategies for Remote and Hybrid Work Environments: Challenges, Solutions, and Best Practices** *NPRC Journal of Multidisciplinary Research* [[paper](https://doi.org/10.3126/nprcjmr.v2i9.85170)]
+- [2025] **Employee Well-Being in Hybrid Work Environments: Balancing Productivity, Preventing Digital Burnout, and Promoting Mental Health in the Era of Remote and Flexible Work** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v4i4.180)]
+- [2025] **What Remotely Matters? Understanding Individual, Team, and Organizational Factors in Remote Work at Scale** *Proceedings of the ACM on Human-Computer Interaction* [[paper](https://doi.org/10.1145/3757438)]
+- [2025] **Remote Work Trends in India: A Case Study of Blue Star Ltd.** *International Journal of Science Architecture Technology and Environment* [[paper](https://doi.org/10.63680/ijsate1025036.033)]
+- [2025] **Leadership Effectiveness in Remote and Hybrid Work Environments: Adaptive Practices and Lessons from the Post-COVID Workplace** *EAST AFRICAN JOURNAL OF MANAGEMENT AND BUSINESS STUDIES* [[paper](https://new.eajmbs.ac.tz/index.php/eajmbs/article/view/86)]
+- [2025] **Navigating Leadership in Hybrid or Remote Workplaces: A Systematic Review of Employee Engagement Strategies** *Human Resource Development Review* [[paper](https://doi.org/10.1177/15344843251381386)]
+- [2025] **Remote Work Intensity in Knowledge Work: Associations with Informal Workplace Learning, Basic Psychological Needs Satisfaction, Job Satisfaction, and Turnover Intention** *Vocations and Learning* [[paper](https://doi.org/10.1007/s12186-025-09377-2)]
+- [2025] **Organizational Behavior in Post-Pandemic Workplaces: Adapting to Hybrid Models** *Recent Issues In Human Resource Management* [[paper](https://crcltd.org/index.php/rihrm/article/view/14)]
+- [2025] **Navigating the New Normal: Challenges and Opportunities of Remote Work in India** *International Journal of Latest Engineering and Management Research (IJLEMR)* [[paper](https://doi.org/10.56581/ijlemr.10.09.23-25)]
+- [2025] **The Future of Work: Redefining Workplace Dynamics, Productivity, Culture, and Employee Well-being Through Remote and Hybrid Models** *Journal of Global Economy, Business and Finance* [[paper](https://doi.org/10.53469/jgebf.2025.07(08).12)]
+- [2025] **The Impact of Remote Work on Gender Equality in the Workplace: Opportunities and Challenges for Women’s Career Advancement** *International Journal of Advanced Research in Science, Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-28655)]
+- [2025] **Remote, Hybrid or In-Person? How Work Location Affects Loneliness and Employee Engagement** *Spectrum Research Repository (Concordia University)* [[paper](https://spectrum.library.concordia.ca/id/eprint/996003/1/oza_msc_f2025.pdf)]
+- [2025] **Exploring Work-Related Quality of Life and Individual Performance Across Remote, Hybrid, and On-Site Work Arrangements in Indian IT Sector** *International Journal of Interdisciplinary Approaches in Psychology* [[paper](https://doi.org/10.61113/ijiap.v3i8.1117)]
+- [2025] **Mental Health in the Workplace: Employees with Mental Health Conditions Maneuver Remote/ Hybrid Work** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.23347abstract)]
+- [2025] **Relational Aspects of Remote and Hybrid Work** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.14423symposium)]
+- [2025] **Employee Engagement and Remote Work Productivity: A Study of Hybrid Work Environments** *International Scientific Journal of Engineering and Management* [[paper](https://doi.org/10.55041/isjem04837)]
+- [2025] **Remote Work & _____?** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.13914symposium)]
+- [2025] **See Me from Behind the Screen: Minority Ostracism in Remote and Hybrid Work Settings** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.11239abstract)]
+- [2025] **MENTAL HEALTH IN TRANSITION: EXPLORING THE IMPACT OF REMOTE AND HYBRID WORK ON EMPLOYEE WELL-BEING IN THE EVOLVING POST-PANDEMIC WORKPLACE** *Journal of Southwest Jiaotong University* [[paper](https://doi.org/10.35741/issn.0258-2724.60.2.11)]
+- [2025] **In Praise of the Office: The Limits to Hybrid and Remote Work** *University of Pennsylvania Press eBooks* [[paper](https://doi.org/10.9783/9781613631942)]
+- [2025] **The Reality of a Hybrid/Remote World** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003557760-7)]
+- [2025] **THE INTERRELATIONSHIPS BETWEEN HYBRID WORK, EMPLOYEE PERFORMANCE AND ORGANIZATIONAL CULTURE AT THE WORKPLACE: A CONCEPTUAL FRAMEWORK** *International Journal of Islam and Contemporary Affairs* [[paper](https://doi.org/10.61465/jurnalyadim.v5.223)]
+- [2025] **Structural Relationships among Remote/Hybrid Work Arrangements, Digital Competence, and Work－Life Balance: Focusing on the Moderating Role of Organizational Social Media Use** *경영교육연구* [[paper](https://doi.org/10.23839/kabe.2025.40.3.131)]
+- [2025] **The Hybrid Workplace: Navigating the Future of Work** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem48802)]
+- [2025] **Work Intensification in hybrid workplace: The potential downstream effects on perceived exploitation and negative work outcomes** *Technological Forecasting and Social Change* [[paper](https://doi.org/10.1016/j.techfore.2025.124221)]
+- [2025] **Exploring Hybrid Work Dynamics in Public Organizations: Remote Work and Blended Office-Home Arrangements** *Business, Management and Economics* [[paper](https://doi.org/10.5772/intechopen.1009811)]
+- [2025] **Secure Remote Work: HR's Role in Managing Cyber Risks in Hybrid Work Environments** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-6417-8.ch008)]
+- [2025] **STRATEGIC LEADERSHIP IN HYBRID WORKPLACES: BALANCING FLEXIBILITY, EQUITY, AND CULTURE** *EPRA International Journal of Economics Business and Management Studies* [[paper](https://doi.org/10.36713/epra22053)]
+- [2025] **Future of Work: Will Hybrid Work Culture Become the Norm in MNCs?** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem48958)]
+- [2025] **Remote and Hybrid Work Models: Enhancing Employee Engagement and Redefining Performance Management in a New Era** *Journal of Posthumanism* [[paper](https://doi.org/10.63332/joph.v5i3.715)]
+- [2025] **Navigating the Paradigm Shift in the Workplace Post 2020: A Review on Hybrid Work Model and Work-Life Balance** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2025.v07i02.41256)]
+- [2025] **Employee resources and workplace well-being in the new world of work** [[paper](https://doi.org/10.24405/19967)]
+- [2025] **The Impact of Remote Work on Employee Productivity: A Case Study from Turkey and Poland** *International Insurance Law Review* [[paper](https://lumarpub.com/iilr/article/view/33.s2.2)]
+- [2025] **Future Hybrid Workplace Trends and Dynamics** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_8)]
+- [2025] **Future Management of the Hybrid Office Workplace** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_12)]
+- [2025] **Hybrid Workplace Structure, Rhythm and Routines** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_5)]
+- [2025] **Dominant Hybrid Workplace Objectives (Potential Competitive Advantages)** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_17)]
+- [2025] **Towards a sustainable future: a comprehensive review of employee well-being in hybrid work settings** *Management & Sustainability: An Arab Review* [[paper](https://doi.org/10.1108/msar-10-2024-0182)]
+- [2025] **Office Workplace Flexibility** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_4)]
+- [2025] **The Future Digital and Analogue Workplace Infrastructure** *Future of Business and Finance* [[paper](https://doi.org/10.1007/978-3-031-85229-9_13)]
+- [2025] **The Impact of Remote Work on Employee Engagement and Productivity** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0325.1122)]
+- [2025] **Understanding the Covert Growth of Hybrid Workplaces** *Cuestiones de Fisioterapia* [[paper](https://cuestionesdefisioterapia.com/index.php/es/article/view/1462)]
+- [2025] **Navigating the Remote Workplace: The Role of Leadership and Its Implications for Employee Work Outcomes** [[paper](https://doi.org/10.5463/thesis.1069)]
+- [2025] **IMPACT OF HYBRID WORK MODEL ON WORKPLACE HAPPINESS-A STUDY OF THE IT SECTOR IN NCR** *Journal of Informatics Education and Research* [[paper](https://doi.org/10.52783/jier.v5i1.2182)]
+- [2025] **The New Workplace: Employee Alignment in Remote-First, Office-Forward, and Hybrid Work Organizations** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-86046-1)]
+- [2025] **Measuring Empathy in Traditional and Remote Workplaces** *CORALS’ Journal of Applied Research* [[paper](https://doi.org/10.58593/cjar.v3i2.58)]
+- [2025] **The Future of Work: Key Factors for Successfully Implementing and Optimizing Hybrid and Remote Work Structures** *International Research Journal on Advanced Engineering and Management (IRJAEM)* [[paper](https://doi.org/10.47392/irjaem.2025.0014)]
+- [2025] **The Evolution of Work: Trends and Implications of Remote and Hybrid Models in the Post-COVID Era** *Nolegein - Journal of Organizational Behavior and Management* [[paper](https://mbajournals.in/index.php/joobm/article/download/1547/1518)]
+- [2025] **Evaluating Remote and Office-Based Work: A Multidimensional Analysis of Employee Outcomes in the Evolving Workplace** *Bulletin of Management Review* [[paper](https://bmrjournal.com/index.php/journal/article/view/144)]
+- [2025] **Optimizing Remote Work for a Sustainable Workplace: Strategies to Promote Employee Green Behavior** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-95-1422-9_6)]
+- [2025] **INVISIBLE TALENT: RECOGNITION AND PROMOTION BIAS IN THE HYBRID WORKPLACE** *International Conference EU-PAIR (EU-PAIR)* [[paper](https://doi.org/10.47743/eu-pair.2025-1-7)]
+- [2025] **The Role of AI Tools in the Onboarding Stage in Hybrid Workplaces in Finland.** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/375521)]
+- [2025] **The Dark Side of Remote Work: A Critical Review and a Call to Action to Address Remote Work Inequalities** *Informing Science: The International Journal of an Emerging Transdiscipline* [[paper](https://doi.org/10.28945/5624)]
+- [2025] **The workplace** *Edward Elgar Publishing eBooks* [[paper](https://doi.org/10.4337/9781035300907.00014)]
+- [2025] **Strategies for technology and culture integration for effective remote work** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-08-2024-4736)]
+- [2025] **Impact of Remote Work Dynamics on Mental Health and Productivity** *Open Journal of Depression* [[paper](https://doi.org/10.4236/ojd.2025.141002)]
+- [2025] **The Future of Work: How Remote Collaboration Tools are Shaping Digital Transformation** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5238016)]
+- [2025] **The Evolution of Leadership Styles in the Era of Hybrid Work Models** *Falcons Journal of Advanced Research* [[paper](https://doi.org/10.63287/593437)]
+
+##### 2024
+
+- [2024] **Remote Work and Hybrid Work Models** *Özgür Yayınları eBooks* [[paper](https://doi.org/10.58830/ozgur.pub574.c2354)]
+- [2024] **Advantage of remote workstation and job performance: the impact of worktime autonomy and remote work intensity** *Ergonomics* [[paper](https://doi.org/10.1080/00140139.2024.2439914)]
+- [2024] **NAVIGATING THE CHALLENGES OF MANAGING A REMOTE AND HYBRID WORKFORCE** *Journal of International Business and Economics* [[paper](https://doi.org/10.18374/jibe-24-1.1)]
+- [2024] **ADAPTING TO THE HYBRID WORKFORCE: HR STRATEGIES FOR MANAGING REMOTE AND ON-SITE EMPLOYEES IN 2024** *Journal of Economic, Bussines and Accounting (COSTING)* [[paper](https://doi.org/10.31539/costing.v7i6.12413)]
+- [2024] **The Future of Work: How Remote and Hybrid Models are Redefining Workplace Dynamics, Productivity, Culture, and Employee Well - Being** *International Journal of Science and Research (IJSR)* [[paper](https://doi.org/10.21275/sr24923120650)]
+- [2024] **Global perspectives on redefining workplace presence: the impact of remote work on organizational culture** *Journal of Ethics in Entrepreneurship and Technology* [[paper](https://doi.org/10.1108/jeet-08-2024-0023)]
+- [2024] **Towards a sustainable workplace: investigating workplace cyberbullying and its relationship with employee wellbeing and intention to stay in remote and hybrid work settings** *International Journal of Productivity and Performance Management* [[paper](https://doi.org/10.1108/ijppm-12-2023-0662)]
+- [2024] **Workplace Cyberbullying, Employee Wellbeing, and Intention to Stay in Remote and Hybrid work setting** *Academy of Management Proceedings* [[paper](https://dx.doi.org/10.5465/amproc.2024.14680abstract)]
+- [2024] **Exploring the Effectiveness of Remote and Hybrid Work Policies: A Literature Review on Workforce Management Practices** *JURNAL MANAJEMEN BISNIS* [[paper](https://doi.org/10.33096/jmb.v11i2.798)]
+- [2024] **Detrimental Effects of Remote/Hybrid Work: A Social Interactional Perspective** *Academy of Management Proceedings* [[paper](https://dx.doi.org/10.5465/amproc.2024.17498symposium)]
+- [2024] **Connecting the Dots for the Team in Remote Workplaces: An Identity Leadership Perspective** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2024.14031abstract)]
+- [2024] **Breaking Traditions: Navigating Remote and Hybrid Work Models and the Impact on Employee Life** *Academy of Management Proceedings* [[paper](https://dx.doi.org/10.5465/amproc.2024.14164symposium)]
+- [2024] **Workplace Evolution: The Hybrid Work Model and its Impact on Innovation and Employee Well-Being** *Gothenburg University Publications Electronic Archive (Gothenburg University)* [[paper](https://hdl.handle.net/2077/82418)]
+- [2024] **Connecting work teams in a remote workplace: an identity leadership perspective** *European Journal of Work and Organizational Psychology* [[paper](https://doi.org/10.1080/1359432x.2024.2362460)]
+- [2024] **Hybrid workers describe aspects that promote effectiveness, work engagement, work-life balance, and health** *Cogent Psychology* [[paper](https://doi.org/10.1080/23311908.2024.2362535)]
+- [2024] **The rise of the distributed workforce: strategic HR’s role in optimising hybrid and remote models** *Strategic HR Review* [[paper](https://doi.org/10.1108/shr-05-2024-0034)]
+- [2024] **Heuristics for Equitable Technical Communication in Remote & Hybrid Game Development** *Technical Communication: Journal of the Society for Technical Communication* [[paper](https://doi.org/10.55177/tc359562)]
+- [2024] **Workplace Transformation: Navigating the Transition From Remote to Hybrid Work** *Advances in marketing, customer relationship management, and e-services book series* [[paper](https://doi.org/10.4018/979-8-3693-1314-5.ch008)]
+- [2024] **Gender Disparities in Valuing Remote and Hybrid Work in Latin America** [[paper](https://doi.org/10.18235/0005683)]
+- [2024] **A Study on Challenges and Benefits of Remote and Hybrid Work Model from Employees Perspective** *Shanlax International Journal of Management* [[paper](https://doi.org/10.34293/management.v11is1-mar.8079)]
+- [2024] **Evolving Workplaces and Hybrid Organisations** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003387602-5)]
+- [2024] **Back to Work or Remote Work: Trends and Challenges** *Springer eBooks* [[paper](https://doi.org/10.1007/978-981-99-9371-0_9)]
+- [2024] **Finding Fulfillment: An Examination of the Fulfillment of Maslow’s Needs Among Traditional, Remote, and Hybrid-Setting Employees** *American Journal of Management* [[paper](https://doi.org/10.33423/ajm.v24i1.6877)]
+- [2024] **HYBRID WORK MODEL FOLLOWED BY PANDEMIC: A BOON OR BANE** *International Engineering Journal For Research & Development* [[paper](https://iejrd.com/index.php/iejrd/article/view/3124)]
+- [2024] **Navigating the Post-Pandemic Workplace: A Study of Remote Work Management and Employee Well-being** *Stallion Journal for Multidisciplinary Associated Research Studies* [[paper](https://doi.org/10.55544/sjmars.3.1.6)]
+- [2024] **Explaining Gen Z’s desire for hybrid work in corporate, family, and entrepreneurial settings** *Business Horizons* [[paper](https://doi.org/10.1016/j.bushor.2024.02.008)]
+- [2024] **Remote and Hybrid Work: What Everyone Needs to Know®** [[paper](https://doi.org/10.1093/wentk/9780197684955.001.0001)]
+- [2024] **Managing Work-Life Balance in Hybrid Work Environments: Challenges and Opportunities** *Educational Administration Theory and Practice journal* [[paper](https://kuey.net/index.php/kuey/article/view/12006)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3113,6 +4976,7 @@
 
 ##### 2026
 
+- [2026] **Measuring Happiness at Work on Remote, Hybrid, and in-Person Work Arrangements** *IISE Transactions on Occupational Ergonomics and Human Factors* [[paper](https://doi.org/10.1080/24725838.2026.2754223)]
 - [2026] **Zero Trust-Enabled Adaptive Incident Response using Hierarchical Reinforcement Learning** [[paper](https://arxiv.org/abs/2610.38146)]
 - [2026] **Exploring Work-Life Balance Challenges and Strategies in Remote Working Environments Within the IT Sector** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003787709-145)]
 - [2026] **Hybrid Work and the Restructuring of Urban Mobility in U.S. Cities** [[paper](https://arxiv.org/abs/2609.36428)]
@@ -3132,12 +4996,16 @@
 - [2025] **Challenges and Enablers: Remote Work for People with Disabilities in Software Development Teams** [[paper](https://arxiv.org/abs/2512.12965)]
 - [2025] **Balancing Turnover and Promotion Outcomes: Evidence on the Optimal Hybrid-Work Frequency** [[paper](https://arxiv.org/abs/2512.10328)]
 - [2025] **The Effects of Remote Working on Scientific Collaboration and Impact** [[paper](https://arxiv.org/abs/2511.18481)]
+- [2025] **The impact of remote work on mobilities in the UK** *Regional Studies, Regional Science* [[paper](https://doi.org/10.1080/21681376.2025.2502113)]
+- [2025] **Remote Work and Employee Productivity: Mediating the Effect of Work-Life Balance** *Journal of Accounting, Finance & Business Insights* [[paper](https://rjsaonline.org/index.php/jafbi/article/view/8)]
 - [2025] **Teaching Paper: Glossary of Key Digital Collaboration Terms – Foundations for Effective Remote and Hybrid Work** *NEYA Global Journal of Non-Profit Studies* [[paper](https://doi.org/10.64357/neya-gjnps-dgcltlenhtmpr-tp-04)]
 - [2025] **The Impact of Remote Work on Team Collaboration and Communication** [[paper](https://doi.org/10.2139/ssrn.5258200)]
 - [2025] **Remote and Hybrid Work and Productivity** [[paper](https://doi.org/10.2139/ssrn.5790202)]
+- [2025] **Workplace Happiness in Hybrid and Remote Environments** *Buleria (Universidad de León)* [[paper](https://hdl.handle.net/10612/27442)]
 
 ##### 2024
 
+- [2024] **Introduction to hybrid work** *Edward Elgar Publishing eBooks* [[paper](https://doi.org/10.4337/9781035320103.00008)]
 - [2024] **Introduction to Remote and
                         Hybrid Work** *Remote and Hybrid Work* [[paper](https://doi.org/10.1093/wentk/9780197684955.003.0002)]
 - [2024] **The Worker’s Experience of Remote and Hybrid Work** *Remote and Hybrid Work* [[paper](https://doi.org/10.1093/wentk/9780197684955.003.0004)]
@@ -3164,6 +5032,19 @@
 - [2026] **Libraries as a ‘Third Place’ for Remote Workers: A Survey of Australian Workplace Preferences** *Public Library Quarterly* [[paper](https://doi.org/10.1080/01616846.2026.2667109)]
 - [2026] **Thematic Working Paper No.1: How flexible working arrangements shape workplace experience across genders in Australia** *The Sydney eScholarship Repository (The University of Sydney)* [[paper](https://hdl.handle.net/2123/35295)]
 
+##### 2025
+
+- [2025] **Organizational Culture in Hybrid and Virtual Workplaces** [[paper](https://doi.org/10.32920/30735197)]
+- [2025] **Home alone: Measuring remote workplace ostracism.** *Canadian Journal of Behavioural Science/Revue canadienne des sciences du comportement* [[paper](https://doi.org/10.1037/cbs0000432)]
+- [2025] **Exploring Remote Work Stigma in the Post-Covid Workplace** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2025.22542poster)]
+- [2025] **Understanding Cyber Hostility, Gossip, Exclusion, and Social Support in Remote and Hybrid Work Settings: Benefits and Challenges of Remote Work** *CHI Conference on Human Factors in Computing Systems* [[paper](https://doi.org/10.1145/3706598.3713684)]
+- [2025] **The hybrid workplace: ensuring benefits for workers and organisations** [[paper](https://doi.org/10.2806/7897416)]
+
+##### 2024
+
+- [2024] **Attitudes towards sustainable consumption of remote and hybrid employees** *Economics and Environment* [[paper](https://doi.org/10.34659/eis.2024.90.3.782)]
+- [2024] **Workplaces of Today and Tomorrow to Attract and Retain Top Talent: Challenges and Opportunities with Remote / Hybrid Practices** *SocioEconomic Challenges* [[paper](https://doi.org/10.61093/sec.8(2).12-30.2024)]
+
 [⬆ Back to top](#paper-list)
 
 #### Systems
@@ -3173,6 +5054,10 @@
 - [2026] **Impact of Hybrid Work on Employee Well-being and Organizational Commitment** *Prabandhan Darpan - Journal of Management Studies* [[paper](https://doi.org/10.65525/prabandhan.v2i2.41)]
 - [2026] **SlangLane Digital Sociology of Work, Remote Team Communication Async Register Dataset (2026 — Volume 44)** *Telkom University* [[paper](https://doi.org/10.34820/fk2/mwcy5h)]
 - [2026] **Effectiveness Of Remote Working And Hybrid Working On Employee Productivity** *International Journal of Health Sciences* [[paper](https://doi.org/10.59585/ijhs.v4i2.1373)]
+
+##### 2024
+
+- [2024] **Working and learning in a hybrid workplace: challenges and opportunities** *The Learning Organization* [[paper](https://doi.org/10.1108/tlo-02-2024-303)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3188,7 +5073,16 @@
 
 ##### 2026
 
+- [2026] **"AN ANALYSIS OF REMOTE WORK EXPECTATIONS AMONG EMERGING MANAGEMENT PROFESSIONALS"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24191693)]
 - [2026] **Stress and remote working in higher education: a comparison of remote, hybrid, and on-campus academic staff** *Perspectives Policy and Practice in Higher Education* [[paper](https://doi.org/10.1080/13603108.2026.2683390)]
+
+[⬆ Back to top](#paper-list)
+
+#### Mechanism
+
+##### 2026
+
+- [2026] **Remote and Hybrid Work(Ers): Considerations for Regulating Remote Working Arrangements and a Code of Good Practice for Remote Work** *Industrial Law Journal* [[paper](https://doi.org/10.47348/ilj/v47/i1a6)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3271,8 +5165,46 @@
 - [2026] **WORKING CONDITIONS AND EMPLOYEE WELL-BEING: AN EMPIRICAL ANALYSIS** *DOAJ (DOAJ: Directory of Open Access Journals)* [[paper](https://doaj.org/article/ae572d88bf444c2c933419e5cb135435)]
 - [2026] **EVALUATING THE EFFECTS OF ECONOMIC POLICIES AND WORKPLACE INTERVENTIONS ON CONSUMPTION BEHAVIOR AND WELL-BEING** *Purdue* [[paper](https://doi.org/10.25394/pgs.32775072)]
 - [2026] **Analyzing Workplace Stress and Performance of Women Employees in Nationalized Banks** *B-Digest (Journal of Commerce & Management)* [[paper](https://doi.org/10.26634/jbd.18.1.1544)]
+- [2026] **Employee Well-being and Digital Workplaces: A Comparative study between Cooperate Employee and Facutly** *INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS* [[paper](https://doi.org/10.56975/ijcrt.v14i12.403879)]
 - [2026] **Workplace & Adult Life - Workplace Stress and Employee Productivity: A Psychological Perspective** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20355761)]
 - [2026] **Employers’ Perceptions on Protecting the Workplace Dignity of Their Employees with Disabilities** *Journal of Vocational Rehabilitation* [[paper](https://doi.org/10.1177/10522263261449099)]
+- [2026] **The Impact of Cognitive Behavioral Therapy in Enhancing Employee Well-Being and Performance in the Workplace** *Scholars Crossing (Liberty University)* [[paper](https://digitalcommons.liberty.edu/doctoral/8289)]
+- [2026] **Workplace well-being programs as drivers of employee engagement and retention** *Routledge eBooks* [[paper](https://doi.org/10.1201/9781003753445-86)]
+- [2026] **AI-Driven Workplaces: Exploring Emerging Challenges for Employees’ Psychological Well-Being** *International Journal of Innovative Research in Engineering & Management* [[paper](https://doi.org/10.55524/ijirem.2026.13.1.8)]
+- [2026] **Managing Workplace Stress in India: Strategies for Employee Well-being and Organizational Resilience** [[paper](https://doi.org/10.65525/svup.9788199651500.2026.101-110)]
+
+##### 2025
+
+- [2025] **Workplace Well-Being. A Perspective of Human Resources Employees** *Analele Universității „Dunărea de Jos” din Galați Fascicula XX Sociologie / The Annals of ”Dunarea de Jos” University of Galati Fascicle XX Sociology* [[paper](https://doi.org/10.35219/sociologie.2025.20.11)]
+- [2025] **Impact of Workplace Harassment on Employee Well-Being, Job Performance, and Organizational Sustainability** *ACADEMIA International Journal for Social Sciences* [[paper](https://doi.org/10.63056/academia.4.4.2025.1514)]
+- [2025] **THE EFFECT OF WORKPLACE WELL-BEING AND MENTAL HEALTH ON EMPLOYEE PERFORMANCE** *Journal of Applied Digital Business and Management* [[paper](https://doi.org/10.71266/2dqe2z20)]
+- [2025] **Exploring Spiritual Intelligence in the Workplace: A Quantitative Analysis of Employee Performance and Well-Being** *Zeitschrift für wirtschaftlichen Fabrikbetrieb* [[paper](https://doi.org/10.1515/zwf-2025-1129)]
+- [2025] **The Impact of Workplace Bullying in Employee Well-Being: Investigating the Effects of Workplace Bullying on Employees Mental Health, Job Satisfaction and Productivity** *International Journal of Human Research and Social Science Studies* [[paper](https://doi.org/10.55677/ijhrsss/01-2025-vol02i9)]
+- [2025] **Workplace Well-Being in the Maldives: Employee Perspectives on Belongingness and Work-Life Balance** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2025.908000135)]
+- [2025] **Workplace Well-Being as a Priority for HR Strategyin the Context of Young Employees' Expectations** *EUROPEAN RESEARCH STUDIES JOURNAL* [[paper](https://doi.org/10.35808/ersj/4250)]
+- [2025] **AI-powered sentiment analysis for improving employee well-being and workplace satisfaction** *International Journal of Research in Management* [[paper](https://doi.org/10.33545/26648792.2025.v7.i2g.514)]
+- [2025] **Influence Of Workplace Environment On Employee Well Being And Performance** *International Journal of Research Publication and Reviews* [[paper](https://doi.org/10.55248/gengpi.6.0425.16130)]
+- [2025] **Workplace and Quality Dynamics: Evaluating their Effect on Employee Well-Being in the IT Industry of Chennai** *Journal of Information Systems Engineering & Management* [[paper](https://doi.org/10.52783/jisem.v10i31s.5014)]
+- [2025] **Intangible rewards and the workplace well-being of civilian Department of National Defence employees** *Journal of Military, Veteran and Family Health* [[paper](https://doi.org/10.3138/jmvfh-2024-0041)]
+- [2025] **Proactively Addressing Employee Well-Being to Foster Workplace Safety in a U.S. National Laboratory** *ACS Chemical Health & Safety* [[paper](https://doi.org/10.1021/acs.chas.5c00034)]
+- [2025] **Job Performance: The Role of Work-Family Conflict and Workplace Well-being in Elcorps Employees** *Jurnal Sains Psikologi* [[paper](https://doi.org/10.17977/um023v14i12025p71-82)]
+- [2025] **Employee well-being in workplaces at Vijayapura: Critical analysis** *International journal of applied research* [[paper](https://doi.org/10.22271/allresearch.2025.v11.i11sa.13104)]
+- [2025] **Enhancing Workplace Performance Through Employee Well-being** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/169612)]
+- [2025] **Study on Workplace Discrimination, Workplace Retaliation, and Employees Performance among the Employees of the IT Sector: A Sustainable Approach to Organizational Growth and Employee Well-being** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5726942)]
+- [2025] **The Impact of Green Spaces on Workplace Creativity: A Systematic Review of Nature-Based Activities and Employee Well-Being** *Sustainability* [[paper](https://doi.org/10.3390/su17020390)]
+- [2025] **Leveraging AI to delve deeper into emotional intelligence and promote employee well-being in the workplace** *AIP conference proceedings* [[paper](https://doi.org/10.1063/5.0292524)]
+
+##### 2024
+
+- [2024] **The impact of leadership on workplace safety climate and employees’ well-being with particular focus on transformational leadership** *International Journal of Occupational Safety and Ergonomics* [[paper](https://doi.org/10.1080/10803548.2024.2424078)]
+- [2024] **UBIQUITY OF WORKPLACE DIVERSITY AND INCLUSION FOR EMPLOYEE WELL-BEING** *EPRA International Journal of Economics Business and Management Studies* [[paper](https://dx.doi.org/10.36713/epra18366)]
+- [2024] **Analysis of workplace well-being of Slovakian employees during a crisis** *Management & Marketing* [[paper](https://doi.org/10.2478/mmcks-2024-0018)]
+- [2024] **THE INFLUENCE OF WORKPLACE WELL-BEING ON EMPLOYEE PERFORMANCE: THE MEDIATING ROLE OF JOB SATISFACTION** *International Journal of Social Service and Research* [[paper](https://dx.doi.org/10.46799/ijssr.v4i7.846)]
+- [2024] **Workplace diversity and positive leadership style: impacts on employee well-being in Australian businesses** *Leadership & Organization Development Journal* [[paper](https://doi.org/10.1108/lodj-05-2023-0269)]
+- [2024] **Workplace Sustainability and Employee Well-being: The Role of Green Practices in the Manufacturing Sector** *Universal Journal of Green Human Resources and Sustainable Humanities (UJGHRSH)* [[paper](https://doi.org/10.70568/kpvhn772)]
+- [2024] **Investigating Emotional Intelligence and Employees' Well-Being in an AI-Enhanced Workplace** *International Journal of Management and Humanities* [[paper](https://doi.org/10.35940/ijmh.i1709.10090524)]
+- [2024] **The Role of Leadership and Workplace Climate in Promoting Employee Well-Being and Engagement** *Sinergi International Journal of Psychology* [[paper](https://doi.org/10.61194/psychology.v2i2.521)]
+- [2024] **Boosting Workplace Well-Being: A Novel Approach with a Mental Health Chatbot for Employee Engagement and Satisfaction** *American Journal of Artificial Intelligence* [[paper](https://doi.org/10.11648/j.ajai.20240801.12)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3280,8 +5212,19 @@
 
 ##### 2026
 
+- [2026] **Workplace Inclusion and Employee Well-Being Among Gen Z Employees** *IIISR Journal of Ethics Equity and Empowerment* [[paper](https://doi.org/10.84144/ijeee.vol.1.issue.01.003)]
+- [2026] **Emotional Intelligence and Workplace well-being: Implications for Employee Retention** [[paper](https://doi.org/10.64643/jatir.141524)]
+- [2026] **WORKPLACE STRESS AND PHYSIOLOGICAL RESPONSES: THE ROLE OF ORGANIZATIONAL SUPPORT AND EMPLOYEE WELL-BEING** *Perspectives in Social Sciences* [[paper](https://pssperspectives.com/index.php/06/article/view/641)]
+- [2026] **AI-Driven Emotional Analysis for Employee Well-being In The Future Workplace** *De Gruyter eBooks* [[paper](https://doi.org/10.1515/9783112229279-010)]
+- [2026] **Harassment, Well-being, and Workplace Participation: A Study of LGBTQIA+ Employees in Nepal** *Journal of Business and Social Sciences Research* [[paper](https://doi.org/10.3126/jbssr.v11i2.103709)]
+- [2026] **The Influence of Organizational Culture on Workplace Cyber Incivility and Employee Well-Being** [[paper](https://doi.org/10.25148/fiuir.33986)]
 - [2026] **The Impact of Psychological Safety on Employees Well-being and Innovation in the Educational Sector of Karachi** *Pakistan Journal of Positive Psychology* [[paper](https://doi.org/10.67785/pjpp.9.413)]
 - [2026] **Experiences of employees Impacted by the toxic behaviours of leaders and colleagues: a phenomenological study** *CentAUR (University of Reading)* [[paper](https://centaur.reading.ac.uk/129768/1/Mohan_thesis.pdf)]
+- [2026] **WORKPLACE WELL-BEING AND ITS IMPACT ON EMPLOYEE PRODUCTIVITY** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurnhhs2b3p2c2)]
+- [2026] **Happy Employees or Human Employees? Questioning the New Meaning of Workplace Well-Being** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25036100)]
+- [2026] **BEYOND EMPLOYEE ENGAGEMENT: PSYCHOLOGICAL DETACHMENT, WORKPLACE WITHDRAWAL, AND THE PARADOX OF EMPLOYEE WELL-BEING IN MODERN ORGANIZATIONS** *Jurnal Cinta Nusantara (JCN)* [[paper](https://doi.org/10.63754/jcn.v4i4.373)]
+- [2026] **LEVERAGING INITIATIVES TO ENHANCE EMPLOYEE WELL-BEING TO MINIMIZE ATTRITION AND IMPROVE WORKPLACE PRODUCTIVITY** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.vi.3385)]
+- [2026] **Machine Learning-Based Employee Stress Prediction for Proactive Workplace Well-Being Management** *International Journal of Innovative Trends in Engineering Science and Technology* [[paper](https://doi.org/10.5281/zenodo.24591539)]
 - [2026] **The impact of facilities management on workplace well-being and employee productivity in the banking sector** *African Journal of Empirical Research* [[paper](https://doi.org/10.51867/ajernet.7.4.23)]
 - [2026] **Workplace Mobbing and Employee Well-being: Associations with Burnout, Job Satisfaction, and Organizational Climate** *Scientiae Radices* [[paper](https://doi.org/10.58332/scirad2026v5i4a01)]
 - [2026] **Workplace Stress and Work Life Balance as Predictors of Well-Being among Full-Time BPO Employees** *International Journal of Research on Multidisciplinary Studies* [[paper](https://doi.org/10.67903/ijroms0540)]
@@ -3389,6 +5332,8 @@
 - [2026] **A Critical Evaluation of Karma Yoga Scales Through a Systematic Literature Review** *Journal of Human Values* [[paper](https://doi.org/10.1177/09716858261489914)]
 - [2026] **Level of Awareness and Constraints of Service Crews and Managerial Support on Food Safety and Sanitation Enhancement** *International Journal of Sustainable and Integrated Studies* [[paper](https://doi.org/10.65339/ijsis.v1.i3.178)]
 - [2026] **Practice makes mindful: the relationship between MBSR homework exercises and work outcomes through mindfulness** *BMC Psychology* [[paper](https://doi.org/10.1186/s40359-026-05707-8)]
+- [2026] **Digital Workplace Stress and Employee Well-being: A Conceptual Framework** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24917203)]
+- [2026] **Impact of Dark Triad Personality Traits and Workplace Incivility on Employee’s Well-Being** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-032-35697-0_119)]
 - [2026] **Workplace Architecture and Employee Well-Being** *The Sankalpa: International Journal of Management Decisions* [[paper](https://thesankalpa.org/ijmd/article/view/513)]
 - [2026] **The Influence of Workplace Incivility, Abusive Supervision, and Workplace Gossip on Employee Well-Being of Gen Z Employees in Sragen Regency** *Escalate Economics and Business Journal* [[paper](https://doi.org/10.61536/escalate.v4i02.639)]
 - [2026] **Perceived Organizational Support For Menstrual Health: Advancing Employee Well-Being In The Workplace** *Journal of Asia Entrepreneurship and Sustainability* [[paper](https://doi.org/10.66635/0secrp67)]
@@ -3479,6 +5424,8 @@
 - [2026] **The Double Dividend of Socially Responsible Human Resource Management: Linking Workplace Spirituality to Green Creativity and Employee Wellbeing** *Corporate Social Responsibility and Environmental Management* [[paper](https://doi.org/10.1002/csr.70906)]
 - [2026] **Does emotional intelligence mediates workplace stress, mindfulness, person-job-fit, and mental health among bank employees** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.1896426)]
 - [2026] **Algorithmic Legibility and Gendered Epistemic Injustice in AI-Driven Workplace Wellness Systems** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-2600-1232-1.ch006)]
+- [2026] **Redefining Work: Integrating Employee Well-Being and Employee Experience in the Future Workplace** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-7680-6.ch002)]
+- [2026] **A Strategic HR Model for Advancing Compassion and Employee Well-Being in Modern Workplaces** *International Conference on Recent Innovation in Science Engineering and Technology (ICRISET)* [[paper](https://doi.org/10.1109/icriset69660.2026.11758966)]
 - [2026] **Workplace Spirituality and Employee Well-Being: The Mediating Roles of Mindfulness and Workforce Agility** *Journal of Economics Entrepreneurship Management Business and Accounting* [[paper](https://doi.org/10.61255/jeemba.v4i4.1203)]
 - [2026] **Impact of workplace incivility on employee well-being and commitment to organizational citizenship behavior** *Journal of Islamic accounting and business research* [[paper](https://doi.org/10.1108/jiabr-09-2025-0579)]
 - [2026] **Employee experiences of digital workplace well-being programmes: A qualitative meta-synthesis** *International Journal of Wellbeing* [[paper](https://doi.org/10.5502/ijw.v16i3.5549)]
@@ -3526,6 +5473,7 @@
 - [2026] **Workplace Bullying, Employee Stress, and Organizational Commitment: An Industrial Perspective** *IOSR Journal of Business and Management* [[paper](https://doi.org/10.9790/487x-2806017186)]
 - [2026] **Stress Management and Psychological Well-being: A Study of Employees in Service Industries** *International Journal for Multidimensional Research Perspectives* [[paper](https://doi.org/10.61877/ijmrp.v4i6.322)]
 - [2026] **Artificial intelligence, affective well-being and workplace happiness in Iberoamerican companies** *Management Research The Journal of the Iberoamerican Academy of Management* [[paper](https://doi.org/10.1108/mrjiam-11-2025-1854)]
+- [2026] **Sustainable Practices and Environmental Awareness in the Workplace: Impacts on Employee Well-Being** *Springer Proceedings in Business and Economics* [[paper](https://doi.org/10.1007/978-981-95-6415-6_9)]
 - [2026] **Leadership, Workplace Culture and Employee Well- Being at Workplace** *NOLEGEIN-Journal of Business Ethics Ethos & CSR* [[paper](https://mbajournals.in/index.php/JoBEC/article/download/1882/1711)]
 - [2026] **The Perceived Cultural Intelligence of Leadership and Its Impact on Employee Organizational Commitment and Workplace Well-Being** *Aquila Digital Community (University of Southern Mississippi)* [[paper](https://aquila.usm.edu/dissertations/2480)]
 - [2026] **Unravelling how flourishing shapes employee retention intention: The sequential mediating roles of workplace well-being and work engagement** *SA Journal of Human Resource Management* [[paper](https://doi.org/10.4102/sajhrm.v24i0.3325)]
@@ -3540,6 +5488,105 @@
 - [2026] **The Future of Artificial Intelligence and Employee Well-Being in Organizations** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-4227-6.ch016)]
 - [2026] **AN EMPIRICAL ANALYSIS OF WORKPLACE DESIGN DETERMINANTS ON EMPLOYEE HAPPINESS IN THE IT SECTOR** *ShodhKosh Journal of Visual and Performing Arts* [[paper](https://doi.org/10.29121/shodhkosh.v7.i11s.2026.7614)]
 - [2026] **Understanding the roles and experiences of workplace well-being champions: a qualitative study** *International Journal of Workplace Health Management* [[paper](https://doi.org/10.1108/ijwhm-09-2025-0240)]
+- [2026] **Workplace Stress and Employee Well-Being in High-Demand Professions** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24374453)]
+- [2026] **Editorial: Employee well-being and health in a boundaryless workplace** *Frontiers in Organizational Psychology* [[paper](https://doi.org/10.3389/forgp.2026.1845361)]
+- [2026] **Digital Stress in the Workplace: Implications for Employee Well-Being** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem62172)]
+- [2026] **Designing Sustainable workplaces: the strategic role of ergonomics and employee well-being** *Ergonomics* [[paper](https://doi.org/10.1080/00140139.2026.2655823)]
+- [2026] **EI and Workplace Stress Management: Practical Strategies for Employee Well-being** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19588996)]
+- [2026] **Breaking the burnout cycle: How workplace communication predicts employee well-being** *SA Journal of Industrial Psychology* [[paper](https://doi.org/10.4102/sajip.v52i0.2357)]
+- [2026] **Work–life conflict, coaching, and workplace harassment as determinants of employee well-being** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-026-51240-4)]
+- [2026] **Employee Well-Being and the Integration of Artificial Intelligence in the Workplace** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-75316-9_10-1)]
+- [2026] **ETHICAL LEADERSHIP IN FOSTERING EMPLOYEE ENGAGEMENT AND INNOVATION THROUGH WORKPLACE WELL-BEING** *International Journal of Economics, Business and Accounting Research (IJEBAR)* [[paper](https://doi.org/10.29040/ijebar.v10ispecialissue.18951)]
+- [2026] **THE INFLUENCE OF BUDDHIST LEADERSHIP DIMENSIONS ON EMPLOYEE WELL-BEING: THE MEDIATING ROLE OF WORKPLACE MINDFULNESS** *Journal of Buddhist Anthropology* [[paper](https://so04.tci-thaijo.org/index.php/jsba/article/view/286020)]
+- [2026] **Workplace Wellness: Boosting Productivity Through Employee Well-Being** *Nova Science Publishers eBooks* [[paper](https://doi.org/10.52305/ijsu8212)]
+- [2026] **FUTURE WORKPLACES AND EMPLOYEE WELL-BEING: STRENGTHENING ORGANIZATIONAL EFFECTIVENESS AND SUSTAINABILITY** *Scholar Journal of Commerce and Management* [[paper](https://doi.org/10.65219/sjcm.20260204069)]
+- [2026] **Balancing Work and Life in Hybrid Workplaces: Implications for Employee Well-Being** *Journal of Strategic Human Resource Management* [[paper](https://doi.org/10.21863/jshrm/2026.15.2.002)]
+- [2026] **The Importance of Health-Promoting Leadership for Employee Health and Well-Being in the Workplace** *DiVA (Linnaeus University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-146992)]
+- [2026] **Leadership and Organizational Behavior as Drivers of Employee Well-Being: Pathways toward Healthier Workplaces** *Journal Of Organizational Behavior Research* [[paper](https://doi.org/10.51847/s6zaxaeznk)]
+
+##### 2025
+
+- [2025] **WORKPLACE FLEXIBILITY AND ITS INFLUENCE ON EMPLOYEE WELL-BEING, COMMITMENT, AND TURNOVER INTENTIONS** *Pakistan Journal of Social Science Review* [[paper](https://pjssrjournal.com/index.php/journal/article/view/432)]
+- [2025] **Leading across boundaries: adaptive leadership and employee well-being in Thailand’s hybrid workplace** *Organization Management Journal* [[paper](https://doi.org/10.1108/omj-08-2025-2669)]
+- [2025] **Sustainable Workplaces and Employee Well-Being: A Systematic Review of ESG-Linked Physical Activity Programs** *Healthcare* [[paper](https://doi.org/10.3390/healthcare13233146)]
+- [2025] **Employee well-being in robot, artificial intelligence and service automation-integrated workplace: A scoping review** *SA Journal of Industrial Psychology* [[paper](https://doi.org/10.4102/sajip.v51i0.2323)]
+- [2025] **EMPLOYEE WELL-BEING AND RETENTION STRATEGIES: REDEFINING HR PRACTICES IN A POST-PANDEMIC WORKPLACE** *Lex localis - Journal of Local Self-Government* [[paper](https://lex-localis.org/index.php/lexlocalis/article/view/802380)]
+- [2025] **ESG Management and Employee Performance and Workplace Well-Being** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003563358-10)]
+- [2025] **Mental Health Audits in the Workplace: A Key to Supporting Employee Well-being** *International Journal of Advanced Research in Commerce Management & Social Science* [[paper](https://doi.org/10.62823/ijarcmss/8.3(i).8029)]
+- [2025] **A data-driven typology of individually perceived workplace environments and employee well-being** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-025-18332-z)]
+- [2025] **Workplace Gender Equality and Employee Well-Being: Examining the Role of Organizational Justice** *Perspectives in Management and Society* [[paper](https://journals.asmara.com.pk/index.php/pms/article/view/29)]
+- [2025] **The moderating role of workplace spirituality in the relationship between employees’ psychological well-being and job performance** *Journal of Management Development* [[paper](https://doi.org/10.1108/jmd-01-2025-0005)]
+- [2025] **Servant Leadership and Workplace Well-Being: Influences on Employee Engagement** *Husnayain Business Review* [[paper](https://doi.org/10.54099/hbr.v5i2.1412)]
+- [2025] **Green Flags at Work: Influence of a Healthy Workplace on Employee Retention and Well-Being** *Psychology and Education: A Multidisciplinary Journal* [[paper](https://doi.org/10.70838/pemj.450501)]
+- [2025] **Workplace Incivility and Employee Well‐Being in the Hospitality Industry in Pakistan: A Moderated Mediation Model** *Stress and Health* [[paper](https://doi.org/10.1002/smi.70069)]
+- [2025] **Workplace Discrimination Against Pregnant and Postpartum Employees: Links to Well-Being** *International Journal of Environmental Research and Public Health* [[paper](https://doi.org/10.3390/ijerph22081160)]
+- [2025] **Workplace Wellness: A Goal for Employee Satisfaction - Understanding Workplace Well-Being and Happiness** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-0360-4.ch019)]
+- [2025] **Workplace Spirituality and Employee Well-Being: A Systematic Literature Review** *Mind and Society* [[paper](https://doi.org/10.56011/mind-mri-142-20258)]
+- [2025] **Interpersonal Relationships in the Workplace and Their Influence on the Development of Employee Well-being** *Czech Technical University Digital Library (Czech Technical University in Prague)* [[paper](https://hdl.handle.net/10467/122574)]
+- [2025] **The Impact of Workplace Resilience on Employee Engagement: The Mediating Role of Psychological Well-being** *European Economic Letters (EEL)* [[paper](https://doi.org/10.52783/eel.v15i2.3310)]
+- [2025] **Psychological well-being of office employees and workplace space organization. A review of theoretical approaches** *Journal of Modern Foreign Psychology* [[paper](https://doi.org/10.17759/jmfp.2025140214)]
+- [2025] **Role of Artificial Intelligence in Enhancing Employee Well-Being at the Workplace** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-1270-5.ch002)]
+- [2025] **The impact of transformational leadership on the workplace well-being of employees with disabilities: series mediation and moderation process** *Frontiers in Public Health* [[paper](https://doi.org/10.3389/fpubh.2025.1506257)]
+- [2025] **The Psychological Benefits of Workplace Flexibility on Employee Well-Being** *Shanlax International Journal of Management* [[paper](https://doi.org/10.34293/management.v12i4.8792)]
+- [2025] **Fostering talent: the nexus of workplace well-being and enhanced employee performance** *Industrial and Commercial Training* [[paper](https://doi.org/10.1108/ict-10-2024-0109)]
+- [2025] **Cultivating a Culture of Workplace Happiness: Commitment to Employee Well-Being** *Saudi Journal of Business and Management Studies* [[paper](https://doi.org/10.36348/sjbms.2025.v10i04.003)]
+- [2025] **The Role of the Workplace Environment in Shaping Employees’ Well-Being** *Sustainability* [[paper](https://doi.org/10.3390/su17062613)]
+- [2025] **Workplace Bullying Framework for Organizational Health and Employee Well-Being** *Studies in Big Data* [[paper](https://doi.org/10.1007/978-3-031-75095-3_33)]
+- [2025] **Nurturing the roots of workplace flourishing: an in-depth exploration of employee well-being initiatives** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-09-2024-4810)]
+- [2025] **Leader–employee perfectionism (in)congruence and role clarity: a role theory approach to employee workplace well-being** *Personnel Review* [[paper](https://doi.org/10.1108/pr-04-2024-0349)]
+- [2025] **Digital Harassment in the Workplace : The Impact of Cyberbullying on Employee Well-Being and Engagement** *Asia Pacific Journal of Information Systems* [[paper](https://doi.org/10.14329/apjis.2025.35.1.73)]
+- [2025] **Examining the Relationship Between Workplace Fairness Perception and Employee Psychological Well-Being** *International Academic Journal of Organizational Behavior and Human Resource Management* [[paper](https://doi.org/10.71086/iajobhrm/v12i1/iajobhrm1223)]
+- [2025] **Onboarding: a key to employee retention and workplace well-being** *Review of Managerial Science* [[paper](https://doi.org/10.1007/s11846-025-00864-3)]
+- [2025] **A COMPREHENSIVE EMPIRICAL FRAMEWORK FOR EMPLOYEE WELL-BEING: INVESTIGATING SUBJECTIVE, WORKPLACE, AND PSYCHOLOGICAL DIMENSIONS** *EPRA International Journal of Environmental Economics Commerce and Educational Management* [[paper](https://doi.org/10.36713/epra20342)]
+- [2025] **Spirituality in the Workplace: The Impact of Christian Values on Management Style and Employees' Psychological Well-being** *EUROPEAN RESEARCH STUDIES JOURNAL* [[paper](https://doi.org/10.35808/ersj/3960)]
+- [2025] **Do coping strategies really matter at the workplace? Workplace stress and employee’s psychological well-being during the COVID-19 pandemic** *Current Psychology* [[paper](https://doi.org/10.1007/s12144-025-07457-z)]
+- [2025] **IMPACT OF WORKPLACE DESIGN ON EMPLOYEE WELL-BEING AND PRODUCTIVITY** *Frontiers in Management and Social Sciences* [[paper](https://doi.org/10.63725/fmss.v1i1.05)]
+- [2025] **Workplace comfort: a necessity for employee health and well-being** *UiTM Institutional Repositories (Universiti Teknologi MARA)* [[paper](https://ir.uitm.edu.my/id/eprint/131848/1/131848.pdf)]
+- [2025] **Promoting Workplace Diversity, Equity And Inclusion And Employee Well-Being** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5168056)]
+- [2025] **Workplace Well-being and Employees‘ Job-Hopping Intention in Indonesia** *International Conference on Psychology and Health Issues (ICoPHI)* [[paper](https://doi.org/10.4108/eai.2-11-2024.2354605)]
+- [2025] **Employers’ and employees’ perceptions regarding promotion of health and well-being in the workplace** *University of Salford Institutional Repository (University of Salford)* [[paper](https://salford-repository.worktribe.com/output/3520131)]
+- [2025] **The role of AI in monitoring workplace stress and improving employee well-being** *International journal of applied research* [[paper](https://doi.org/10.22271/allresearch.2025.v11.i11sa.13131)]
+- [2025] **The Spiritual Workplace: Enhancing Employee Well Being and Organizational Success** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5088800)]
+- [2025] **EMPLOYEE WELL-BEING AND MENTAL HEALTH IN THE WORKPLACE: PERSPECTIVES FROM ORGANIZATIONAL THEORY** *International Journal of Education, Business and Economics Research* [[paper](https://doi.org/10.59822/ijeber.2025.5218)]
+- [2025] **The impact of workplace stressors on employees' subjective well-being: moderating the role of mindfulness.** *Vilnius University Institutional Repository* [[paper](https://repository.vu.lt/vu:elabaetd229579655&preflang=en_us)]
+- [2025] **From fear to empowerment: the impact of employees AI awareness on workplace well-being – a new insight from the JD–R model** *Journal of Health Organization and Management* [[paper](https://doi.org/10.1108/jhom-06-2024-0229)]
+- [2025] **Do Assistive Technologies Moderate the Effect of Transformational Leadership on the Workplace Well-Being of Disabled Employees?** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3537828)]
+- [2025] **Navigating Workplace Challenges: Understanding the Role of Organizational Support and Well-Being in Employee Engagement** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5247795)]
+
+##### 2024
+
+- [2024] **The Power of Precision: How Algorithmic Monitoring and Performance Management Enhances Employee Workplace Well‐Being** *New Technology, Work and Employment* [[paper](https://doi.org/10.1111/ntwe.12328)]
+- [2024] **A Review of Workplace Well-Being and Employee Performance of Public Sector in Malaysia** *International Journal of Research and Innovation in Social Science* [[paper](https://doi.org/10.47772/ijriss.2024.814mg0023)]
+- [2024] **Fostering Sustainable Workplace Through Leaders’ Compassionate Behaviors: Understanding the Role of Employee Well-Being and Work Engagement** *Sustainability* [[paper](https://doi.org/10.3390/su162310697)]
+- [2024] **The Impact of Artificial Intelligence Opportunities and the Perceived Risk of Unemployment on Employee Workplace Well-Being** *American Journal of Management* [[paper](https://doi.org/10.33423/ajm.v24i4.7442)]
+- [2024] **Employee experience, well-being and turnover intentions in the workplace** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-06-2024-4567)]
+- [2024] **Workplace Incivility in Hotels: Unmasking the Complex Landscape of Employee Well-Being** *Tourism Review International* [[paper](https://doi.org/10.3727/194344224x17241867871023)]
+- [2024] **EMPLOYEE WELL-BEING AND PRODUCTIVITY: ANALYZING THE RELATIONSHIP BETWEEN EMPLOYEE MENTAL HEALTH INITIATIVES AND WORKPLACE PRODUCTIVITY** *Writers Crew International Research Journal* [[paper](https://www.wcirj.com/home/article/view/employee-well-being-and-productivity)]
+- [2024] **Inclusive leadership and employee workplace well-being: the role of vigor and supervisor developmental feedback** *BMC Psychology* [[paper](https://doi.org/10.1186/s40359-024-02029-5)]
+- [2024] **Workplace interpersonal capitalization and employee well-being** *Management Decision* [[paper](https://doi.org/10.1108/md-12-2023-2351)]
+- [2024] **Does Workplace Spirituality Enhance Employee Well‐Being? The Mediating Role of Workplace Happiness** *Global Business and Organizational Excellence* [[paper](https://doi.org/10.1002/joe.22277)]
+- [2024] **Empowering sustainable workplaces: A perspective on employee well‐being in the light of the job demand resource model** *Sustainable Development* [[paper](https://doi.org/10.1002/sd.3179)]
+- [2024] **Optimizing Workplace Happiness: Integrating Artificial Intelligence for Employee Well-Being** *Advances in wireless technologies and telecommunication book series* [[paper](https://doi.org/10.4018/979-8-3693-6552-6.ch011)]
+- [2024] **Artificial Intelligence and Employee Well-Being: Balancing Technological Progressions with Human-Centric Workplace Strategies, a Research Agenda** *East African Journal of Information Technology* [[paper](https://doi.org/10.37284/eajit.7.1.2281)]
+- [2024] **Well Presence, Well Performance: The Effect of Online Presence on Indonesian Remote Employees’ Performance through Workplace Well-Being** *Psychological Research on Urban Society* [[paper](https://doi.org/10.7454/proust.v7i2.1167)]
+- [2024] **The Effect of Workplace Well-being on Task Performance in Employees: The Mediating Role of Work Engagement** *Gadjah Mada Journal of Professional Psychology (GamaJPP)* [[paper](https://dx.doi.org/10.22146/gamajpp.90500)]
+- [2024] **The role of female managers in enhancing employee well-being: a path through workplace resources** *Gender in Management: An International Journal* [[paper](https://doi.org/10.1108/gm-09-2023-0307)]
+- [2024] **What We Do in the Shadows: Workplace Romance Nondisclosure and Employee Well-being** *Business and Professional Communication Quarterly* [[paper](https://doi.org/10.1177/23294906241264515)]
+- [2024] **Spirituality in the Workplace: Enhanced Job Satisfaction Through Employee Well-being and Work-life Balance** *Jurnal Manajemen Teori dan Terapan | Journal of Theory and Applied Management* [[paper](https://doi.org/10.20473/jmtt.v17i2.57090)]
+- [2024] **Navigating the future of work: Workplace strategies to Boost Employees’ Well-Being** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2024.14126symposium)]
+- [2024] **Well! Fun forms and friendship uplift frontline employees' positive affect for workplace well-being in the hospitality industry** *Journal of Hospitality and Tourism Insights* [[paper](https://doi.org/10.1108/jhti-11-2023-0807)]
+- [2024] **A STUDY ON IMPACT OF WORKPLACE CULTURE ON EMPLOYEE’S MENTAL HEALTH AND WELL-BEING** *Redshine Archive* [[paper](https://chapters.redshine.in/index.php/redshine/article/view/1517)]
+- [2024] **Does Employees’ Psychological Capital Predict Workplace Well-Being?** *JOURNAL OF PSYCHOSOCIAL RESEARCH* [[paper](https://dx.doi.org/10.32381/jpr.2024.19.01.19)]
+- [2024] **Imprinting and Workplace Well-Being Among Generation Z Hotel Employees** *Journal of Travel Research* [[paper](https://doi.org/10.1177/00472875241249396)]
+- [2024] **Toxic Workplaces and Employee Performance: The Mediating Role of Organizational Support and Well-being in Java Island** *Scientific Repository (Petra Christian University)* [[paper](https://aquaticcommons.org/21519/1/gcfi_65-68.pdf)]
+- [2024] **Gamification in hospitality: Enhancing workplace thriving and employee well-being** *Acta Psychologica* [[paper](https://doi.org/10.1016/j.actpsy.2024.104243)]
+- [2024] **Effect of workplace bullying and incivility on employee performance: Mediating role of psychological well being** *Journal of Infrastructure Policy and Development* [[paper](https://doi.org/10.24294/jipd.v8i5.3390)]
+- [2024] **Supervisor bottom-line mentality and employee workplace well-being: a multiple mediation model** *Baltic Journal of Management* [[paper](https://doi.org/10.1108/bjm-11-2023-0467)]
+- [2024] **Human-Robot Collaboration in the Workplace: Assessing the Impact on Employee Well-Being and Productivity** *IEEE International Conference on Intelligent Techniques in Control, Optimization and Signal Processing (INCOS)* [[paper](https://doi.org/10.1109/incos59338.2024.10527509)]
+- [2024] **Do workplace practices really matter? Role of ostracism and dehumanization at the workplace and psychological well-being of employees** *International journal of organizational analysis* [[paper](https://doi.org/10.1108/ijoa-05-2023-3764)]
+- [2024] **Human resource management technology, workplace performance, and employee well‐being in the British public sector** *Labour* [[paper](https://doi.org/10.1111/labr.12264)]
+- [2024] **Studi Kontribusi Workplace Spirituality terhadap Employee Well-Being pada Dosen Wanita** *Bandung Conference Series Psychology Science* [[paper](https://dx.doi.org/10.29313/bcsps.v4i1.11911)]
+- [2024] **Servant leadership, workplace well‐being and employee creativity: The roles of psychological availability and experienced creative time pressure** *Creativity and Innovation Management* [[paper](https://doi.org/10.1111/caim.12595)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3561,12 +5608,19 @@
 - [2026] **The Impact of Workplace Stress on Employee Productivity: A Study at FamilyMart Malaysia** *Journal of The Community Development in Asia* [[paper](https://doi.org/10.32535/jcda.v9i2.4643)]
 - [2026] **Guidelines for Cultivating a Sense of Belonging to Reduce Developer Burnout** [[paper](https://arxiv.org/abs/2605.06827)]
 - [2026] **Do No Harm: Exposing Hidden Vulnerabilities of LLMs via Persona-based Client Simulation Attack in Psychological Counseling** [[paper](https://arxiv.org/abs/2604.04842)]
+- [2026] **A Study of Inclusivity and Well-being at Workplace with Reference to Industrial Employees** *The Voice of Creative Research* [[paper](https://doi.org/10.53032/tvcr/2026.v8n2.23)]
 - [2026] **Safety First: Psychological Safety as the Key to AI Transformation** [[paper](https://arxiv.org/abs/2602.23279)]
+- [2026] **Work-Life Balance and Employee Well-Being: An Empirical Study of Workplace Factors, Employee Satisfaction and Organisational Performance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25564343)]
 
 ##### 2025
 
 - [2025] **The Social Blindspot in Human-AI Collaboration: How Undetected AI Personas Reshape Team Dynamics** [[paper](https://arxiv.org/abs/2512.18234)]
 - [2025] **Emergent Learner Agency in Implicit Human-AI Collaboration: How Supportive and Contrarian AI Personas Reshape Interaction** [[paper](https://arxiv.org/abs/2512.18239)]
+- [2025] **Workplace Well-being: Investigating workplace health and well-being initiatives and their impact on the retention and engagement of graduate employees in Ireland** *NORMA* [[paper](https://norma.ncirl.ie/9002/1/sophiefarrell.pdf)]
+
+##### 2024
+
+- [2024] **Employee well-being in the digital age: Assessing the impacts of a smartphone application in the workplace** *Economics & Human Biology* [[paper](https://doi.org/10.1016/j.ehb.2024.101445)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3575,6 +5629,7 @@
 ##### 2026
 
 - [2026] **Workplace physical activity, psychological well-being and organizational climate among physical education teachers in Settat, Morocco** *Sportis Scientific Journal of School Sport Physical Education and Psychomotricity* [[paper](https://doi.org/10.55040/0wxag041)]
+- [2026] **Workplace Stress and Employee Well-Being: A Review** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24194496)]
 - [2026] **Impact of Employee Engagement on Workplace Well-Being Among Middle-Level Managers in the Private Sector** *International Journal of Interdisciplinary Approaches in Psychology* [[paper](https://doi.org/10.61113/ijiap.v4i10.1664)]
 - [2026] **Workplace Incivility and Employee Well-being among Administrative Staff in the Polytechnic of Ibadan: The Buffering Role of Social Support** *Ilorin Journal of Business Education* [[paper](https://ijbe.ijem.org.ng/index.php/ijbe/article/view/143)]
 - [2026] **Factors Influencing Emotional Intelligence in the Workplace: A Literature Review** *International Journal of Academic Research in Accounting Finance and Management Sciences* [[paper](https://doi.org/10.6007/ijarafms/v16-i4/29176)]
@@ -3587,6 +5642,21 @@
 - [2026] **From Burnout to Resilience Psychological Mechanisms of Employee Well-Being in Modern Organizations** *TAMSAAL* [[paper](https://doi.org/10.59075/tamsaal.v4i8.178)]
 - [2026] **Hybrid workplace practices, employees' psychological well-being and workplace social support in a Malaysian insurance company** *Selangor Business Review* [[paper](https://sbr.journals.unisel.edu.my/index.php/sbr/article/view/268)]
 - [2026] **Workplace Experiences and Employee Well-Being in Latvia** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/pguas)]
+- [2026] **Workplace Violence and Employee Well-being among Healthcare Professionals in a Hospital Setting** *Applied Research in Quality of Life* [[paper](https://doi.org/10.1007/s11482-026-10556-z)]
+- [2026] **Artificial Intelligence and Employee Well-being: An Integrative Review of Resource Dynamics in the Workplace** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.6556707)]
+
+##### 2025
+
+- [2025] **Employee Engagement and Workplace Well-Being: A Comparative Study of Public and Private Sector Organizations** *Journal of Management and Social Sciences Review* [[paper](https://jmssr.org/index.php/journal/article/view/50)]
+- [2025] **Sustainable Investing: The Impact of Workplace Design and Inclusive Culture on Employee Productivity and Well-being** *BENTHAM SCIENCE PUBLISHERS eBooks* [[paper](https://doi.org/10.2174/9798898811358125010017)]
+- [2025] **Restructuring workplace culture for employee well-being in Industry 5.0** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781003684961-8)]
+- [2025] **The impact of toxic workplace on employee well-being and organizational outcomes in Lebanon** *International Research Journal of Science, Technology, Education, and Management* [[paper](https://doi.org/10.5281/zenodo.17452852)]
+- [2025] **Understanding Office Ergonomics and Employees' Well-being in the Workplace** *AHFE international* [[paper](https://doi.org/10.54941/ahfe1006988)]
+- [2025] **Impact of Workplace Inclusion on The Psychological Well-Being of Employees with Disabilities** [[paper](https://doi.org/10.65525/svup.9788198800459.2025.62-84)]
+
+##### 2024
+
+- [2024] **The Impact of Workplace Lighting on Employee Well-Being and Productivity: A Measurement Study** *System Safety: Human - Technical Facility - Environment* [[paper](https://doi.org/10.2478/czoto-2024-0030)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3594,6 +5664,7 @@
 
 ##### 2026
 
+- [2026] **Artificial Intelligence and Employees’ Psychological Well-being in the Workplace: A Systematic Review** *Journal of Educational, Health and Community Psychology* [[paper](https://doi.org/10.12928/jehcp.vi.33010)]
 - [2026] **EMPLOYEE WELL-BEING AND ORGANIZATIONAL PERFORMANCE: A SYSTEMATIC REVIEW OF WORKPLACE INTERVENTIONS AND OUTCOMES** *Acta Innovations* [[paper](https://doi.org/10.62441/actainnovations.vi.2090)]
 - [2026] **From wellness events to well-being governance: an exploratory qualitative study of workplace well-being communication in selected UAE organizations** *Frontiers in Communication* [[paper](https://doi.org/10.3389/fcomm.2026.1959618)]
 - [2026] **Emotional State and Workplace Wellness among Employees of a Local Government Unit in Ifugao, Philippines** *International Journal of Research on Multidisciplinary Studies* [[paper](https://doi.org/10.67903/ijroms0320)]
@@ -3601,6 +5672,12 @@
 - [2026] **Workplaces as Social Policy Actors: Work Design, Administrative Burden, and Employee Well-Being** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2026.21504symposium)]
 - [2026] **Employees’ Well-Being and Mental Health in the Workplace** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2026.v08i03.79176)]
 - [2026] **Digital well-being among Generation Z employees in Indonesia** *Priviet Social Sciences Journal* [[paper](https://doi.org/10.55942/pssj.v6i5.1486)]
+- [2026] **IoT-Enabled Smart Workplace Monitoring and Employee Well- Being In Chennai City** *Advances in engineering research/Advances in Engineering Research* [[paper](https://doi.org/10.2991/978-94-6239-654-8_30)]
+- [2026] **How Workplace Communication Styles Affect Employee Well-Being and Financial Outcomes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19570391)]
+
+##### 2025
+
+- [2025] **Workplace Spirituality and Its Impact on Employee Well-Being: A Systematic Literature Review of Global Evidence** *Journal of Religion and Health* [[paper](https://doi.org/10.1007/s10943-025-02350-2)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3626,6 +5703,10 @@
 - [2026] **Workplace Flexibility and Work Performance A Study on Materials Laboratory Employees** *International Journal of Sustainable and Integrated Studies* [[paper](https://doi.org/10.65339/ijsis.v1.i2.94)]
 - [2026] **Assessment of Psychological Well-being, Workplace Spirituality, and Job Satisfaction among Healthcare and Educational Professionals** *European Journal of Integrative Medicinal and Allied Paramedical Spectrum Studies* [[paper](https://doi.org/10.66572/ejimapss.2026.v6.i2.77532)]
 
+##### 2025
+
+- [2025] **The Influence of Workplace Stress and Psychological Safety on the Well-Being of Filipino Employees** *American Journal of Human Psychology* [[paper](https://doi.org/10.54536/ajhp.v3i1.4179)]
+
 [⬆ Back to top](#paper-list)
 
 #### Mechanism
@@ -3634,6 +5715,10 @@
 
 - [2026] **Psychological Perspectives in Sustainable Human Resource Management** *Apple Academic Press eBooks* [[paper](https://doi.org/10.1201/9781779643865-1)]
 - [2026] **Well-Being and Happiness in the Workplace in a Globalised Economy: Comparative Perspectives on Labour-Market Structures and Employee Rights** [[paper](https://doi.org/10.62768/adjuris/2026/6/11)]
+
+##### 2025
+
+- [2025] **Exploring the impacts of workplace conflict on employees' well-being and creativity process: a qualitative study** *iDEA - Drexel University Institutional Repository* [[paper](https://doi.org/10.17918/00011218)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3656,7 +5741,22 @@
 - [2026] **Artificial Intelligence Use in the Workplace and Employee Innovative Work Behavior** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2026.15974abstract)]
 - [2026] **Digital Transformation in Postal Logistics: A Design Science Approach to Enhancing Operational Performance through Geocoding and Voice-Assisted Sorting Systems** *Shirkah Journal of Economics and Business* [[paper](https://doi.org/10.22515/shirkah.v11i2.1210)]
 - [2026] **Trends on Leadership, Social Support, and Workplace Inclusion: A Systematic Science Mapping Study** *Jurnal Maksipreneur Manajemen Koperasi dan Entrepreneurship* [[paper](https://doi.org/10.30588/jmp.v15i2.2645)]
+- [2026] **LEADERSHIP STYLES IN HYBRID AND DIGITAL WORKPLACES** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftmb3p2c2)]
 - [2026] **The Role of Digital Transformation in Improving the Quality of Work Life in Light of Saudi Vision 2030: An Empirical Study of International Schools in the Eastern Province** *ASU International Conference in Emerging Technologies for Sustainability and Intelligent Systems (ICETSIS)* [[paper](https://doi.org/10.1109/icetsis68266.2026.11549291)]
+- [2026] **Analyzing Workplace Barriers in Online and Offline Work Environments in the Era of Digital Transformation: Focusing on Employees with Visual Impairments** *Global Venture Research Institute* [[paper](https://doi.org/10.54794/enesg.2026.6.1.258)]
+- [2026] **Customer Engagement Transformation: A Critical Factor for Successful Digital Transformation Strategies in the Transportation Industry** *SENTRI: Jurnal Riset Ilmiah* [[paper](https://doi.org/10.55681/sentri.v5i1.5455)]
+
+##### 2025
+
+- [2025] **The Digital Transformation of the Work Environment in Mexico: An Approach to Digital Rights** *International Journal of Social Science Humanity & Management Research* [[paper](https://doi.org/10.58806/ijsshmr.2025.v4i12n29)]
+- [2025] **Digital transformation and technostress in the translation workplace:A critical perspective on automation** *VBN Forskningsportal (Aalborg Universitet)* [[paper](https://vbn.aau.dk/da/publications/e4566bd4-2f1a-4520-82a3-24f6c0a4e6c3)]
+- [2025] **Digital Transformation Impact on Human Capital** *SNHU Academic Archive (Southern New Hampshire University)* [[paper](https://doi.org/10.82267/3591)]
+
+##### 2024
+
+- [2024] **Digital skills for employees in digital transformation** *Journal of Development and Integration* [[paper](https://dx.doi.org/10.61602/jdi.2024.78.05)]
+- [2024] **Digital transformation and the future of work: closing the digital skills gap** *Development in Learning Organizations An International Journal* [[paper](https://doi.org/10.1108/dlo-06-2024-0167)]
+- [2024] **Workplace Transformation: Exploring the Impact of Digital Nomad-Inspired Travel Experiences** *Springer Proceedings in Business and Economics* [[paper](https://doi.org/10.1007/978-3-031-58839-6_25)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3664,8 +5764,13 @@
 
 ##### 2026
 
+- [2026] **Measuring Workplace Automation Susceptibility during Digital Transformation: A Longitudinal Analysis of Hong Kong's Labour Market (2016–2025)** *The Asian Journal of Professional & Business Studies* [[paper](https://doi.org/10.61688/ajpbs.v7i2.584)]
+- [2026] **How Digital Leadership Builds Sustainable Workplace Happiness through Digital Communication (SDG 8 View)** *E3S Web of Conferences* [[paper](https://doi.org/10.1051/e3sconf/202676700026)]
 - [2026] **Digitalisation, Older Workers, Social Inequalities, and Health in Portugal** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003643043-17)]
 - [2026] **Implementation of Field Work Practice for Actuarial Science Students at BPJS Ketenagakerjaan in Support of Financial Data Processing** *International Journal of Research in Community Service* [[paper](https://doi.org/10.46336/ijrcs.v7i4.1463)]
+- [2026] **HYBRID AND DIGITAL WORKPLACE TRANSFORMATION: REIMAGINING ORGANISATIONAL WORK FOR A DISTRIBUTED FUTURE** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurepes2b1c1)]
+- [2026] **The Political Economy of Workplace Surveillance: Labour Process and the Transformation of Work in the Digital Age** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003240679)]
+- [2026] **Digital transformation in Malaysia** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003590903-8)]
 - [2026] **Digital Workload and Psychological Well-Being in the Digital Workplace: The Protective Role of Perceived Organizational Support** *Psikostudia Jurnal Psikologi* [[paper](https://doi.org/10.30872/5tpdkd80)]
 - [2026] **Digital Transformation and Employee Engagement in Healthcare Organizations: The Role of Digital Capability and Innovation** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/irev10i4-1724034)]
 - [2026] **How digital workplace conditions shape career adaptability: the mediating role of job satisfaction** *Journal of Organizational Effectiveness People and Performance* [[paper](https://doi.org/10.1108/joepp-03-2026-0353)]
@@ -3699,6 +5804,7 @@
 - [2026] **Understanding the drivers and barriers of human–AI knowledge orchestration: insights from social exchange theory** *Business Process Management Journal* [[paper](https://doi.org/10.1108/bpmj-01-2026-0025)]
 - [2026] **Leadership Development through Experience (70-20-10 Model): A Critical Examination and Reconceptualization** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23789822)]
 - [2026] **Inclusive Leadership and Knowledge Sharing in Vietnamese SMEs: The Mediating Role of Organizational Trust and Moderating Role of Organizational Culture** *Advances in social sciences and management.* [[paper](https://doi.org/10.63002/assm.405.1790)]
+- [2026] **"Digital Transformation and Employee Experience: The Role of AI-Powered Chatbots and Virtual Assistants an the Modern Workplace"** *Minnesota Journal of Business Law and Entrepreneurship* [[paper](https://kommerstad.org/journal/article/view/1119)]
 - [2026] **Human Resource Transformation in the Digital Era** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-1806-4.ch003)]
 - [2026] **Digital Technology and the Changing Nature of the Workplace on Performance Effectiveness of the Banking Sector in Bayelsa State of Nigeria** *JOURNAL OF BUSINESS AND AFRICAN ECONOMY* [[paper](https://doi.org/10.56201/jbae.vol.11.no7.2025.pg1.9)]
 - [2026] **REFRAMING GENERATION Y RETENTION IN THE DIGITAL WORKPLACE: THE BUFFERING ROLE OF IMMERSIVE TECHNOLOGY** *International Journal of Advanced Research* [[paper](https://doi.org/10.21474/ijar01/24171)]
@@ -3713,6 +5819,8 @@
 - [2026] **The Role of Bakery and Pastry Programmes in Developing Future Competencies among Vocational College Students in Malaysia: Issues and the Need for Transformation** *International Journal of Academic Research in Progressive Education and Development* [[paper](https://doi.org/10.6007/ijarped/v15-i3/29047)]
 - [2026] **Strategic Human Resource Management and Employee Resilience: A Theoretical Framework for Sustainable Organizational Performance in the Digital Era** [[paper](https://doi.org/10.1922/26rq5t21)]
 - [2026] **Emotional intelligence and employee sustainable performance: the moderating role of digital organizational culture among women leaders** *Management Research Review* [[paper](https://doi.org/10.1108/mrr-03-2026-0278)]
+- [2026] **When Algorithms Think For Us: AI Concerns, Toxic Control, And The Transformation Of Information Production In Digital Workplaces** *Istanbul Kent University - AVESIS* [[paper](https://avesis.kent.edu.tr/publication/details/fd427cd1-1eee-4397-a666-3a869cf18539/oai)]
+- [2026] **Bienestar laboral y brecha de talento ante la transformación digital: un enfoque en educación superior** *Desarrollo Sustentable, Negocios, Emprendimiento y Educación* [[paper](https://doi.org/10.51896/pjh0r460)]
 - [2026] **THE HUMAN SIDE OF DIGITAL TRANSFORMATION: AN EXPLORATORY STUDY OF BURNOUT AND PRODUCTIVITY IN THE DIGITAL WORKPLACE** *Journal of the Association for Information Systems* [[paper](https://aisel.aisnet.org/amcis2026/social_comput/social_comput/9)]
 - [2026] **Human-Centric Digital Transformation via Organisational Determinants: Structural Predictors of Artificial Intelligence Adoption in the Digital Workplace** *Lecture notes on data engineering and communications technologies* [[paper](https://doi.org/10.1007/978-3-032-24048-4_4)]
 - [2026] **Dynamic Risk Assessment and Hazard Prediction in Complex Workplaces Using a Digital Twin Architecture** *International Journal of Advanced Research in Science Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-38125)]
@@ -3770,6 +5878,74 @@
 - [2026] **Investigating the Role of Digital Transformation and Innovative Work Behavior in Enhancing Employee Productivity in Bandung's Creative Fashion Industry** *JURNAL COMPUTECH & BISNIS* [[paper](https://doi.org/10.56447/jcb.v19i2.1)]
 - [2026] **The Dialectic of Digital Communication Transformation in Occupational Safety and Health (OSH): Between the Rationality of Technological Efficiency and Workers’ Psychosocial Well-Being** *Indonesian Journal of Advanced Research* [[paper](https://doi.org/10.55927/ijar.v5i5.16506)]
 - [2026] **Business ethics, technology use, and workplace happiness: Gender-based differences** *Human Resources Management and Services* [[paper](https://doi.org/10.18282/hrms5875)]
+- [2026] **Humanistic human resource management for digital transformation: Addressing the challenges of AI advancement in the workplace** *Human Resource Management Review* [[paper](https://doi.org/10.1016/j.hrmr.2026.101151)]
+- [2026] **THE IMPORTANCE OF DIGITAL TRANSFORMATION IN WORKPLACE MANAGEMENT AT AUTOMOBILE MANUFACTURING PLANTS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19411880)]
+- [2026] **Examining Workplace Digital Transformation and Teaching Outcomes: An Empirical Study from Teachers’ Perspectives** *International Journal of Innovative Research in Technology* [[paper](https://doi.org/10.64643/ijirtv12i11-199636-459)]
+- [2026] **The work of older people in a context of digital transformation and reasonable adjustments to the workplace based on age** *Institutional Repository of the University of Granada (University of Granada)* [[paper](https://accesoabierto.laborum.es/index.php/oa/catalog/book/979-13-88025-65-5)]
+- [2026] **The development of digital workplaces within community-based emergency services** *Journal of Information Technology Case and Application Research* [[paper](https://doi.org/10.1080/15228053.2026.2655485)]
+- [2026] **Reinventing the Workplace: The Strategic Impact of Digital Human Resource Management** *International Journal of Science and Research (IJSR)* [[paper](https://doi.org/10.21275/sr26415122551)]
+- [2026] **The Impact of Digital Leadership on Employee Resilience: The Mediating Roles of Work Gamification and Workplace Mindfulness and the Moderating Role of AI Anxiety** *Behavioral Sciences* [[paper](https://doi.org/10.3390/bs16050644)]
+- [2026] **Workplace Transformation in the Digital Era: Proposing a Conceptual Model** *Book Publisher International (a part of SCIENCEDOMAIN International)* [[paper](https://doi.org/10.9734/bpi/nhstc/v9/7131)]
+- [2026] **Digital Transformation of HSE Management: Leveraging IoT Sensors, Predictive Analytics, and Real-Time Monitoring for Workplace Safety** *Journal of Science Technology and Social Transformation* [[paper](https://doi.org/10.64235/fxg1ert4)]
+- [2026] **New Horizons of Science, Technology and Culture Vol. 9** *Book Publisher International (a part of SCIENCEDOMAIN International)* [[paper](https://doi.org/10.9734/bpi/nhstc/v9)]
+- [2026] **Digital leadership capabilities and dynamic workplaces enhance IT firm performance through digital innovation using a PLS SEM and ANN approach** *Discover Sustainability* [[paper](https://doi.org/10.1007/s43621-026-02951-1)]
+- [2026] **The Importance of Physical Space in Organizational Culture and the Effect of Digital Transformation on the Concept of the Workplace** *Süleyman Demirel Üniversitesi - AVESIS* [[paper](https://avesis.sdu.edu.tr/publication/details/8e81d92b-03a7-445a-ab78-85de7b1bcdc0/oai)]
+- [2026] **Negative consequences of ICT job demands in the workplace: digital transformation stress in general and aging samples** *Behaviour and Information Technology* [[paper](https://doi.org/10.1080/0144929x.2026.2615031)]
+- [2026] **DIGITAL SPEECH ETIQUETTE IN MESSAGING APPS: THE TRANSFORMATION OF COMMUNICATION AND THE PROTECTION OF PERSONAL BOUNDARIES IN THE WORKPLACE** [[paper](https://doi.org/10.65164/vg84xh25)]
+- [2026] **How Does Employees' Perception of Digital Transformation Affect Job Performance: The Role of Workplace Informal Learning and Job Crafting** *Journal of Chinese Human Resource Management* [[paper](https://doi.org/10.47297/wspchrmwsp2040-800509.20261703)]
+- [2026] **Privacy in the Digital Workplace: Reforming Data Protection Law for Monitoring and HRIS** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-5390-5.ch003)]
+
+##### 2025
+
+- [2025] **Leading responsibly in the digital age: A framework for health care digital workplace transformation** *Health Care Management Review* [[paper](https://doi.org/10.1097/hmr.0000000000000471)]
+- [2025] **The Moderating Role of Digital Transformation on the Influence of Workplace Spirituality and Sustainable Leadership on School Organizational Performance** *International Journal of Applied Business and International Management* [[paper](https://doi.org/10.32535/ijabim.v10i3.4237)]
+- [2025] **Human connection in a digital workplace** *Corporate Communication Review* [[paper](https://doi.org/10.63904/ccr.v1i02.21)]
+- [2025] **Digital Technology and the Changing Nature of the Workplace on the Performance Effectiveness of the Banking Sector in Bayelsa State of Nigeria** *International Journal of Economics and Business Management Research* [[paper](https://doi.org/10.64137/31079423/ijebmr-v1i2p105)]
+- [2025] **Women Have It Worse: An ICT Workplace Digital Transformation Stress Gender Gap** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-032-05802-7_25)]
+- [2025] **Transformational Leadership and Employee Voice in the Digital Workplace: Examining the Mediating Role of Psychological Empowerment and the Moderating Effect of Leader–Leader Exchange** *The Critical Review of Social Sciences Studies* [[paper](https://doi.org/10.59075/xv34k289)]
+- [2025] **Navigating the dark side of digital transformation: addressing discrimination and toxicity in tech-driven organizations** *Journal of Organizational Change Management* [[paper](https://doi.org/10.1108/jocm-09-2024-0553)]
+- [2025] **Sustained Learning as a Dynamic Capability for Digital Transformation: A Multilevel Quantitative Study on Workforce Readiness and Digital Services in Healthcare** *Sustainability* [[paper](https://doi.org/10.3390/su17209184)]
+- [2025] **Digital transformation and disability employment: a socio-technical analysis of workplace inclusion** *Research Portal (Queen's University Belfast)* [[paper](https://pure.qub.ac.uk/en/publications/1505ada3-344f-4724-8723-e82d27520c18)]
+- [2025] **Greening the workplace: Exploring digital transformation and self-efficacy in Vietnamese logistics industry** *Multidisciplinary Reviews* [[paper](https://doi.org/10.31893/multirev.2026106)]
+- [2025] **NAVIGATING ECONOMIC AND TECHNOLOGICAL TRANSFORMATIONS IN WORKPLACE: IMPACT OF DIGITAL DISRUPTION ON ORGANIZATIONAL CULTURE AND ADAPTATION TO TECH-DRIVEN FUTURE** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21850345)]
+- [2025] **Digitalization in healthcare begins with automation of the doctor’s workplace.** *Manager Zdravookhranenia* [[paper](https://doi.org/10.21045/1811-0185-2025-9-86-95)]
+- [2025] **Digital Workplace: Ergonomic Principles of Organisation and Development Strategy** *Lecture Notes in Networks and Systems* [[paper](https://doi.org/10.1007/978-3-031-94852-7_1)]
+- [2025] **Side Effects of Digital Transformation on the Working Environment: Emerging Challenges and Implications** *Proceedings of the ... International Conference on Business Excellence* [[paper](https://doi.org/10.2478/picbe-2025-0384)]
+- [2025] **Leading Inclusive Workplaces Through Digital Transformation and Organizational Change** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3373-5127-8)]
+- [2025] **Leveraging socio-technical systems to tackle grand challenges: Reflections on human-robot teams, hybrid workplaces, med-tech, and digital transformation** *Ergonomics* [[paper](https://doi.org/10.1080/00140139.2025.2519873)]
+- [2025] **The Digital Transformation of Auditing: Navigating the Challenges and Opportunities** *Journal of Economics and Business* [[paper](https://doi.org/10.31014/aior.1992.08.02.662)]
+- [2025] **The Effect of Transformational Leadership and Digital Transformation on Innovative Work Behavior and Their Impact on Employee Performance: Literature Review** *KnE Social Sciences* [[paper](https://doi.org/10.18502/kss.v10i13.18942)]
+- [2025] **Leadership and Digital Transformation in the Luxury Brand Industry** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-82467-8_14)]
+- [2025] **Employees’ Intention to Adopt the Digital Workplace: The Role of Companies in Promoting the Digital Transformation** *Springer eBooks* [[paper](https://doi.org/10.1007/978-3-031-76902-3_4)]
+- [2025] **Evaluating the Mediating Role of HR Practices in Workplace Digitalization Using SmartPLS** *Aptisi Transactions on Management (ATM)* [[paper](https://doi.org/10.33050/atm.v9i2.2411)]
+- [2025] **Employee Digital Transformation Experience Towards Automation Versus Augmentation: Implications for Job Attitudes** *Human Resource Management* [[paper](https://doi.org/10.1002/hrm.22313)]
+- [2025] **Legal Protection of Workers from Unfair Practices in the Workplace considering Digital Transformation: A Study Based on the Provision of the Saudi Labor Law** *Majallah al-dawlīyah lil-buḥūth wa-al-dirāsāt al-qānūnīyah* [[paper](https://doi.org/10.59992/ijlrs.2025.v4n3p8)]
+- [2025] **Men in the Workplace During the Digital Age: Leveraging Organizational Socialization for Greater Workplace Success** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-3693-7398-9.ch003)]
+- [2025] **Digital Transformation of HR Functional Area** *Apple Academic Press eBooks* [[paper](https://doi.org/10.1201/9781003503354-10)]
+- [2025] **The impact of a decade of digital transformation on employment, wages, and inequality in the EU: a “conveyor belt” hypothesis** *Socio-Economic Review* [[paper](https://doi.org/10.1093/ser/mwaf011)]
+- [2025] **Mental wellbeing in digital workplaces: The role of digital resources, technostress, and burnout** *Technology in Society* [[paper](https://doi.org/10.1016/j.techsoc.2025.102844)]
+- [2025] **Safe and productive digital workplace: Eco-ergonomic principles of organisation** *Innovation and Sustainability* [[paper](https://doi.org/10.63341/vis/1.2025.83)]
+- [2025] **WAIT: Workplace and higher education learning for professional AI-gency and digital transformation** *DiVA - Jönköping University* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:hj:diva-67346)]
+- [2025] **Ο Ψηφιακός Μετασχηματισμός στο εργασιακό περιβάλλον και στην εξυπηρέτηση του πολίτη. Η περίπτωση του Δήμου Τρικκαίων** *University of Peloponnese* [[paper](https://doi.org/10.26263/amitos-2934)]
+- [2025] **The Impact of Digital Climate on Employee Wellbeing in the Digital Transformation Era** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3566211)]
+- [2025] **Competencies for the Digital Transformation** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5072957)]
+
+##### 2024
+
+- [2024] **Transformação digital e bem-estar laboral: o impacto psicossocial da adoção de algoritmos no trabalho** *Noemica Journal* [[paper](https://doi.org/10.84008/9wh1fm68)]
+- [2024] **The Impact of Digital Transformation on Employee Protection** *IEEE Transactions on Engineering Management* [[paper](https://doi.org/10.1109/tem.2024.3510401)]
+- [2024] **Transformation of labor relations in conditions of digitalization** *Analytical and Comparative Jurisprudence* [[paper](https://doi.org/10.24144/2788-6018.2024.06.61)]
+- [2024] **Digital Transformation in Marketing: From Marketing 3.0 to Marketing 5.0** *Global International Journal of Innovative Research* [[paper](https://doi.org/10.59613/global.v2i10.348)]
+- [2024] **Readiness of government employees on workplace digital transformation and its correlation to employees’ productivity using Herzberg two-factor theory** *International Journal of Applied Economics, Finance and Accounting* [[paper](https://doi.org/10.33094/ijaefa.v20i2.1948)]
+- [2024] **Unleashing the potential of digitalization: the nexus of psychological needs, enjoyment, volition, engagement and training and development for local government workplace transformation** *Current Psychology* [[paper](https://doi.org/10.1007/s12144-024-06374-x)]
+- [2024] **The impact of digital workplace spirituality on innovative work behavior among millennial workers: The moderating role of digital skills** *SERAMBI: Jurnal Ekonomi Manajemen dan Bisnis Islam* [[paper](https://doi.org/10.36407/serambi.v6i2.1410)]
+- [2024] **From Constraint to Relief: Managing Paradoxical Tensions in Digital Workplaces** *Academy of Management Proceedings* [[paper](https://doi.org/10.5465/amproc.2024.183bp)]
+- [2024] **Utilizing Digital Transformation Technology at Construction Sites to Mitigate Workplace Incidents and Enhance Safety Practices within the Construction Sector** *International Journal of Advanced Research in Science, Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-18725)]
+- [2024] **The Future of Remote Work: Technologies Shaping the Digital workplace** *International Journal of Innovative Science and Research Technology (IJISRT)* [[paper](https://doi.org/10.38124/ijisrt/ijisrt24mar2036)]
+- [2024] **DIGITAL TRANSFORMATION POTENTIAL: THE ROLE OF ARTIFICIAL INTELLIGENCE IN BUSINESS** *International Journal of Professional Business Review* [[paper](https://doi.org/10.26668/businessreview/2024.v9i3.4499)]
+- [2024] **Digital Transformation: Challenges and Limits for the New Normal** *Contributions to Economics* [[paper](https://doi.org/10.1007/978-3-031-47780-5_3)]
+- [2024] **Digital transformation–digitalization in the COVID-19 era** *Logos Verlag Berlin eBooks* [[paper](https://doi.org/10.30819/5665.03)]
+- [2024] **Empowering organisational commitment through digital transformation capabilities: The role of digital leadership and a continuous learning environment** *Information Systems Journal* [[paper](https://doi.org/10.1111/isj.12501)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3790,6 +5966,7 @@
 - [2026] **Explainable Machine Learning for Phishing Detection on Heterogeneous Datasets with MCP-Enabled Deployment** [[paper](https://arxiv.org/abs/2605.17891)]
 - [2026] **User-Centered Design for Digital Patient-Navigation Tools in Oncology: Scoping Review** [[paper](https://arxiv.org/abs/2608.24887)]
 - [2026] **The Hourglass Revolution: A Theoretical Framework of AI's Impact on Organizational Structures in Developed and Emerging Markets** [[paper](https://arxiv.org/abs/2604.09623)]
+- [2026] **PREDICTING DIGITAL PERFORMANCE EFFICIENCY THROUGH QUALITY OF DIGITAL TRAINING AND SUSTAINABLE WORKPLACE PRACTICES** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18874245)]
 - [2026] **Clarifying Core Dimensions in Digital Maturity Models: An Integrative Approach** [[paper](https://arxiv.org/abs/2602.07569)]
 - [2026] **Toward Open Science in the AEC Community: An Ecosystem for Sustainable Digital Knowledge Sharing and Reuse** [[paper](https://arxiv.org/abs/2601.00788)]
 - [2026] **Deep Dive into the Abuse of DL APIs To Create Malicious AI Models and How to Detect Them** [[paper](https://arxiv.org/abs/2601.04553)]
@@ -3806,7 +5983,9 @@
 
 ##### 2024
 
+- [2024] **The Workplace of the Future:Tracing the transformations in the workplace and in working life** *RUCforsk (Roskilde University)* [[paper](https://forskning.ruc.dk/da/publications/a0a2c631-fbf9-4cc2-a84a-36443ec58b4f)]
 - [2024] **The digital transformation in the psychology of workplace spirituality** *Digital Transformation and Society* [[paper](https://doi.org/10.1108/dts-01-2023-0008)]
+- [2024] **Technology-Induced Stress and Employee Resistance in the Context of Digital Transformation and Identification of Countermeasures** *International Journal of Innovation and Technology Management* [[paper](https://doi.org/10.1142/s0219877024500299)]
 
 ##### 2022
 
@@ -3836,6 +6015,38 @@
 - [2026] **Demographic differences in stereotypical beliefs toward digital technology professionals** *Business and management* [[paper](https://doi.org/10.3846/bm.2026.2378)]
 - [2026] **Obvia's Briefing Outlook - AI in the Workplace: Insights from a Survey of Unionized Workers** [[paper](https://doi.org/10.61737/nqmi8586)]
 
+##### 2025
+
+- [2025] **Workplace Digitalization and HR Innovation in the Era of Industry 5.0** *Aptisi Transactions on Management (ATM)* [[paper](https://doi.org/10.33050/atm.v9i3.2544)]
+
+##### 2024
+
+- [2024] **Reviewing the Impact of Digital Transformation on Human Resource Management (HRM)** *International Journal of HR & Organizational Management Insights & Transformations* [[paper](https://management.eurekajournals.com/index.php/ijhomit/article/view/853)]
+
+[⬆ Back to top](#paper-list)
+
+#### Systems
+
+##### 2026
+
+- [2026] **HUMAN RESOURCE STRATEGIES FOR THE FUTURE WORKPLACE** *EPRA International Journal of Economics Business and Management Studies* [[paper](https://doi.org/10.36713/epra26961)]
+
+##### 2025
+
+- [2025] **HRM Strategies for Bridging the Digital Divide: Enhancing Digital Skills, Employee Performance, and Inclusion in Evolving Workplaces** *Administrative Sciences* [[paper](https://doi.org/10.3390/admsci15070267)]
+
+##### 2024
+
+- [2024] **Digital Transformation and its Impact on Safety Culture During Organizational Change** *International Journal Of Engineering And Computer Science* [[paper](https://doi.org/10.18535/ijecs/v13i05.4817)]
+
+[⬆ Back to top](#paper-list)
+
+#### Development
+
+##### 2025
+
+- [2025] **Reducing the Workload with Software? Differences in the Digital Maturity of Nurses’ Workplaces in German Hospitals** *Springer Series in Design and Innovation* [[paper](https://doi.org/10.1007/978-981-96-9334-4_46)]
+
 [⬆ Back to top](#paper-list)
 
 #### Evaluation
@@ -3845,6 +6056,10 @@
 - [2026] **A Strengthening Digital Office Administration Competencies through International Community Engagement: An Indonesia–Malaysia Collaborative Program** *Jurnal Pemberdayaan Masyarakat Madani (JPMM)* [[paper](https://doi.org/10.21009/jpmm.010.1.11)]
 - [2026] **From Threat Rigidity to Sabotage: Emotional Reactions During Digital Workplace Change** *Journal of the Association for Information Systems* [[paper](https://aisel.aisnet.org/amcis2026/sigcnow/sigcnow/5)]
 
+##### 2024
+
+- [2024] **Implicaciones de la transformación digital en el ámbito laboral y su impacto en las situaciones de acoso laboral o mobbing** *Vox juris* [[paper](https://dx.doi.org/10.24265/voxjuris.2025.v43n1.06)]
+
 [⬆ Back to top](#paper-list)
 
 #### Mechanism
@@ -3853,6 +6068,11 @@
 
 - [2026] **Disentangling the Links Between Age, Digital Literacy, and Work: An Introduction to This Book** *Emerald Group Publishing Limited eBooks* [[paper](https://doi.org/10.1108/978-1-83742-007-020261001)]
 - [2026] **Process Management in the Adoption of Digital Solutions: Lessons from Healthcare for Industry 4.0** *Lecture notes on data engineering and communications technologies* [[paper](https://doi.org/10.1007/978-3-032-24048-4_16)]
+- [2026] **Workplace affordances of competence development in SMEs undergoing digital transformation** *Hogskolan Ihalmstad (Halmstad University)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:hh:diva-59787)]
+
+##### 2024
+
+- [2024] **Crafting Effective HR Strategies for the Modern Workplace: Navigating the Digital Frontier** *Advances in human resources management and organizational development book series* [[paper](https://dx.doi.org/10.4018/979-8-3693-1343-5.ch002)]
 
 [⬆ Back to top](#paper-list)
 
@@ -3862,6 +6082,8 @@
 
 ##### 2026
 
+- [2026] **Cooperation Bench: Tools Are Easy, People Are Hard** *arXiv* [[paper](https://arxiv.org/abs/2612.15271)]
+- [2026] **Collaboration Signatures: Tracking Long-Horizon Dynamics of Cross-Meeting Collaboration Networks** *arXiv* [[paper](https://arxiv.org/abs/2611.10341)]
 - [2026] **The Economic Implications of Artificial Intelligence for Employment and Labour Productivity: A Descriptive Evidence Synthesis (2020–2025)** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v5i5.339)]
 - [2026] **The Impact of Employees’ Spontaneous AI Application Capability on Customer Service Efficiency: Evidence from Software Service Enterprises in Guangdong, China** *Journal of Business and Economic Research* [[paper](https://doi.org/10.63887/jber.2026.2.6.8)]
 - [2026] **One Prompt Does Not Fit All: Self-Meta-Evolve for Personalized Information Extraction** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.21626)]
@@ -3870,6 +6092,34 @@
 - [2026] **Job Crafting Under the Intervention of Large Language Models: Skill Premium, Task Evolution, and Professional Identity Conflicts** *Asia Pacific Economic and Management Review* [[paper](https://doi.org/10.62177/apemr.v3i3.1417)]
 - [2026] **AN INTELLIGENT FOLDER-BASED DOCUMENT CONVERSATIONAL SYSTEM USING LARGE LANGUAGE MODELS AND RETRIEVAL-AUGMENTED GENERATION** *EPRA International Journal of Multidisciplinary Research (IJMR)* [[paper](https://doi.org/10.36713/epra27876)]
 - [2026] **Intelligent Technologies and the Reconfiguration of Work: An Editorial** *UEA Digital Repository (University of East Anglia)* [[paper](https://ueaeprints.uea.ac.uk/id/eprint/103099/1/EDITORIAL_article.docx)]
+- [2026] **Mapping AI Use in the Employee-centric Hybrid Workplace** *Touchpoint* [[paper](https://doi.org/10.30819/touchpoint.17-1.19)]
+- [2026] **Effectiveness and Lessons Learned From an Occupational E-Mental Health Intervention for Enhancing Workplace Mental Health: The EMPOWER Cluster Randomized Controlled Trial** *Interactive Journal of Medical Research* [[paper](https://doi.org/10.2196/66041)]
+- [2026] **Navigating Customer Satisfaction: Unravelling The Dynamics Of Chatbot Performance, Trust in Technology** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19922339)]
+- [2026] **From Knowing to Doing: Redesigning Business Education for AI** [[paper](https://doi.org/10.66781/heic.2026.06)]
+- [2026] **WorkForceAgent-R1: Incentivizing Reasoning Capability in LLM-based Web Agents via Reinforcement Learning** *Findings of the Association for Computational Linguistics: EACL* [[paper](https://arxiv.org/abs/2505.22942)]
+- [2026] **Inclusive Hiring Signals in the Labor Market: Evidence from Online Job Vacancy Analysis in Kazakhstan** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7211930)]
+
+##### 2025
+
+- [2025] **Bridging AI and Enterprise: A Model Context Protocol Implementation for Unified Workplace Productivity** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17976789)]
+- [2025] **Large-Language-Model-Supported BOPPPS Teaching for Maritime ESP: A Quasi-Experimental Study in a Chinese Vocational College** *International Conference on Information Education and Artificial Intelligence (ICIEAI)* [[paper](https://dl.acm.org/doi/10.1145/3799457.3799635)]
+- [2025] **Evaluation of User Experience with RAG-based Chatbots for Searching Documentation: Industrial Case Study** *Proceedings of the International Conference on Information Systems Development* [[paper](https://doi.org/10.62036/isd.2025.49)]
+- [2025] **Adopting Copilot for Businesses** *Repositório Comum (Repositório Científico de Acesso Aberto de Portugal)* [[paper](https://hdl.handle.net/10400.26/60952)]
+- [2025] **Security Risks and Privacy Challenges of Large Language Models in Enterprise Environments** *International Conference on Artificial Intelligence, Metaverse and Cybersecurity (ICAMAC)* [[paper](https://doi.org/10.1109/icamac67779.2025.11398712)]
+- [2025] **Evaluating Node-tree Interfaces for AI Explainability** *arXiv* [[paper](https://arxiv.org/abs/2510.06457)]
+- [2025] **Promptshield: Policy-Aware DLP Framework for Generative Al Prompts** *International Conference on Computer Science and Engineering (UBMK)* [[paper](https://doi.org/10.1109/ubmk67458.2025.11206862)]
+- [2025] **DSPY: A Next-Generation AI Chatbot for Enterprise Automation Using NLP, RAG, and Advanced Security** *International Conference on Computer, Electronics & Electrical Engineering & their Applications (IC2E3)* [[paper](https://doi.org/10.1109/ic2e365635.2025.11166719)]
+- [2025] **Theatre in the Chocolate Factory: Performance at Cadbury’s Bournville, 1900–1935** *Labor Studies in Working-Class History of the Americas* [[paper](https://doi.org/10.1215/15476715-11609797)]
+- [2025] **CPPM Copilot: Proposing an AI-Based Assistant for Manual Assembly Tasks in a Flexible Production** *Lecture Notes in Mechanical Engineering* [[paper](https://doi.org/10.1007/978-3-031-86489-6_9)]
+- [2025] **Introduction: The Design Space of Human-Centered AI Solutions** *Progress in IS* [[paper](https://doi.org/10.1007/978-3-031-83512-4_1)]
+- [2025] **The "Sentient Service Desk": An AI-Native Framework for Proactive Digital Experience Curation in Managed End-User Services** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5567018)]
+- [2025] **Transforming Women's Health Outcomes through Engineering** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5106554)]
+
+##### 2024
+
+- [2024] **A Framework for Exploring the Consequences of AI-Mediated Enterprise Knowledge Access and Identifying Risks to Workers** *ACM Conference on Fairness, Accountability, and Transparency (FAccT)* [[paper](https://arxiv.org/abs/2312.10076)]
+- [2024] **The Expected Roles of Seniors in the Workplace for Addressing Intergenerational Conflict: A Movie Review Analysis** *The Korean Career Entrepreneurship & Business Association* [[paper](https://dx.doi.org/10.48206/kceba.2024.8.3.121)]
+- [2024] **‘Left behind places’: What can be done about them?** *Cambridge Journal of Regions, Economy and Society* [[paper](https://doi.org/10.1093/cjres/rsae012)]
 
 [⬆ Back to top](#paper-list)
 
@@ -4494,6 +6744,7 @@
 - [2026] **Privacy Preserving Machine Learning Workflow: from Anonymization to Personalized Differential Privacy Budgets in Federated Learning** [[paper](https://arxiv.org/abs/2605.02372)]
 - [2026] **Distributed Deep Variational Approach for Privacy-preserving Data Release** [[paper](https://arxiv.org/abs/2605.03069)]
 - [2026] **On Privacy-Preserving Image Transmission in Low-Altitude Networks: A Swin Transformer-Based Framework with Federated Learning** [[paper](https://arxiv.org/abs/2605.12566)]
+- [2026] **IoT Enabled Stress Detection Based on Image Processing with Ensembling Machine Learning Approach** *International Conference on Sustainable Computing and Integrated Communication in Changing Landscape of AI (ICSCAI)* [[paper](https://doi.org/10.1109/icscai68849.2026.11648553)]
 - [2026] **Enhanced Privacy and Communication Efficiency in Non-IID Federated Learning with Adaptive Quantization and Differential Privacy** [[paper](https://arxiv.org/abs/2604.23426)]
 - [2026] **Digital Privacy in IoT: Exploring Challenges, Approaches and Open Issues** [[paper](https://arxiv.org/abs/2604.04572)]
 - [2026] **Privacy-Preserving Federated Learning via Differential Privacy and Homomorphic Encryption for Cardiovascular Disease Risk Modeling** [[paper](https://arxiv.org/abs/2604.27598)]
@@ -4559,6 +6810,13 @@
 - [2025] **FedRW: Efficient Privacy-Preserving Data Reweighting for Enhancing Federated Learning of Language Models** *NeurIPS 2025. Code is available at https* [[paper](https://arxiv.org/abs/2511.07505)]
 - [2025] **MedHE: Communication-Efficient Privacy-Preserving Federated Learning with Adaptive Gradient Sparsification for Healthcare** [[paper](https://arxiv.org/abs/2511.09043)]
 - [2025] **Fast, Private, and Protected: Safeguarding Data Privacy and Defending Against Model Poisoning Attacks in Federated Learning** [[paper](https://arxiv.org/abs/2511.02797)]
+- [2025] **Artificial Intelligence in Conflict Resolution: A Comprehensive Review of Techniques and Applications** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202505.0375.v1)]
+- [2025] **AI-Powered Stress Relief: A Privacy Preserving Approach for the Digital Workforce using Federated Learning** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5850722)]
+- [2025] **The Rise of AI Co-Pilots: Enhancing productivity across industries** *World Journal of Advanced Engineering Technology and Sciences* [[paper](https://doi.org/10.30574/wjaets.2025.15.1.0310)]
+
+##### 2024
+
+- [2024] **Enhancing Worker Safety in Manufacturing with IoT and ML** *International Journal For Multidisciplinary Research* [[paper](https://dx.doi.org/10.36948/ijfmr.2024.v06i01.14203)]
 
 [⬆ Back to top](#paper-list)
 
@@ -4566,9 +6824,46 @@
 
 ##### 2026
 
+- [2026] **MSARNet: a privacy-preserving multimodal deep tabular network for federated physiological fatigue regression** *Frontiers in Artificial Intelligence* [[paper](https://doi.org/10.3389/frai.2026.1952954)]
+- [2026] **Artificial Intelligence-Assisted Health-Aware Recommender Systems: A Comparative Analysis of Recent Developments and Business Applications** *International Journal of Scientific Research in Computer Science, Engineering and Information Technology* [[paper](https://doi.org/10.32628/cseit2612678)]
+- [2026] **MACHINE LEARNING AND AI-DRIVEN THREAT DETECTION AND BEHAVIOURAL MONITORING** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennuraiks2b1p4c1)]
 - [2026] **Personalized and differentially private federated learning for mobility data mining via the TrajectoryGuard framework** *PLoS ONE* [[paper](https://doi.org/10.1371/journal.pone.0358703)]
+- [2026] **Privacy-Preserving Trajectory Prediction for Internet of Vehicles Using SMPC-Based STGCN Federated Learning** *IEEE International Conference on Frontiers Technology of Information and Computer (ICFTIC)* [[paper](https://doi.org/10.1109/icftic72439.2026.11830123)]
 - [2026] **Federated Learning-Based Battery Management System for Privacy-Preserving State-of-Health Estimation in Electric Vehicles** *Journal of Engineering and Computational Intelligence Review* [[paper](https://jecir.com/index.php/jecir/article/view/56)]
 - [2026] **AI-Driven Mental Health Intelligence and Early Intervention Framework: An Enterprise Platform Architecture Perspective** *International Journal of Intelligent Systems and Applications in Engineering* [[paper](https://ijisae.org/index.php/IJISAE/article/view/8496)]
+- [2026] **Federated Edge Learning for Privacy-Preserving Energy Monitoring and Control in Electric Vehicle Networks** *International Conference on Computing, Intelligence, and Application (CIACON)* [[paper](https://doi.org/10.1109/ciacon70148.2026.11689260)]
+- [2026] **Federated Machine Learning for Compliance Risk Detection and Worker Protection in Decentralized Labor Systems** *International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies (CE2CT)* [[paper](https://doi.org/10.1109/ce2ct68422.2026.11756164)]
 - [2026] **Predictive Care** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-6650-0.ch009)]
+- [2026] **Anomaly-resilient geofencing and predictive navigation in IoT environments using machine learning and federated learning for metaverse workplaces and smart shopping malls** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-025-33856-0)]
+- [2026] **FedMeet: Personalized Federated Multi-Sensor Fusion for Privacy-Preserving Human Activity Recognition** *International Conference on Distributed Computing and Networking (ICDCN)* [[paper](https://doi.org/10.1145/3772290.3772295)]
+- [2026] **How much should AI know about you? : privacy and employee data in human-centric AI** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/411646)]
+
+##### 2025
+
+- [2025] **Empowering IIoT With Federated Edge Learning for Human Activity Recognition Problems** *IEEE Internet of Things Journal* [[paper](https://doi.org/10.1109/jiot.2025.3649673)]
+- [2025] **Real-Time ESG Compliance Scoring Engine Using IoT–AI Synergy for Green Investment Management** *International Academic Journal of Science and Engineering* [[paper](https://doi.org/10.71086/iajse/v12i4/iajse1299)]
+- [2025] **Enhancing workplace productivity with secure AI using federated contrastive learning model for performance optimization** *Scientific Reports* [[paper](https://doi.org/10.1038/s41598-025-25153-7)]
+- [2025] **Sentiment Analysis via Large Language Models for Real-Time Employee Engagement Monitoring: Opportunities and Ethical Considerations** *INTERNATIONAL JOURNAL OF RESEARCH IN MANAGEMENT* [[paper](https://doi.org/10.5281/zenodo.17580422)]
+- [2025] **Trustworthy AI-Powered Multimodal Biofeedback for Stress Management: An Explainable, Privacy-Preserving, and Fairness-Aware Framework** *International Conference on Innovative Data Communication Technologies and Application (ICIDCA)* [[paper](https://doi.org/10.1109/icidca66325.2025.11280321)]
+- [2025] **A Risk-Conscious Cybersecurity for Healthcare via Zebra-Inspired Optimization of Machine Learning Models** *IEEE International Carnahan Conference on Security Technology (ICCST)* [[paper](https://doi.org/10.1109/iccst63435.2025.11293908)]
+- [2025] **Ethicore AI: Trust Driven Cognitive Intelligence with Emotion Awareness and Transparent Decision Making** *International Conference on Sustainable Communication Networks and Application (ICSCNA)* [[paper](https://doi.org/10.1109/icscn67106.2025.11308225)]
+- [2025] **A Privacy-Preserving and Explainable Method for Personal Protective Equipment Detection** *International Conference on Intelligent Computing, Communication, Networking and Services (ICCNS)* [[paper](https://doi.org/10.1109/iccns66249.2025.11428478)]
+- [2025] **Human Digital Twins in the Workplace A Paradigm Shift in Talent Analytics, Training Optimization, and Organizational Performance** *Asia Pacific Conference on Innovation in Technology (APCIT)* [[paper](https://doi.org/10.1109/apcit65661.2025.11411284)]
+- [2025] **Federated Learning for Privacy-Preserving Mental Health Diagnosis** *International Conference on Sustainable Computing and Smart Systems (ICSCSS)* [[paper](https://doi.org/10.1109/icscss64956.2025.11501028)]
+- [2025] **Predicting Occupational Heat Stress in Critical Sectors: A Sector-Based Systematic Review of Wearable Sensing, IoT Platforms, and Machine Learning Models** *Journal of Robotics and Control (JRC)* [[paper](https://doi.org/10.18196/jrc.v6i5.27377)]
+- [2025] **Interpretable Federated Learning for Multimodal Stress Monitoring and Analysis in Workplace Environments** *IEEE World Conference on Applied Intelligence and Computing (AIC)* [[paper](https://doi.org/10.1109/aic66080.2025.11212116)]
+- [2025] **Employee Productivity Monitoring and Anomaly Detection using BERT and Time-Series Transformer with Gaussian Mixture Model** *International Conference on Augmented Intelligence and Sustainable Systems (ICAISS)* [[paper](https://doi.org/10.1109/icaiss61471.2025.11041904)]
+- [2025] **AI- Powered Behavioral Analysis: Real-Time Detection of Stress and Anxiety Through Facial and Voice Cues.** *Dandao Xuebao/Journal of Ballistics* [[paper](https://doi.org/10.52783/dxjb.v37.175)]
+
+##### 2024
+
+- [2024] **Privacy-Preserving Analytics in HR Tech- Federated Learning and Differential Privacy Techniques for Sensitive Data** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem11473)]
+- [2024] **Enhancing Privacy in Mental Health Prediction Using Centralized and Federated Learning Models** *Global AI Summit - International Conference on Artificial Intelligence and Emerging Technology (AI Summit)* [[paper](https://doi.org/10.1109/globalaisummit62156.2024.10947768)]
+- [2024] **Classify Mental Stress Levels With Privacy-Preserving Machine Learning** *Proceedings of the Human Factors and Ergonomics Society Annual Meeting* [[paper](https://doi.org/10.1177/10711813241269253)]
+- [2024] **A Comprehensive Review of Stress Detection Using Physiological Signals and Machine Learning Approaches** *Advances in Nonlinear Variational Inequalities* [[paper](https://internationalpubls.com/index.php/anvi/article/view/6595)]
+- [2024] **Generalized Early-Stage Depression Detection Using Federated Clustering on Mobile Usage** *International Conference on Computing, Communication and Networking Technologies (ICCCNT)* [[paper](https://doi.org/10.1109/icccnt61001.2024.10725093)]
+- [2024] **Towards Collaborative Multimodal Federated Learning for Human Activity Recognition in Smart Workplace Environments** *IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW)* [[paper](https://doi.org/10.1109/icasspw62465.2024.10627018)]
+- [2024] **A Survey of Methods and Architectures for Optimized Graph Transformer with Alpine Skiing Optimization: Improving Initiative IoT in Human Resource Management by Predicting Workers’ Stress** *International Journal on Advanced Electrical and Computer Engineering* [[paper](https://doi.org/10.65521/ijaece.v13i1.2874)]
+- [2024] **Image Classification Using Federated Learning** *Communications in Computer and Information Science* [[paper](https://doi.org/10.1007/978-3-031-53082-1_6)]
 
 [⬆ Back to top](#paper-list)
