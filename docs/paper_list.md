@@ -1905,6 +1905,7 @@
 - [2026] **Environmental Factors and Corporate Strategy-Structure Choices for Organizational Effectiveness** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i9.228)]
 - [2026] **Conceptual Fragmentation in Green Human Resource Management: A Bibliometric Analysis of Its Path Toward Theoretical Integration** *Journal of Business Insight and Innovation* [[paper](https://doi.org/10.63544/jbii.v5i9.190)]
 - [2026] **CASTLE2 Opening Research Report** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22689157)]
+- [2026] **From University to Public Service: An Empirical Investigation of English Language Skills and Employability in Bangladesh's Government Sector** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25219690)]
 - [2026] **Transformational leadership as a mediator of the influence of digital workplace and digital culture on employee engagement (Evidence from the Indonesian public sector)** *Jurnal Mantik* [[paper](https://iocscience.org/ejournal/index.php/mantik/article/view/7344)]
 - [2026] **DIGITAL WORKPLACE STRESS AND EMPLOYEE WELL-BEING PSYCHOLOGICAL AND ORGANIZATIONAL PERSPECTIVES** *Journal of Social Research Development* [[paper](https://doi.org/10.59075/jsrd.v7i6.516)]
 - [2026] **Digital Competence as a Predictor of AI Readiness in Public Sector Organizations: Evidence from Indonesian Civil Servants** *International Journal of Management and Business Intelligence* [[paper](https://doi.org/10.59890/ijmbi.v4i4.38)]
@@ -2003,6 +2004,7 @@
 - [2026] **From Bureaucracy to Startups: How Workplace Bullying Is Talked About on Online Employee Communities** *Cyberpsychology Behavior and Social Networking* [[paper](https://doi.org/10.1177/21522715261417552)]
 - [2026] **PERANCANGAN SISTEM HR-WELLBEING: PANDUAN INTERVENSI DIGITAL DAN PENGUKURAN KINERJA TERINTEGRASI KESEJAHTERAAN KARYAWAN** *Rabit: Jurnal Teknologi dan Sistem Informasi Univrab* [[paper](https://doi.org/10.36341/rabit.v11i1.7232)]
 - [2026] **Adaptive Workforce Strategies Shaping Economic Resilience in Post-Digital Transformation Era** *Jurnal Ekonomi Manajemen Akuntansi Keuangan Bisnis Digital* [[paper](https://journal.bengkuluinstitute.com/index.php/jemakbd/article/view/1725)]
+- [2026] **Public policy on harnessing veteran potential for national economic development** *Socio-Economic Problems and the State* [[paper](https://doi.org/10.33108/sepd2026.02.056)]
 
 ##### 2025
 
@@ -3009,6 +3011,7 @@
 - [2026] **Assessing the Workplace Applicability of the English Language Curriculum to Enhance Graduate Employability: A Case Study of Senior Interns at Saigon University** *International Journal of Research and Innovation in Applied Science* [[paper](https://doi.org/10.51584/ijrias.2026.11120068)]
 - [2026] **Out of sight, out of influence? Digital workplace politics, leadership communication, and employee responses in remote and hybrid work** *Frontiers in Psychology* [[paper](https://doi.org/10.3389/fpsyg.2026.2031895)]
 - [2026] **The Hidden Social Costs of Digitalization: Algorithmic Management, Employee Autonomy and Digital Inequality** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25139002)]
+- [2026] **Becoming Hybrid: Exploring Digital Workplace Transformation at a German Bank** *ScholarSpace (University of Hawaii at Manoa)* [[paper](https://hdl.handle.net/10125/113728)]
 - [2026] **Fostering professional readiness among tourism students through contextualized English language learning** *Лингвоспектр* [[paper](https://doi.org/10.5281/zenodo.23864345)]
 - [2026] **Beyond the Mosque: Institutional Daʿwah Mediation in the Digital Workplace** *DAWUH: Islamic Communication Journal* [[paper](https://siducat.org/index.php/dawuh/article/view/3452)]
 - [2026] **ORCHESTRATING HUMAN-AI HYBRID WORKFORCES IN DIGITAL WORKPLACE TRANSFORMATION** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurftms2b1c16)]
@@ -5509,6 +5512,7 @@
 - [2025] **WORKPLACE FLEXIBILITY AND ITS INFLUENCE ON EMPLOYEE WELL-BEING, COMMITMENT, AND TURNOVER INTENTIONS** *Pakistan Journal of Social Science Review* [[paper](https://pjssrjournal.com/index.php/journal/article/view/432)]
 - [2025] **Leading across boundaries: adaptive leadership and employee well-being in Thailand’s hybrid workplace** *Organization Management Journal* [[paper](https://doi.org/10.1108/omj-08-2025-2669)]
 - [2025] **Sustainable Workplaces and Employee Well-Being: A Systematic Review of ESG-Linked Physical Activity Programs** *Healthcare* [[paper](https://doi.org/10.3390/healthcare13233146)]
+- [2025] **Linking Employee Performance Expectations and Employee Work Creativity: Examining the Role of Workplace Fun, and Mental Well-Being** *Journal of Management and Research* [[paper](https://doaj.org/article/95aa187e10e740c182b9d839d816e7cc)]
 - [2025] **Employee well-being in robot, artificial intelligence and service automation-integrated workplace: A scoping review** *SA Journal of Industrial Psychology* [[paper](https://doi.org/10.4102/sajip.v51i0.2323)]
 - [2025] **EMPLOYEE WELL-BEING AND RETENTION STRATEGIES: REDEFINING HR PRACTICES IN A POST-PANDEMIC WORKPLACE** *Lex localis - Journal of Local Self-Government* [[paper](https://lex-localis.org/index.php/lexlocalis/article/view/802380)]
 - [2025] **ESG Management and Employee Performance and Workplace Well-Being** *Routledge eBooks* [[paper](https://doi.org/10.4324/9781003563358-10)]

@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-29  
-**Window:** since 2025-12 — 4001 of 5464 papers
+**Generated:** 2026-12-30  
+**Window:** since 2025-12 — 4005 of 5468 papers
 
 ## 🔥 Keyword Bursts
 
@@ -12,16 +12,16 @@
 | federation | 29 | 34 | 1.2× |
 | retrieval augmented | 19 | 22 | 1.2× |
 | self-hosted | 8 | 9 | 1.2× |
-| education | 632 | 779 | 1.1× |
+| education | 634 | 781 | 1.1× |
 | evaluation | 586 | 721 | 1.1× |
 | language model | 428 | 526 | 1.1× |
 | architecture | 400 | 505 | 1.1× |
 | federated learning | 220 | 286 | 1.1× |
 | occupational health | 103 | 123 | 1.1× |
-| workplace | 2711 | 3669 | 1.0× |
-| platform | 955 | 1329 | 1.0× |
+| workplace | 2715 | 3673 | 1.0× |
+| platform | 956 | 1330 | 1.0× |
 | review | 884 | 1150 | 1.0× |
-| collaboration | 751 | 1065 | 1.0× |
+| collaboration | 752 | 1066 | 1.0× |
 
 ## 📈 Fastest-Growing Cells
 

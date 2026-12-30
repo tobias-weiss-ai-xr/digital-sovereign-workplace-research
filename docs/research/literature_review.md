@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-29  
-**Corpus:** 5,464 papers across 20 categories
+**Generated:** 2026-12-30  
+**Corpus:** 5,468 papers across 20 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Employee Well-being | 545 |
+| 1 | Employee Well-being | 546 |
 | 2 | AI & Language Models | 492 |
 | 3 | Adoption & Change | 436 |
 | 4 | Open Source | 432 |
-| 5 | Evaluation & Case Studies | 398 |
+| 5 | Evaluation & Case Studies | 399 |
 | 6 | Surveys & Reviews | 387 |
 | 7 | Methods | 371 |
 | 8 | Hybrid & Remote Work | 370 |
 
 **Time span:** 2003–2026 (median year 2018)
-**Dominant aspects:** Theory (2894), Application (1006), Methods (899)
+**Dominant aspects:** Theory (2898), Application (1006), Methods (899)
 
 ---
 
@@ -33,13 +33,13 @@
 | Federated Privacy | 228 | 193 | 26 | +642% | 85% | 16.1 |
 | Data Sovereignty | 95 | 67 | 10 | +570% | 70% | 5.6 |
 | Survey | 387 | 317 | 49 | +547% | 82% | 26.4 |
-| Employee Wellbeing | 545 | 435 | 73 | +496% | 80% | 36.2 |
+| Employee Wellbeing | 546 | 436 | 73 | +497% | 80% | 36.3 |
 | Tooling | 306 | 238 | 42 | +467% | 78% | 19.8 |
 | Adoption Change | 436 | 335 | 68 | +393% | 77% | 27.9 |
 | Digital Transformation | 251 | 186 | 38 | +390% | 74% | 15.5 |
 | Method | 371 | 276 | 58 | +376% | 74% | 23.0 |
-| Public Sector | 315 | 232 | 70 | +231% | 74% | 19.3 |
-| Evaluation | 398 | 276 | 89 | +210% | 69% | 23.0 |
+| Public Sector | 317 | 234 | 70 | +234% | 74% | 19.5 |
+| Evaluation | 399 | 277 | 89 | +211% | 69% | 23.1 |
 | Hybrid Work | 370 | 250 | 83 | +201% | 68% | 20.8 |
 
 ---
@@ -64,7 +64,7 @@
 
 ### Employee Well-being (`employee-wellbeing`)
 
-**Corpus size:** 545 papers
+**Corpus size:** 546 papers
 
 **Recent papers:**
 
@@ -112,7 +112,7 @@
 
 ### Evaluation & Case Studies (`evaluation`)
 
-**Corpus size:** 398 papers
+**Corpus size:** 399 papers
 
 **Recent papers:**
 
@@ -160,7 +160,7 @@
 
 ### Public Sector & Education (`public-sector`)
 
-**Corpus size:** 315 papers
+**Corpus size:** 317 papers
 
 **Recent papers:**
 
