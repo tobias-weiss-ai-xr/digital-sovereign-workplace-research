@@ -3148,6 +3148,7 @@
 - [2026] **Research on the Construction of Chinese Women's Self-discourse Power and Independent Resistance Path from the Perspective of Contemporary Society** *Academic Journal of Education* [[paper](https://doi.org/10.54097/rz02tk08)]
 - [2026] **Development and Implementation of Information Technology-Based Learning Media in Project-Based Animation Learning at State Vocational School 4 Madiun** *Journal on Smart Learning Technologies* [[paper](https://journal.unesa.ac.id/index.php/jslt/article/view/53207)]
 - [2026] **Multilayered Liability Closes Gaps in Technology Based Office Embezzlement** *Academia Open* [[paper](https://doi.org/10.21070/acopen.11.2026.14535)]
+- [2026] **Strategic Proposals for Workplace Credit Unions through Analysis of Overseas Management Cases** *THE JOURNAL OF SOCIAL SCIENCE* [[paper](https://doi.org/10.46415/jss.2026.06.33.2.59)]
 - [2026] **Designing student-centred digital learning for belonging, engagement and employability: a case study of the University of Limerick’s transformative digital ecosystem** *Information and Learning Sciences* [[paper](https://doi.org/10.1108/ils-09-2025-0171)]
 - [2026] **Decoding the Code: Multimodal Workplace Attire and Corporate Identity Construction on Goldman Sachs’ Instagram** *International Journal of Business Communication* [[paper](https://doi.org/10.1177/23294884261453046)]
 - [2026] **POORNAPRAJNA BUSINESS TEACHING CASE STUDIES-2026** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20373101)]
@@ -3191,6 +3192,7 @@
 - [2026] **Improving digital maturity in Allstad AS** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/161963)]
 - [2026] **Artificial Intelligence and Organizational Transformation in Hybrid Workplaces: Evidence from Grace Marketing** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7221040)]
 - [2026] **Examining digital toolkits for employee co-creation of workspaces** *Procedia CIRP* [[paper](https://doi.org/10.1016/j.procir.2026.05.354)]
+- [2026] **What Do We Delegate to AI? Workplace Decisions and Acceptance Gradients in Europe** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7813918)]
 
 ##### 2025
 
@@ -4010,6 +4012,7 @@
 - [2026] **Human capital investment and employee outcomes in technology-intensive workplaces: The mediating role of digital work strain** *Problems and Perspectives in Management* [[paper](https://doi.org/10.21511/ppm.25(1).2027.03)]
 - [2026] **Unequal access, comparable benefit: clinical diagnosis, workplace adjustments, and outcomes of digital-human support in autistic and ADHD employees** *Research in Neurodiversity* [[paper](https://doi.org/10.1016/j.rin.2026.100105)]
 - [2026] **Towards a Sustainable Workplace: Effect of AI-enabled performance feedback, Learning Tools, Perceived Usefulness, and Digital Literacy on Employee Engagement in a Service Organization** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-11765793/v1)]
+- [2026] **CARE+: a digital-community-workplace model for informal carers of older adults in Slovakia** *European Journal of Public Health* [[paper](https://doi.org/10.1093/eurpub/ckag212.083)]
 - [2026] **Privacy Concern, Cognitive Trust and Employee Well-Being in Digital Workplace Information Systems** *Journal of Logistics Informatics and Service Science* [[paper](https://doi.org/10.33168/jliss.2026.1107)]
 - [2026] **Problem-based learning as innovation in basic accounting education: Achieving deep learning** *DOAJ (DOAJ: Directory of Open Access Journals)* [[paper](https://doaj.org/article/90b7936f0f7d4bdb82b4db9dafa32b3b)]
 - [2026] **WORKPLACE NEOLOGISMS IN CONTEMPORARY ENGLISH** *Linguistic and Conceptual Views of the World* [[paper](https://doi.org/10.17721/2520-6397.2026.2.05)]
@@ -4867,6 +4870,7 @@
 - [2026] **The Changing Dynamics Of Work-Life Balance In The Era Of Remote Work** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19016271)]
 - [2026] **Burnout in hybrid work arrangements: unpacking the role of technostress, psychological detachment, and organisational supports** *Internet Research* [[paper](https://doi.org/10.1108/intr-01-2025-0041)]
 - [2026] **Towards an Understanding of the Impacts of Hybrid Work Technologies on Racialized and Underrepresented People** *Hawaii International Conference on System Sciences (HICSS)* [[paper](https://doi.org/10.24251/hicss.2026.762)]
+- [2026] **â€œImpact of Hybrid and Remote Work on Employee Productivity and Retentionâ€** *RePEc: Research Papers in Economics* [[paper](https://rsisinternational.org/journals/ijrsi/view/impact-of-hybrid-and-remote-work-on-employee-productivity-and-retention/)]
 
 ##### 2025
 
@@ -6087,6 +6091,7 @@
 ##### 2026
 
 - [2026] **Cooperation Bench: Tools Are Easy, People Are Hard** *arXiv* [[paper](https://arxiv.org/abs/2612.15271)]
+- [2026] **TSCO Shenzhen: Farena’s dilemma – responding to a labor arbitration summons for unlawful employee termination** *The CASE Journal* [[paper](https://doi.org/10.1108/tcj-06-2026-0274)]
 - [2026] **Collaboration Signatures: Tracking Long-Horizon Dynamics of Cross-Meeting Collaboration Networks** *arXiv* [[paper](https://arxiv.org/abs/2611.10341)]
 - [2026] **The Economic Implications of Artificial Intelligence for Employment and Labour Productivity: A Descriptive Evidence Synthesis (2020–2025)** *Inverge Journal of Social Sciences* [[paper](https://doi.org/10.63544/ijss.v5i5.339)]
 - [2026] **The Impact of Employees’ Spontaneous AI Application Capability on Customer Service Efficiency: Evidence from Software Service Enterprises in Guangdong, China** *Journal of Business and Economic Research* [[paper](https://doi.org/10.63887/jber.2026.2.6.8)]

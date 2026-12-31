@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-30  
-**Corpus:** 5,468 papers across 20 categories
+**Generated:** 2026-12-31  
+**Corpus:** 5,473 papers across 20 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,16 +12,16 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Employee Well-being | 546 |
-| 2 | AI & Language Models | 492 |
+| 2 | AI & Language Models | 493 |
 | 3 | Adoption & Change | 436 |
 | 4 | Open Source | 432 |
-| 5 | Evaluation & Case Studies | 399 |
+| 5 | Evaluation & Case Studies | 401 |
 | 6 | Surveys & Reviews | 387 |
-| 7 | Methods | 371 |
-| 8 | Hybrid & Remote Work | 370 |
+| 7 | Methods | 372 |
+| 8 | Hybrid & Remote Work | 371 |
 
 **Time span:** 2003–2026 (median year 2018)
-**Dominant aspects:** Theory (2898), Application (1006), Methods (899)
+**Dominant aspects:** Theory (2903), Application (1006), Methods (899)
 
 ---
 
@@ -29,7 +29,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Ai Llm | 492 | 447 | 38 | +1076% | 91% | 37.2 |
+| Ai Llm | 493 | 448 | 38 | +1079% | 91% | 37.3 |
 | Federated Privacy | 228 | 193 | 26 | +642% | 85% | 16.1 |
 | Data Sovereignty | 95 | 67 | 10 | +570% | 70% | 5.6 |
 | Survey | 387 | 317 | 49 | +547% | 82% | 26.4 |
@@ -37,10 +37,10 @@
 | Tooling | 306 | 238 | 42 | +467% | 78% | 19.8 |
 | Adoption Change | 436 | 335 | 68 | +393% | 77% | 27.9 |
 | Digital Transformation | 251 | 186 | 38 | +390% | 74% | 15.5 |
-| Method | 371 | 276 | 58 | +376% | 74% | 23.0 |
+| Method | 372 | 277 | 58 | +378% | 74% | 23.1 |
 | Public Sector | 317 | 234 | 70 | +234% | 74% | 19.5 |
-| Evaluation | 399 | 277 | 89 | +211% | 69% | 23.1 |
-| Hybrid Work | 370 | 250 | 83 | +201% | 68% | 20.8 |
+| Evaluation | 401 | 279 | 89 | +214% | 70% | 23.2 |
+| Hybrid Work | 371 | 251 | 83 | +202% | 68% | 20.9 |
 
 ---
 
@@ -76,13 +76,13 @@
 
 ### AI & Language Models (`ai-llm`)
 
-**Corpus size:** 492 papers
+**Corpus size:** 493 papers
 
 **Recent papers:**
 
 - [2026-12] Cooperation Bench: Tools Are Easy, People Are Hard — https://arxiv.org/abs/2612.15271
+- [2026-12] TSCO Shenzhen: Farena’s dilemma – responding to a labor arbitration summons for unlawful employ — https://doi.org/10.1108/tcj-06-2026-0274
 - [2026-11] AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL — https://arxiv.org/abs/2611.13183
-- [2026-11] MAC-Bench: Benchmarking Multi-Agent Collaboration via Interconnected Tasks — https://arxiv.org/abs/2611.01728
 
 ---
 
@@ -112,7 +112,7 @@
 
 ### Evaluation & Case Studies (`evaluation`)
 
-**Corpus size:** 399 papers
+**Corpus size:** 401 papers
 
 **Recent papers:**
 
@@ -136,7 +136,7 @@
 
 ### Methods (`method`)
 
-**Corpus size:** 371 papers
+**Corpus size:** 372 papers
 
 **Recent papers:**
 
@@ -148,7 +148,7 @@
 
 ### Hybrid & Remote Work (`hybrid-work`)
 
-**Corpus size:** 370 papers
+**Corpus size:** 371 papers
 
 **Recent papers:**
 

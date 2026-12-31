@@ -165,7 +165,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**5468 papers** across **20 categories**.  
+**5473 papers** across **20 categories**.  
 Sources: **arXiv** 1408 (26%).  
 
 ### Top categories
@@ -173,13 +173,13 @@ Sources: **arXiv** 1408 (26%).
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
 | employee-wellbeing | **546** | 436 | ████████████ |
-| ai-llm | **492** | 447 | ███████████░ |
+| ai-llm | **493** | 448 | ███████████░ |
 | adoption-change | **436** | 335 | ██████████░░ |
 | open-source | **432** | 252 | █████████░░░ |
-| evaluation | **399** | 277 | █████████░░░ |
+| evaluation | **401** | 279 | █████████░░░ |
 | survey | **387** | 317 | █████████░░░ |
-| method | **371** | 276 | ████████░░░░ |
-| hybrid-work | **370** | 250 | ████████░░░░ |
+| method | **372** | 277 | ████████░░░░ |
+| hybrid-work | **371** | 251 | ████████░░░░ |
 | public-sector | **317** | 234 | ███████░░░░░ |
 | interoperability | **309** | 184 | ███████░░░░░ |
 | tooling | **306** | 238 | ███████░░░░░ |
@@ -214,13 +214,13 @@ Sources: **arXiv** 1408 (26%).
 | 2023 | 50 | █░░░░░░░░░░░ |
 | 2024 | 433 | █░░░░░░░░░░░ |
 | 2025 | 1100 | ███░░░░░░░░░ |
-| 2026 | 3838 | ████████████ |
+| 2026 | 3843 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Ai Llm | 492 | 37.2/mo | 91% | 1167 |
+| Ai Llm | 493 | 37.3/mo | 91% | 1170 |
 | Federated Privacy | 228 | 16.1/mo | 85% | 727 |
 | Data Sovereignty | 95 | 5.6/mo | 70% | 640 |
 | Survey | 387 | 26.4/mo | 82% | 629 |
@@ -228,10 +228,10 @@ Sources: **arXiv** 1408 (26%).
 | Tooling | 306 | 19.8/mo | 78% | 544 |
 | Adoption Change | 436 | 27.9/mo | 77% | 469 |
 | Digital Transformation | 251 | 15.5/mo | 74% | 464 |
-| Method | 371 | 23.0/mo | 74% | 450 |
+| Method | 372 | 23.1/mo | 74% | 452 |
 | Public Sector | 317 | 19.5/mo | 74% | 308 |
-| Evaluation | 399 | 23.1/mo | 69% | 281 |
-| Hybrid Work | 370 | 20.8/mo | 68% | 269 |
+| Evaluation | 401 | 23.2/mo | 70% | 283 |
+| Hybrid Work | 371 | 20.9/mo | 68% | 270 |
 | Open Source | 432 | 21.0/mo | 58% | 232 |
 | Digital Workplace | 38 | 1.1/mo | 34% | 194 |
 | Identity Access | 151 | 7.6/mo | 60% | 188 |
@@ -251,8 +251,8 @@ Sources: **arXiv** 1408 (26%).
 | autonomous agent | 95 | 1.17 |
 | federation | 29 | 1.16 |
 | occupational health | 103 | 1.14 |
-| education | 634 | 1.11 |
-| evaluation | 586 | 1.11 |
+| education | 635 | 1.11 |
+| evaluation | 587 | 1.11 |
 
 ### Top venues
 
@@ -260,7 +260,7 @@ Sources: **arXiv** 1408 (26%).
 |-------|--------|
 | Zenodo (CERN European Organization for Nuclear Research) | 324 |
 | Routledge eBooks | 67 |
-| SSRN Electronic Journal | 50 |
+| SSRN Electronic Journal | 51 |
 | Academy of Management Proceedings | 48 |
 | IGI Global eBooks | 46 |
 | Iterative International Publishers eBooks | 31 |
