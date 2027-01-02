@@ -147795,3 +147795,344 @@ papers:
     university. This program targets global-operations managers (both local Chinese and foreigners) across the Greater Bay
     Area, a region encompassing Hong Kong, Macao and major cities of Guangdong Province including Shenzhen.'
   venue: The CASE Journal
+- title: 'AI-Driven Immersive Simulations as Competency Instruments for Digital Credentialing: A Conceptual Framework'
+  date: 2026-12
+  url: https://doi.org/10.1016/j.inhs.2026.100151
+  category: interoperability
+  subcategory: theory
+  authors:
+  - Muhammad Zahid Iqbal
+  abstract: Healthcare systems face mounting pressure to accelerate clinical skills acquisition, bridge the gap between academic
+    qualifications and workplace readiness, and strengthen patient safety through verifiable competency demonstration. This
+    article presents a conceptual full-spectrum framework integrating artificial intelligence (AI) and extended reality (XR)
+    immersive simulations, encompassing virtual reality (VR), augmented reality (AR), and mixed reality (MR), with interoperable
+    digital credentialing systems. Grounded in experiential learning theory, competency-based medical education (CBME), and
+    emerging open standards including Open Badges 3.0 and the W3C Verifiable Credentials Data Model 2.0, this paper proposes
+    six-layer architecture designed to transform immersive environments into evidence-rich competency instruments. The framework
+    is offered strictly as a theoretical and architectural contribution; no prototype implementation, pilot study, or empirical
+    evaluation is reported in this manuscript. The paper foregrounds healthcare workforce training, clinical competency assessment,
+    and patient safety in intelligent hospital contexts illustrated through a worked sepsis-escalation and central-line insertion
+    use case while remaining transferable to engineering and technical vocational education. It further explores how AI-based
+    personalisation could support formative engagement, distinguishes formative adaptive tutoring from standardised summative
+    credentialing, and examines ethical, privacy, algorithmic fairness, validity, and digital equity requirements. The architecture
+    is particularly oriented toward resource-constrained healthcare and higher-education contexts through the use of WebXR
+    and modular, low-cost delivery options.
+  venue: Intelligent Hospital
+- title: Replication package (data and code) for "Green on paper, green on the ground? Comparing commitments, mapped land
+    change and surface temperature in five Polish cities"
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25807230
+  category: open-source
+  subcategory: theory
+  authors:
+  - Krzysztof Rykaczewski
+  - Justyna Maliszewska-Nienartowicz
+  - Agnieszka Szpak
+  abstract: 'Replication package for the manuscript "Green on paper, green on the ground? Comparing commitments, mapped land
+    change and surface temperature in five Polish cities" (Warszawa, Kraków, Wrocław, Łódź, Rzeszów), revision 1. It contains
+    the data, the code and a self-contained computing environment needed to recompute every number, table, figure and Supplement
+    table of the manuscript without network access. GreenHeat_replay_R1d.zip (395 MB, 691 files) holds: (1) the primary files
+    — 148 Landsat 8/9 Collection 2 Level-2 surface-temperature clips (ST_B10 and QA_PIXEL bands, losslessly re-encoded, with
+    the SHA-256 of the original rasters), the 15 Copernicus Urban Atlas archives of the five functional urban areas (Land
+    Cover/Land Use 2021, change 2018–2021 and Street Tree Layer 2021; the change files unchanged, the status layers reduced
+    to the attributes used, with the comparison against the originals), 80 IMGW-PIB daily station archives, the five municipal
+    boundaries of the Państwowy Rejestr Granic (GUGiK) and the frozen Statistics Poland Local Data Bank extracts; (2) the
+    processed tables: the ten digest tables (data/aggregates_ghx), the 12,734 change polygons with their municipal shares
+    and the 17,323 cells of the 300-m lattice (data/processed_r1); (3) the code: the authors'' acquisition and analysis code,
+    a portable re-implementation, and the revision layer (image-audit statistics from the two coders'' sheets, the before–after
+    comparison of converted and stable cells, spatial error and spatial lag models, and the export of the Supplement); (4)
+    a bundled Python 3.12 runtime with the geospatial libraries for Linux x86_64, so that nothing has to be installed; (5)
+    the two coders'' sheets and the adjudicated verdicts of the very-high-resolution image audit (48 polygons), and the transcriptions
+    from municipal documents behind Tables 1–2 and Supplement sections S6 and S9. Three entry points (PIPELINE.md): bash run.sh
+    recomputes the digest tables from the primary files and the results of the submitted version (3–4 minutes); bash run_r1.sh
+    adds the revision layer; bash run_fast.sh recomputes every number, figure and Supplement table from the processed tables
+    in about half a minute with any Python 3.10 or later (numpy, pandas, scipy, statsmodels, matplotlib). Each run ends with
+    automatic checks: 713 numbers and 145 figure values of the submitted version, 95 slopes and 618 numbers of the inference
+    suite against the portable models, and 93 numbers printed in the revised text against the recomputed values. bash run.sh
+    --verify checks the SHA-256 of all 427 package files. results_R1/Supplement/ holds the complete Supplement S1–S13 as 40
+    CSV tables with an index (README_supplement_tables.md, MANIFEST.csv) and as the assembled document. GreenHeat_fast_R1d.zip
+    (5.7 MB, 260 files) is a reduced copy without the primary rasters, vector archives and runtime; it runs the last stage
+    only (bash run_fast.sh) with the same checks, from the processed tables. Documentation: README.md (Polish), REPLICATION.md
+    (English), PIPELINE.md, revision/README_R1.md, revision/PROVENANCE_R1.md (source → script → file for every item of the
+    manuscript), revision/CHANGELOG_R1.md, data/vhr/README_VHR.md. Not included: the municipal document corpus (public documents;
+    URLs in original/config/mpa44_urls.yaml) and the Google Earth images of the audit (the acquisition dates of every image
+    pair are recorded). Sources and terms. Urban Atlas 2021, Urban Atlas change 2018–2021 and Street Tree Layer 2021: © European
+    Union, Copernicus Land Monitoring Service 2024–2025, European Environment Agency (EEA); free, full and open access. Landsat
+    Collection 2 Level-2 data courtesy of the U.S. Geological Survey. Źródłem pochodzenia danych jest Instytut Meteorologii
+    i Gospodarki Wodnej – Państwowy Instytut Badawczy. Dane Instytutu Meteorologii i Gospodarki Wodnej – Państwowego Instytutu
+    Badawczego zostały przetworzone. (Meteorological data: IMGW-PIB; the data have been processed.) Local Data Bank: Statistics
+    Poland. Municipal boundaries: Państwowy Rejestr Granic, Head Office of Geodesy and Cartography (GUGiK). The source data
+    remain under their providers'' terms; the authors'' code is released under the MIT License and the authors'' derived tables,
+    figures and documentation under CC BY 4.0.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Percorsi ambivalenti di digitalizzazione nella comunicazione interna degli enti locali: Pratiche di adozione di
+    una piattaforma di digital workplace nel Comune di Santarcangelo di Romagna'
+  date: 2026-01
+  url: https://rosa.uniroma1.it/rosa03/mediascapes/article/view/19670
+  category: public-sector
+  subcategory: theory
+  authors:
+  - Gea Ducci
+  - Giorgia Gianotti
+  abstract: 'Adopting a socio-material perspective on public sector digital transformation, combined with public value theory
+    and literature on digital public communication, this case study examines the adoption of a digital workplace platform
+    (DWP) within the Municipality of Santarcangelo di Romagna (Italy). The analysis draws on the notions of technology-in-practice
+    (Orlikowski, 2000) and imbrication (Leonardi, 2011, 2012), centered on the interplay between material and human agency.
+    The study assesses the impact of the DWP on internal communication, analyzing usage practices among employees and exploring
+    their perceptions of the ongoing change and the role played by the communication professionals leading it. Using a mixed-methods
+    design, the research combines a quantitative analysis of the DWP architecture and usage data with a qualitative phase
+    comprising seven semi-structured interviews with municipal employees who play a crucial role in the digital transition
+    and an exploratory focus group with employees in non-managerial roles. The findings show an uneven and non-systematic
+    use of the DWP, along with asymmetrical participation across the four communities. Interviewees hold a positive view of
+    the digital transformation and highlight both the advantages of the DWP (e.g., streamlined information flows, increased
+    collaboration and mutual knowledge, shared work solutions, enhanced dialogue) and its disadvantages (e.g., varied adoption
+    among employees due to differences in digital literacy, or the persistence of hierarchical relationships as both a limitation
+    and a resource). The following hypothesis emerged for future research in other contexts. The platform generates public
+    value within internal institutional communication only when specific enabling conditions are met: targeted employee training,
+    their active involvement in co-design, a shared policy/netiquette, and explicit support from the management team. In this
+    process, communication professionals can play a decisive role as architects of imbrication, mediating between technical
+    requirements and organizational practices, and between the affordances of the platform and employees’ daily activities.'
+  venue: Mediascapes journal
+- title: Enhancing Engagement, Autonomy, and Learning Outcomes Through Digitally Supported Self-Paced Learning
+  date: 2026-12
+  url: https://doi.org/10.55549/ijaste.112
+  category: public-sector
+  subcategory: theory
+  authors:
+  - Jurgita Laurikaitienė
+  - Diana Adlienė
+  - Rūta Nedzinskienė
+  abstract: 'Self-paced e-learning offers flexibility in timing, sequence and pace of learning, but access to digital resources
+    does not automatically lead to meaningful engagement. This study describes the design and implementation of a digitally
+    supported self-paced learning (SPL) module and examines how it can support learner engagement, autonomy and knowledge
+    acquisition. The module was developed for public-sector specialists in Lithuania in response to the growing need for digital
+    competencies and artificial intelligence (AI) literacy. It combines multimedia resources, interactive H5P activities,
+    a structured learning pathway, formative knowledge checks, workplace-oriented tasks and reflection. Digital tools were
+    classified by their educational and professional functions: content creation, communication and collaboration, planning
+    and organization, and AI-assisted work. The instructional design integrates three complementary mechanisms: purposeful
+    learner interaction, guided self-regulation, and assessment of knowledge and its application. A measurement framework
+    is proposed to distinguish indicators of participation and progress from evidence of knowledge acquisition and application.
+    Among 81 registered participants, 78 began the module and 74 completed it (91.4%). The findings suggest that SPL should
+    be understood not as learning without guidance, but as learning with guidance embedded in the environment. Further empirical
+    research is needed to evaluate the effectiveness of this design.'
+  venue: International Journal of Academic Studies in Technology and Education
+- title: Bridging the Digital Divide for Older Workers Through AI-Enabled Lifelong Learning and Smart Talent Management
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-6107-7.ch003
+  category: adoption-change
+  subcategory: theory
+  authors:
+  - Rajeev Lochan Semwal
+  - Nandita Tripathi
+  - Pankaj Kumar Tyagi
+  abstract: In today's fast-changing workplace, AI-driven lifelong learning and smart talent management can help older workers
+    bridge the digital gap. Digital exclusion is a socio-technical issue impacted by access, digital literacy, technological
+    anxiety, age stereotypes, organizational support, system design, and employment options. The chapter covers AI in personalized
+    learning, adaptive platforms, skill gap analysis, reskilling, internal mobility, job redesign, performance management,
+    and knowledge transfer. The ethical challenges include algorithmic age prejudice, privacy, surveillance, openness, accessibility,
+    and human supervision. The chapter presents the AI-Enabled Lifelong Learning Framework for Digital Inclusion of Older
+    Workers (AI-LLDI), which emphasizes inclusive, responsible AI governance, continuous learning, and sustainable workforce
+    results.
+  venue: Advances in computational intelligence and robotics book series
+- title: INNOVATIVE HRM PRACTICES IN DIGITAL WORLD
+  date: 2026-12
+  url: https://doi.org/10.58532/nbennurv6b3715
+  category: adoption-change
+  subcategory: theory
+  authors: []
+  abstract: 'Rapid advancements in artificial intelligence, data analytics, cloud platforms, and hybrid work architectures
+    are fundamentally redefining how organizations attract, develop, engage, and retain human talent. In the contemporary
+    digital era, Human Resource Management (HRM) has evolved far beyond administrative record-keeping into a strategic, technology-enabled
+    discipline that balances operational agility with human well-being, ethical governance, and environmental sustainability.
+    The edited volume, Innovative HRM Practices in Digital World, published under the IIP Series, brings together eleven comprehensive
+    chapters that examine the theoretical foundations, technological transformations, behavioral dynamics, and ethical imperatives
+    shaping modern people management. Drawing upon interdisciplinary scholarship and emerging Indian and global organizational
+    contexts, this book offers a cohesive roadmap for navigating the opportunities and paradoxes of digital HR. The eleven
+    chapters in this volume are organized around four core thematic dimensions: Digital Transformation, Analytics, and Talent
+    Acquisition: Chapters 1, 4, and 11 explore how artificial intelligence, data analytics, HRIS, e-HRM, and digital recruitment
+    ecosystems are transforming financial and human resource decision-making, employer branding, skills-based sourcing, and
+    candidate experiences. Employee Well-Being, Emotional Intelligence, and Workplace Inclusion: Chapters 2, 3, and 5 investigate
+    the human side of technological change—examining employees'' psychological experiences under AI-enabled HRM, the role
+    of assistive technologies as strategic enablers of disability inclusion, and how emotional intelligence evolves in AI-mediated
+    workplaces. Organizational Culture, Ethics, and Green Sustainability: Chapters 6 and 7 emphasize values-driven management,
+    demonstrating how ethical organizational cultures and Green HRM (GHRM) practices foster sustainable employee behaviors
+    and corporate environmental responsibility in India. Employee Agility, Inclusive Leadership, and Strategic Performance
+    Management: Chapters 8, 9, and 10 examine how innovative HRM practices cultivate employee agility and innovative work
+    behavior under inclusive leadership, alongside continuous, technology-enabled performance management systems that drive
+    organizational effectiveness. Designed for academicians, researchers, HR practitioners, management students, and organizational
+    leaders, this volume seeks to bridge academic rigor with actionable managerial insights. We trust that the conceptual
+    models, empirical perspectives, and governance frameworks presented in these chapters will inspire responsible, human-centric
+    innovation in the digital workplace.'
+  venue: Iterative International Publishers eBooks
+- title: Analysis of the potential for applying Big Data and machine learning algorithms to predict workplace injuries in
+    the industrial sector
+  date: 2026-12
+  url: https://doi.org/10.31721/2306-5451-2026-2-24-91-103
+  category: evaluation
+  subcategory: theory
+  authors:
+  - Yury O. Polukarov
+  - Oleksiy Polukarov
+  abstract: 'The aim of the study was to identify the potential for using digital sources of workplace information and algorithmic
+    analytics for the early detection of hazardous conditions at industrial enterprises. The methodology combined a structural
+    and functional synthesis of scientific sources, critical analysis, a comparison of practical case studies of digital occupational
+    health and safety monitoring, and conceptual modelling by type of production data, algorithmic approaches, risk levels
+    and implementation constraints. It is demonstrated that machine learning algorithms transform heterogeneous production
+    data into risk assessments through classification, pattern matching, probabilistic evaluation and text analytics. Prediction
+    should be based on a combination of sensor data, historical injury records, textual descriptions of incidents and large
+    datasets of observations. A review of practical case studies has shown that digital solutions predominantly identify early
+    risk indicators: hazardous movements, physical overexertion, risky behaviour, presence in hazardous areas and breaches
+    of safety regulations. The practical results of the published case studies confirm the preventative potential of digital
+    solutions: the elimination of 82% of hazardous situations, a reduction in injuries from 16 to 8, the recovery of approximately
+    226 man-hours each month, and a reported 48% reduction in near-miss incidents. The limitations of predictive systems relate
+    to data quality, coverage of different types of risk, model updates, the transparency of digital monitoring, employee
+    trust, and the organisation’s ability to translate analytical signals into preventative action. A conceptual model is
+    proposed that combines data collection, algorithmic risk assessment, early warning signals, preventative management decisions
+    and model updates, viewing forecasting as a cycle of early detection of conditions leading to injuries and preventative
+    risk management. The practical significance lies in the possibility for industrial enterprises and occupational health
+    and safety specialists to utilise the results to select digital tools for early risk detection and to translate analytical
+    signals into preventative management actions'
+  venue: Jornal of Kryvyi Rih National University
+- title: 'Real-Time Performance Management in the Digital Workplace: A Systematic Literature Review of AI-Driven Continuous
+    Performance Monitoring'
+  date: 2026-12
+  url: https://doi.org/10.46984/sebatik.v30i2.2882
+  category: survey
+  subcategory: theory
+  authors:
+  - Dea Anggreany
+  - Rachel Najwa Chaterine Panson
+  - Reka Indah Meilani
+  abstract: Digital technology is changing how companies manage and evaluate employee performance. Artificial intelligence
+    (AI) can help managers obtain work-related information more quickly and provide continuous feedback. This study examines
+    the use of AI in performance monitoring, its potential benefits for individuals, teams, projects, and organizations, and
+    its relationship with employee well-being. A systematic literature review used ScienceDirect publications from 2022 to
+    2026, with reporting guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020. Of
+    4,442 identified records, 1,000 proceeded to screening, and 30 publications were retained for thematic synthesis. The
+    review indicates that AI can support activity recognition, problem detection, resource forecasting, and decision-making.
+    For example, one study reported fatigue classification accuracy of 94.7 percent, but accurate predictions do not necessarily
+    demonstrate increased productivity or reduced employee fatigue. Evidence of operational outcomes must be distinguished
+    from technology testing results. Monitoring also requires attention to privacy, transparency, and employee autonomy. This
+    study proposes a performance management framework connecting technology, monitoring, performance indicators, feedback,
+    well-being, and data governance. Limitations in literature coverage, selection, quality assessment documentation, and
+    differences in research designs restrict generalizability. Companies should use AI as a managerial support tool, with
+    indicators appropriate to the work being assessed, while retaining human judgment.
+  venue: Sebatik
+- title: 'Peer Review Report For: Bridging the Electronic Surveillance Gap: A Comparative Legal Analysis of Workplace Privacy
+    in the Digital Age. [version 2; peer review: 1 approved]'
+  date: 2026-12
+  url: https://doi.org/10.5256/f1000research.217522.r556965
+  category: survey
+  subcategory: survey
+  authors: []
+  abstract: ''
+  venue: F1000Research
+- title: Workplace Well-Being of Blue-Collar Employees in the Manufacturing Industry
+  date: 2026-03
+  url: https://doi.org/10.17605/osf.io/h8r59
+  category: employee-wellbeing
+  subcategory: theory
+  authors:
+  - Ayça Demiran
+  - Mioara Cristea
+  - Çakıl Agnew
+  abstract: The current PhD study aims to systematically examine the predictors of workplace well-being in the manufacturing
+    industry, using the Job Demands-Resources (JD-R) theory as a guiding framework. Specifically, it investigates how psychosocial
+    work characteristics such as job demands, job resources, personal resources (e.g., self-efficacy and resilience), and
+    personal demands (e.g., overcommitment and work-family conflict) influence the well-being of blue-collar employees, who
+    often face intense physical conditions and high performance pressures in manufacturing environments. The study seeks to
+    better understand the compounded effects of demands and resources on employee well-being, particularly among both expatriate
+    and local employees. The study addresses several significant knowledge gaps. First, there is a lack of recent, sector-specific
+    systematic reviews focused on the manufacturing industry that integrate both job and personal factors. Second, the well-being
+    of blue-collar employees remains severely under-researched, particularly in cross-cultural contexts such as the Middle
+    East and Turkiye. Third, while the JD-R model has been widely applied, the combined effect of personal demands and personal
+    resources has rarely been examined in manufacturing settings, where employees are exposed to both high physical strain
+    and intense performance demands. Additionally, this study uniquely explores well-being differences between expatriate
+    and local employees, recognizing that many blue-collar expatriates in the Middle East live far from their families, which
+    may negatively affect their social and emotional well-being in contrast to local employees who are more likely to benefit
+    from family support systems. This cross cultural research provides new insight into how contextual and cultural factors
+    may shape the experience and predictors of workplace well-being. Importantly, this project also offers conceptual clarity
+    by differentiating between employee well-being and workplace well-being, two terms often used interchangeably in the literature.
+    It defines workplace well-being as a multidimensional construct shaped by physical, psychological, social, and cognitive
+    (job satisfaction) conditions at work, distinct from the broader life-encompassing nature of employee well-being. For
+    these reasons, this study begins with a qualitative phase to ensure the conceptual model is grounded in employees’ lived
+    experiences and to refine the JD-R framework for blue-collar manufacturing employees before proceeding to quantitative
+    testing. For example, in particular, technostress—including techno-overload, techno-complexity, and techno-insecurity—has
+    been studied mainly in whitecollar contexts, and there is limited evidence on how these experiences emerge in machinery/automation
+    settings and how they relate to well-being in blue-collar work. At the same time, JD-R research increasingly recognises
+    that individual factors matter, with self-efficacy commonly positioned as a personal resource, while personal demands
+    are less developed and less consistently operationalised; overcommitment has been examined in relatively few studies,
+    especially in blue-collar manufacturing contexts. Finally, well-being is multi-dimensional (for example, emotional, physical,
+    social, and cognitive), yet models often focus narrowly on selected dimensions, which may overlook culturally and contextually
+    important aspects for diverse manufacturing workforces, including expatriate experiences in the UAE and cross-country
+    differences. To sum up, this study is expected to generate a refined and context-sensitive understanding of workplace
+    well-being among blue-collar manufacturing employees by identifying how specific job demands such as technostress factors
+    (such as techno-overload, techno-complexity, and techno-insecurity), personal resources (such as self-efficacy and resilience),
+    and personal demands (such as overcommitment) shape well-being outcomes. It is also expected to clarify how these factors
+    interact within the JD-R framework and how cultural and contextual conditions, including expatriate versus local employee
+    status, influence these relationships across the Middle East and Turkiye. Ultimately, the findings should contribute to
+    extending the JD-R model in manufacturing settings and offer practical guidance for organisations seeking to develop more
+    targeted well-being interventions, policies, and support systems for diverse blue-collar workforces.
+  venue: Open Science Framework
+- title: A Study of the Prevalence of Emotional Labor in the Workplace and Its Toll on Employee Well Being
+  date: 2026-12
+  url: https://doi.org/10.21203/rs.3.rs-11844392/v1
+  category: employee-wellbeing
+  subcategory: theory
+  authors:
+  - Mahir Jibril Ahmed
+  - Mujdelen Ipek Yener
+  abstract: Modern workplaces are increasingly shaped by forms of exploitation that extend beyond physical conditions to emotional
+    ones. The research explained the effects of emotional labor guided by a critical theory paradigm. A mixed-methods strategy
+    was adopted, combining surveys and thematic analyses. Out of a total sample size of 639, 411 completed questionnaires
+    were returned, producing a reliability coefficient of α = 0.72. Hypotheses were tested using structural equation modeling,
+    hierarchical regression, and ANOVA. ANOVA results showed that workers in internationally branded hotels experienced significantly
+    higher levels of emotional labor than those employed by local hotels operating in Ethiopia. Hierarchical regression result
+    (r2=0.456) indicated that 46% of employees’ sense of alienation was predicted by the combined effects of deep and surface
+    acting. The findings also suggest that the deterioration of employees’ well-being is associated with pretentious work
+    behaviors embedded in job descriptions. Additionally, beyond formal workplace rules, cultural values and practices were
+    found to reinforce tendencies toward emotion suppression. Overall, the study concludes that emotional labor is an energy-draining
+    activity and has depersonalizing effects, particularly for female workers who maintain direct contact with customers.
+  venue: Research Square
+- title: 'Generative Artificial Intelligence As A Catalyst For Human Resource Development Practices: Examining Mediating Effects
+    On Organisational Trust, Employee Adaptability And Workforce Productivity In The Era Of Digital Workplace Transformation'
+  date: 2025-08
+  url: https://doi.org/10.64771/ijesat.2025.v25.i8.4256
+  category: digital-transformation
+  subcategory: method
+  authors:
+  - D.Pranathi
+  - P. Naresh
+  abstract: The Advent Of Generative Artificial Intelligence (GenAI) Is Reshaping Human Resource Development (HRD) By Automating
+    Instructional Design, Enabling Real-time Personalized Competency Coaching, And Delivering Adaptive Micro-learning Pathways.
+    However, The Integration Of Generative AI Into HRD Practices Introduces Complex Psychological Dynamics, Particularly Regarding
+    Organizational Trust, Psychological Safety, And Algorithmic Credibility. This Study Investigates The Role Of Generative
+    AI As A Catalyst For Modern HRD Practices And Evaluates Its Mediating Effects On Organizational Trust, Employee Learning
+    Engagement, And Performance. A Descriptive And Analytical Research Design Is Employed. For Demonstrating The Format Of
+    Data Analysis, This Draft Includes An Illustrative Dataset Of 100 Hypothetical Respondents; These Figures Are Simulated
+    And Must Not Be Represented As Actual Field-survey Results. The Findings Suggest That When Generative AI Tools Are Implemented
+    Transparently With Human-in-the-loop Oversight, They Significantly Enhance Employee Development While Cultivating Higher
+    Trust In Enterprise Talent Strategy. The Paper Concludes With Actionable Recommendations For HR Leaders Navigating AIdriven
+    Organizational Transformation.
+  venue: International Journal of Engineering Science and Advanced Technology
+- title: The Role of Digital Transformation in Shaping Modern Society
+  date: 2026-03
+  url: https://doi.org/10.5281/zenodo.19119692
+  category: digital-transformation
+  subcategory: theory
+  authors:
+  - C. Sowmiya
+  abstract: 'Abstract Digital transformation is fundamentally reshaping modern society by transforming business processes,
+    governance, education, healthcare, and social interactions. This study examines the multi-dimensional impact of digital
+    transformation, focusing on societal adaptation, economic growth, and behavioral changes. Both primary and secondary data
+    were used to investigate how digital technologies influence efficiency, connectivity, and accessibility. Key independent
+    variables include technology adoption, digital literacy, and internet accessibility, while mediators such as workplace
+    efficiency and social engagement were analyzed. Modeling (SEM) was employed to examine the relationships among these variables
+    and their effects on quality of life, economic productivity, and social connectivity. Findings reveal that digital transformation
+    enhances productivity, communication, and overall societal well-being. At the same time, it presents challenges related
+    to privacy, cybersecurity, and digital inequality. The study confirms that technology adoption, literacy, and access are
+    critical drivers of societal benefits. Mediating factors such as efficiency and engagement play a key role in translating
+    digital adoption into measurable outcomes. Overall, this research provides empirical insights into how digital transformation
+    shapes modern society and guides policy and organizational strategies. Keywords: Digital Transformation, Modern Society,
+    Structural Equation Modeling (SEM), Technology Adoption, Social Impact, Digital Economy'
+  venue: Zenodo (CERN European Organization for Nuclear Research)

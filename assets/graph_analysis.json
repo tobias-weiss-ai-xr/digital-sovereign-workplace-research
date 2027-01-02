@@ -3,22 +3,22 @@
   {
    "id": "adoption-change",
    "name": "Adoption & Change",
-   "count": 436,
+   "count": 438,
    "trajectory": {
     "2024": 35,
     "2025": 73,
-    "2026": 328
+    "2026": 330
    },
    "momentum": {
     "id": "adoption-change",
     "name": "Adoption Change",
-    "total": 436,
-    "recent": 335,
-    "prior": 68,
-    "growth_pct": 392.6,
-    "recent_share": 0.768,
-    "papers_per_month": 27.9,
-    "score": 469.4
+    "total": 438,
+    "recent": 330,
+    "prior": 73,
+    "growth_pct": 352.1,
+    "recent_share": 0.753,
+    "papers_per_month": 27.5,
+    "score": 427.4
    }
   },
   {
@@ -36,12 +36,12 @@
     "id": "ai-llm",
     "name": "Ai Llm",
     "total": 493,
-    "recent": 448,
-    "prior": 38,
-    "growth_pct": 1078.9,
-    "recent_share": 0.909,
-    "papers_per_month": 37.3,
-    "score": 1169.8
+    "recent": 429,
+    "prior": 57,
+    "growth_pct": 652.6,
+    "recent_share": 0.87,
+    "papers_per_month": 35.8,
+    "score": 739.6
    }
   },
   {
@@ -77,12 +77,12 @@
     "id": "collaboration",
     "name": "Collaboration",
     "total": 246,
-    "recent": 161,
-    "prior": 74,
-    "growth_pct": 117.6,
-    "recent_share": 0.654,
-    "papers_per_month": 13.4,
-    "score": 183.0
+    "recent": 145,
+    "prior": 87,
+    "growth_pct": 66.7,
+    "recent_share": 0.589,
+    "papers_per_month": 12.1,
+    "score": 125.6
    }
   },
   {
@@ -104,36 +104,36 @@
     "id": "data-sovereignty",
     "name": "Data Sovereignty",
     "total": 95,
-    "recent": 67,
-    "prior": 10,
-    "growth_pct": 570.0,
-    "recent_share": 0.705,
-    "papers_per_month": 5.6,
-    "score": 640.5
+    "recent": 65,
+    "prior": 12,
+    "growth_pct": 441.7,
+    "recent_share": 0.684,
+    "papers_per_month": 5.4,
+    "score": 510.1
    }
   },
   {
    "id": "digital-transformation",
    "name": "Digital Transformation",
-   "count": 251,
+   "count": 253,
    "trajectory": {
     "2003": 1,
     "2020": 2,
     "2022": 3,
     "2024": 24,
-    "2025": 45,
-    "2026": 176
+    "2025": 46,
+    "2026": 177
    },
    "momentum": {
     "id": "digital-transformation",
     "name": "Digital Transformation",
-    "total": 251,
-    "recent": 186,
-    "prior": 38,
-    "growth_pct": 389.5,
-    "recent_share": 0.741,
-    "papers_per_month": 15.5,
-    "score": 463.6
+    "total": 253,
+    "recent": 177,
+    "prior": 46,
+    "growth_pct": 284.8,
+    "recent_share": 0.7,
+    "papers_per_month": 14.8,
+    "score": 354.8
    }
   },
   {
@@ -155,54 +155,54 @@
     "id": "digital-workplace",
     "name": "Digital Workplace",
     "total": 38,
-    "recent": 13,
-    "prior": 5,
-    "growth_pct": 160.0,
-    "recent_share": 0.342,
-    "papers_per_month": 1.1,
-    "score": 194.2
+    "recent": 12,
+    "prior": 6,
+    "growth_pct": 100.0,
+    "recent_share": 0.316,
+    "papers_per_month": 1.0,
+    "score": 131.6
    }
   },
   {
    "id": "employee-wellbeing",
    "name": "Employee Well-being",
-   "count": 546,
+   "count": 548,
    "trajectory": {
     "2024": 43,
     "2025": 77,
-    "2026": 426
+    "2026": 428
    },
    "momentum": {
     "id": "employee-wellbeing",
     "name": "Employee Wellbeing",
-    "total": 546,
-    "recent": 436,
-    "prior": 73,
-    "growth_pct": 497.3,
-    "recent_share": 0.799,
-    "papers_per_month": 36.3,
-    "score": 577.2
+    "total": 548,
+    "recent": 428,
+    "prior": 77,
+    "growth_pct": 455.8,
+    "recent_share": 0.781,
+    "papers_per_month": 35.7,
+    "score": 533.9
    }
   },
   {
    "id": "evaluation",
    "name": "Evaluation & Case Studies",
-   "count": 401,
+   "count": 402,
    "trajectory": {
     "2024": 38,
     "2025": 92,
-    "2026": 271
+    "2026": 272
    },
    "momentum": {
     "id": "evaluation",
     "name": "Evaluation",
-    "total": 401,
-    "recent": 279,
-    "prior": 89,
-    "growth_pct": 213.5,
-    "recent_share": 0.696,
-    "papers_per_month": 23.2,
-    "score": 283.1
+    "total": 402,
+    "recent": 272,
+    "prior": 92,
+    "growth_pct": 195.7,
+    "recent_share": 0.677,
+    "papers_per_month": 22.7,
+    "score": 263.4
    }
   },
   {
@@ -218,12 +218,12 @@
     "id": "federated-privacy",
     "name": "Federated Privacy",
     "total": 228,
-    "recent": 193,
-    "prior": 26,
-    "growth_pct": 642.3,
-    "recent_share": 0.846,
-    "papers_per_month": 16.1,
-    "score": 726.9
+    "recent": 180,
+    "prior": 39,
+    "growth_pct": 361.5,
+    "recent_share": 0.789,
+    "papers_per_month": 15.0,
+    "score": 440.4
    }
   },
   {
@@ -240,12 +240,12 @@
     "id": "hybrid-work",
     "name": "Hybrid Work",
     "total": 371,
-    "recent": 251,
-    "prior": 83,
-    "growth_pct": 202.4,
-    "recent_share": 0.677,
-    "papers_per_month": 20.9,
-    "score": 270.1
+    "recent": 239,
+    "prior": 93,
+    "growth_pct": 157.0,
+    "recent_share": 0.644,
+    "papers_per_month": 19.9,
+    "score": 221.4
    }
   },
   {
@@ -261,35 +261,35 @@
     "id": "identity-access",
     "name": "Identity Access",
     "total": 151,
-    "recent": 91,
-    "prior": 40,
-    "growth_pct": 127.5,
-    "recent_share": 0.603,
-    "papers_per_month": 7.6,
-    "score": 187.8
+    "recent": 84,
+    "prior": 45,
+    "growth_pct": 86.7,
+    "recent_share": 0.556,
+    "papers_per_month": 7.0,
+    "score": 142.3
    }
   },
   {
    "id": "interoperability",
    "name": "Interoperability & Standards",
-   "count": 309,
+   "count": 310,
    "trajectory": {
     "2022": 2,
     "2023": 8,
     "2024": 26,
     "2025": 99,
-    "2026": 174
+    "2026": 175
    },
    "momentum": {
     "id": "interoperability",
     "name": "Interoperability",
-    "total": 309,
-    "recent": 184,
-    "prior": 93,
-    "growth_pct": 97.8,
-    "recent_share": 0.595,
-    "papers_per_month": 15.3,
-    "score": 157.3
+    "total": 310,
+    "recent": 175,
+    "prior": 99,
+    "growth_pct": 76.8,
+    "recent_share": 0.565,
+    "papers_per_month": 14.6,
+    "score": 133.3
    }
   },
   {
@@ -305,18 +305,18 @@
     "id": "method",
     "name": "Method",
     "total": 372,
-    "recent": 277,
-    "prior": 58,
-    "growth_pct": 377.6,
-    "recent_share": 0.745,
-    "papers_per_month": 23.1,
-    "score": 452.1
+    "recent": 271,
+    "prior": 60,
+    "growth_pct": 351.7,
+    "recent_share": 0.728,
+    "papers_per_month": 22.6,
+    "score": 424.5
    }
   },
   {
    "id": "open-source",
    "name": "Open Source",
-   "count": 432,
+   "count": 433,
    "trajectory": {
     "2005": 1,
     "2007": 2,
@@ -327,39 +327,39 @@
     "2023": 31,
     "2024": 52,
     "2025": 95,
-    "2026": 244
+    "2026": 245
    },
    "momentum": {
     "id": "open-source",
     "name": "Open Source",
-    "total": 432,
-    "recent": 252,
-    "prior": 92,
-    "growth_pct": 173.9,
-    "recent_share": 0.583,
-    "papers_per_month": 21.0,
-    "score": 232.2
+    "total": 433,
+    "recent": 245,
+    "prior": 95,
+    "growth_pct": 157.9,
+    "recent_share": 0.566,
+    "papers_per_month": 20.4,
+    "score": 214.5
    }
   },
   {
    "id": "public-sector",
    "name": "Public Sector & Education",
-   "count": 317,
+   "count": 319,
    "trajectory": {
     "2024": 16,
     "2025": 80,
-    "2026": 221
+    "2026": 223
    },
    "momentum": {
     "id": "public-sector",
     "name": "Public Sector",
-    "total": 317,
-    "recent": 234,
-    "prior": 70,
-    "growth_pct": 234.3,
-    "recent_share": 0.738,
-    "papers_per_month": 19.5,
-    "score": 308.1
+    "total": 319,
+    "recent": 223,
+    "prior": 80,
+    "growth_pct": 178.8,
+    "recent_share": 0.699,
+    "papers_per_month": 18.6,
+    "score": 248.7
    }
   },
   {
@@ -397,33 +397,33 @@
     "id": "sme-adoption",
     "name": "Sme Adoption",
     "total": 40,
-    "recent": 21,
-    "prior": 12,
-    "growth_pct": 75.0,
-    "recent_share": 0.525,
-    "papers_per_month": 1.8,
-    "score": 127.5
+    "recent": 19,
+    "prior": 13,
+    "growth_pct": 46.2,
+    "recent_share": 0.475,
+    "papers_per_month": 1.6,
+    "score": 93.7
    }
   },
   {
    "id": "survey",
    "name": "Surveys & Reviews",
-   "count": 387,
+   "count": 389,
    "trajectory": {
     "2024": 21,
     "2025": 62,
-    "2026": 304
+    "2026": 306
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 387,
-    "recent": 317,
-    "prior": 49,
-    "growth_pct": 546.9,
-    "recent_share": 0.819,
-    "papers_per_month": 26.4,
-    "score": 628.8
+    "total": 389,
+    "recent": 306,
+    "prior": 62,
+    "growth_pct": 393.5,
+    "recent_share": 0.787,
+    "papers_per_month": 25.5,
+    "score": 472.2
    }
   },
   {
@@ -439,12 +439,12 @@
     "id": "tooling",
     "name": "Tooling",
     "total": 306,
-    "recent": 238,
-    "prior": 42,
-    "growth_pct": 466.7,
-    "recent_share": 0.778,
-    "papers_per_month": 19.8,
-    "score": 544.5
+    "recent": 228,
+    "prior": 47,
+    "growth_pct": 385.1,
+    "recent_share": 0.745,
+    "papers_per_month": 19.0,
+    "score": 459.6
    }
   }
  ],
@@ -472,12 +472,12 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 899
+   "count": 900
   },
   {
    "id": "survey",
    "name": "Survey",
-   "count": 90
+   "count": 91
   },
   {
    "id": "systems",
@@ -487,7 +487,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 2903
+   "count": 2914
   }
  ],
  "timeline": [
@@ -6159,6 +6159,11 @@
   [
    "2025-08",
    "digital-transformation",
+   "method"
+  ],
+  [
+   "2025-08",
+   "digital-transformation",
    "theory"
   ],
   [
@@ -9863,6 +9868,11 @@
   ],
   [
    "2026-01",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-01",
    "security-compliance",
    "application"
   ],
@@ -10858,6 +10868,11 @@
   ],
   [
    "2026-03",
+   "digital-transformation",
+   "theory"
+  ],
+  [
+   "2026-03",
    "employee-wellbeing",
    "method"
   ],
@@ -10865,6 +10880,11 @@
    "2026-03",
    "employee-wellbeing",
    "survey"
+  ],
+  [
+   "2026-03",
+   "employee-wellbeing",
+   "theory"
   ],
   [
    "2026-03",
@@ -27489,6 +27509,16 @@
   [
    "2026-11",
    "tooling",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-change",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-change",
    "theory"
   ],
   [
@@ -27608,6 +27638,11 @@
   ],
   [
    "2026-12",
+   "employee-wellbeing",
+   "theory"
+  ],
+  [
+   "2026-12",
    "evaluation",
    "evaluation"
   ],
@@ -27615,6 +27650,11 @@
    "2026-12",
    "evaluation",
    "method"
+  ],
+  [
+   "2026-12",
+   "evaluation",
+   "theory"
   ],
   [
    "2026-12",
@@ -27728,6 +27768,11 @@
   ],
   [
    "2026-12",
+   "interoperability",
+   "theory"
+  ],
+  [
+   "2026-12",
    "method",
    "method"
   ],
@@ -27765,6 +27810,11 @@
    "2026-12",
    "open-source",
    "systems"
+  ],
+  [
+   "2026-12",
+   "open-source",
+   "theory"
   ],
   [
    "2026-12",
@@ -27818,6 +27868,11 @@
   ],
   [
    "2026-12",
+   "public-sector",
+   "theory"
+  ],
+  [
+   "2026-12",
    "sme-adoption",
    "theory"
   ],
@@ -27825,6 +27880,16 @@
    "2026-12",
    "survey",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "survey"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
   ],
   [
    "2026-12",
@@ -27860,7 +27925,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 324
+   "papers": 326
   },
   {
    "name": "Routledge eBooks",
@@ -27880,19 +27945,23 @@
   },
   {
    "name": "Iterative International Publishers eBooks",
-   "papers": 31
+   "papers": 32
   },
   {
    "name": "Frontiers in Psychology",
    "papers": 30
   },
   {
+   "name": "Open Science Framework",
+   "papers": 28
+  },
+  {
    "name": "Springer eBooks",
    "papers": 27
   },
   {
-   "name": "Open Science Framework",
-   "papers": 27
+   "name": "Advances in computational intelligence and robotics book series",
+   "papers": 24
   },
   {
    "name": "Emerald Group Publishing Limited eBooks",
@@ -27903,127 +27972,123 @@
    "papers": 23
   },
   {
-   "name": "Advances in computational intelligence and robotics book series",
-   "papers": 23
-  },
-  {
    "name": "International Journal For Multidisciplinary Research",
    "papers": 23
   },
   {
-   "name": "Frontiers in Public Health",
+   "name": "Research Square",
    "papers": 20
   },
   {
-   "name": "Research Square",
-   "papers": 19
+   "name": "Frontiers in Public Health",
+   "papers": 20
   }
  ],
  "keyword_bursts": [
   {
-   "keyword": "psychological safety",
-   "recent": 166,
-   "total": 188,
-   "burst_score": 1.21,
-   "recent_share": 0.0414
-  },
-  {
    "keyword": "self-hosted",
    "recent": 8,
    "total": 9,
-   "burst_score": 1.21,
-   "recent_share": 0.002
+   "burst_score": 1.26,
+   "recent_share": 0.0021
   },
   {
    "keyword": "retrieval augmented",
    "recent": 19,
    "total": 22,
-   "burst_score": 1.18,
-   "recent_share": 0.0047
-  },
-  {
-   "keyword": "autonomous agent",
-   "recent": 95,
-   "total": 111,
-   "burst_score": 1.17,
-   "recent_share": 0.0237
-  },
-  {
-   "keyword": "federation",
-   "recent": 29,
-   "total": 34,
-   "burst_score": 1.16,
-   "recent_share": 0.0072
+   "burst_score": 1.23,
+   "recent_share": 0.0049
   },
   {
    "keyword": "occupational health",
-   "recent": 103,
-   "total": 123,
-   "burst_score": 1.14,
-   "recent_share": 0.0257
+   "recent": 104,
+   "total": 124,
+   "burst_score": 1.19,
+   "recent_share": 0.027
+  },
+  {
+   "keyword": "psychological safety",
+   "recent": 157,
+   "total": 189,
+   "burst_score": 1.18,
+   "recent_share": 0.0407
   },
   {
    "keyword": "education",
-   "recent": 635,
-   "total": 782,
-   "burst_score": 1.11,
-   "recent_share": 0.1584
+   "recent": 624,
+   "total": 785,
+   "burst_score": 1.13,
+   "recent_share": 0.1619
   },
   {
-   "keyword": "evaluation",
-   "recent": 587,
-   "total": 722,
-   "burst_score": 1.11,
-   "recent_share": 0.1464
+   "keyword": "federation",
+   "recent": 27,
+   "total": 34,
+   "burst_score": 1.13,
+   "recent_share": 0.007
+  },
+  {
+   "keyword": "autonomous agent",
+   "recent": 87,
+   "total": 111,
+   "burst_score": 1.12,
+   "recent_share": 0.0226
   },
   {
    "keyword": "language model",
-   "recent": 429,
+   "recent": 407,
    "total": 527,
-   "burst_score": 1.11,
-   "recent_share": 0.107
+   "burst_score": 1.1,
+   "recent_share": 0.1056
+  },
+  {
+   "keyword": "evaluation",
+   "recent": 557,
+   "total": 724,
+   "burst_score": 1.09,
+   "recent_share": 0.1445
   },
   {
    "keyword": "architecture",
-   "recent": 400,
-   "total": 505,
-   "burst_score": 1.08,
-   "recent_share": 0.0998
+   "recent": 379,
+   "total": 508,
+   "burst_score": 1.06,
+   "recent_share": 0.0983
   },
   {
    "keyword": "review",
-   "recent": 885,
-   "total": 1151,
+   "recent": 853,
+   "total": 1155,
    "burst_score": 1.05,
-   "recent_share": 0.2207
-  },
-  {
-   "keyword": "federated learning",
-   "recent": 220,
-   "total": 286,
-   "burst_score": 1.05,
-   "recent_share": 0.0549
+   "recent_share": 0.2213
   },
   {
    "keyword": "employee well-being",
-   "recent": 456,
-   "total": 601,
+   "recent": 443,
+   "total": 604,
    "burst_score": 1.04,
-   "recent_share": 0.1137
+   "recent_share": 0.1149
   },
   {
    "keyword": "survey",
-   "recent": 570,
-   "total": 756,
+   "recent": 552,
+   "total": 759,
    "burst_score": 1.03,
-   "recent_share": 0.1421
+   "recent_share": 0.1432
   },
   {
-   "keyword": "privacy",
-   "recent": 473,
-   "total": 627,
+   "keyword": "federated learning",
+   "recent": 206,
+   "total": 286,
    "burst_score": 1.03,
-   "recent_share": 0.118
+   "recent_share": 0.0534
+  },
+  {
+   "keyword": "workplace",
+   "recent": 2639,
+   "total": 3690,
+   "burst_score": 1.02,
+   "recent_share": 0.6846
   }
  ]
 }

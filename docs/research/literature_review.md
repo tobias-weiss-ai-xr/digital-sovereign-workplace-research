@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
-**Corpus:** 5,473 papers across 20 categories
+**Generated:** 2027-01-02  
+**Corpus:** 5,486 papers across 20 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Employee Well-being | 546 |
+| 1 | Employee Well-being | 548 |
 | 2 | AI & Language Models | 493 |
-| 3 | Adoption & Change | 436 |
-| 4 | Open Source | 432 |
-| 5 | Evaluation & Case Studies | 401 |
-| 6 | Surveys & Reviews | 387 |
+| 3 | Adoption & Change | 438 |
+| 4 | Open Source | 433 |
+| 5 | Evaluation & Case Studies | 402 |
+| 6 | Surveys & Reviews | 389 |
 | 7 | Methods | 372 |
 | 8 | Hybrid & Remote Work | 371 |
 
 **Time span:** 2003–2026 (median year 2018)
-**Dominant aspects:** Theory (2903), Application (1006), Methods (899)
+**Dominant aspects:** Theory (2914), Application (1006), Methods (900)
 
 ---
 
@@ -29,18 +29,18 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Ai Llm | 493 | 448 | 38 | +1079% | 91% | 37.3 |
-| Federated Privacy | 228 | 193 | 26 | +642% | 85% | 16.1 |
-| Data Sovereignty | 95 | 67 | 10 | +570% | 70% | 5.6 |
-| Survey | 387 | 317 | 49 | +547% | 82% | 26.4 |
-| Employee Wellbeing | 546 | 436 | 73 | +497% | 80% | 36.3 |
-| Tooling | 306 | 238 | 42 | +467% | 78% | 19.8 |
-| Adoption Change | 436 | 335 | 68 | +393% | 77% | 27.9 |
-| Digital Transformation | 251 | 186 | 38 | +390% | 74% | 15.5 |
-| Method | 372 | 277 | 58 | +378% | 74% | 23.1 |
-| Public Sector | 317 | 234 | 70 | +234% | 74% | 19.5 |
-| Evaluation | 401 | 279 | 89 | +214% | 70% | 23.2 |
-| Hybrid Work | 371 | 251 | 83 | +202% | 68% | 20.9 |
+| Ai Llm | 493 | 429 | 57 | +653% | 87% | 35.8 |
+| Employee Wellbeing | 548 | 428 | 77 | +456% | 78% | 35.7 |
+| Data Sovereignty | 95 | 65 | 12 | +442% | 68% | 5.4 |
+| Survey | 389 | 306 | 62 | +394% | 79% | 25.5 |
+| Tooling | 306 | 228 | 47 | +385% | 74% | 19.0 |
+| Federated Privacy | 228 | 180 | 39 | +362% | 79% | 15.0 |
+| Adoption Change | 438 | 330 | 73 | +352% | 75% | 27.5 |
+| Method | 372 | 271 | 60 | +352% | 73% | 22.6 |
+| Digital Transformation | 253 | 177 | 46 | +285% | 70% | 14.8 |
+| Evaluation | 402 | 272 | 92 | +196% | 68% | 22.7 |
+| Public Sector | 319 | 223 | 80 | +179% | 70% | 18.6 |
+| Hybrid Work | 371 | 239 | 93 | +157% | 64% | 19.9 |
 
 ---
 
@@ -64,7 +64,7 @@
 
 ### Employee Well-being (`employee-wellbeing`)
 
-**Corpus size:** 546 papers
+**Corpus size:** 548 papers
 
 **Recent papers:**
 
@@ -88,7 +88,7 @@
 
 ### Adoption & Change (`adoption-change`)
 
-**Corpus size:** 436 papers
+**Corpus size:** 438 papers
 
 **Recent papers:**
 
@@ -100,19 +100,19 @@
 
 ### Open Source (`open-source`)
 
-**Corpus size:** 432 papers
+**Corpus size:** 433 papers
 
 **Recent papers:**
 
 - [2026-12] Summary of: Conformity Handbook: Legislator, Regulator & CEO; British Columbia (BC), Canada - F — https://doi.org/10.5281/zenodo.25167583
 - [2026-12] Management Information Systems (Sistemas de Información Gerencial) — https://doi.org/10.5281/zenodo.25336808
-- [2026-11] SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Softw — https://arxiv.org/abs/2611.15443
+- [2026-12] Replication package (data and code) for "Green on paper, green on the ground? Comparing commitm — https://doi.org/10.5281/zenodo.25807230
 
 ---
 
 ### Evaluation & Case Studies (`evaluation`)
 
-**Corpus size:** 401 papers
+**Corpus size:** 402 papers
 
 **Recent papers:**
 
@@ -124,7 +124,7 @@
 
 ### Surveys & Reviews (`survey`)
 
-**Corpus size:** 387 papers
+**Corpus size:** 389 papers
 
 **Recent papers:**
 
@@ -160,7 +160,7 @@
 
 ### Public Sector & Education (`public-sector`)
 
-**Corpus size:** 317 papers
+**Corpus size:** 319 papers
 
 **Recent papers:**
 
@@ -172,7 +172,7 @@
 
 ### Interoperability & Standards (`interoperability`)
 
-**Corpus size:** 309 papers
+**Corpus size:** 310 papers
 
 **Recent papers:**
 
@@ -196,7 +196,7 @@
 
 ### Digital Transformation (`digital-transformation`)
 
-**Corpus size:** 251 papers
+**Corpus size:** 253 papers
 
 **Recent papers:**
 

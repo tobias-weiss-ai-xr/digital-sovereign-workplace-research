@@ -165,32 +165,32 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**5473 papers** across **20 categories**.  
+**5486 papers** across **20 categories**.  
 Sources: **arXiv** 1408 (26%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| employee-wellbeing | **546** | 436 | ████████████ |
-| ai-llm | **493** | 448 | ███████████░ |
-| adoption-change | **436** | 335 | ██████████░░ |
-| open-source | **432** | 252 | █████████░░░ |
-| evaluation | **401** | 279 | █████████░░░ |
-| survey | **387** | 317 | █████████░░░ |
-| method | **372** | 277 | ████████░░░░ |
-| hybrid-work | **371** | 251 | ████████░░░░ |
-| public-sector | **317** | 234 | ███████░░░░░ |
-| interoperability | **309** | 184 | ███████░░░░░ |
-| tooling | **306** | 238 | ███████░░░░░ |
-| digital-transformation | **251** | 186 | ██████░░░░░░ |
-| collaboration | **246** | 161 | █████░░░░░░░ |
-| federated-privacy | **228** | 193 | █████░░░░░░░ |
-| identity-access | **151** | 91 | ███░░░░░░░░░ |
-| data-sovereignty | **95** | 67 | ██░░░░░░░░░░ |
+| employee-wellbeing | **548** | 428 | ████████████ |
+| ai-llm | **493** | 429 | ███████████░ |
+| adoption-change | **438** | 330 | ██████████░░ |
+| open-source | **433** | 245 | █████████░░░ |
+| evaluation | **402** | 272 | █████████░░░ |
+| survey | **389** | 306 | █████████░░░ |
+| method | **372** | 271 | ████████░░░░ |
+| hybrid-work | **371** | 239 | ████████░░░░ |
+| public-sector | **319** | 223 | ███████░░░░░ |
+| interoperability | **310** | 175 | ███████░░░░░ |
+| tooling | **306** | 228 | ███████░░░░░ |
+| digital-transformation | **253** | 177 | ██████░░░░░░ |
+| collaboration | **246** | 145 | █████░░░░░░░ |
+| federated-privacy | **228** | 180 | █████░░░░░░░ |
+| identity-access | **151** | 84 | ███░░░░░░░░░ |
+| data-sovereignty | **95** | 65 | ██░░░░░░░░░░ |
 | security-compliance | **53** | 26 | █░░░░░░░░░░░ |
-| sme-adoption | **40** | 21 | █░░░░░░░░░░░ |
-| digital-workplace | **38** | 13 | █░░░░░░░░░░░ |
+| sme-adoption | **40** | 19 | █░░░░░░░░░░░ |
+| digital-workplace | **38** | 12 | █░░░░░░░░░░░ |
 | architecture | **1** | 1 | █░░░░░░░░░░░ |
 
 ### By year
@@ -213,61 +213,61 @@ Sources: **arXiv** 1408 (26%).
 | 2022 | 11 | █░░░░░░░░░░░ |
 | 2023 | 50 | █░░░░░░░░░░░ |
 | 2024 | 433 | █░░░░░░░░░░░ |
-| 2025 | 1100 | ███░░░░░░░░░ |
-| 2026 | 3843 | ████████████ |
+| 2025 | 1101 | ███░░░░░░░░░ |
+| 2026 | 3855 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Ai Llm | 493 | 37.3/mo | 91% | 1170 |
-| Federated Privacy | 228 | 16.1/mo | 85% | 727 |
-| Data Sovereignty | 95 | 5.6/mo | 70% | 640 |
-| Survey | 387 | 26.4/mo | 82% | 629 |
-| Employee Wellbeing | 546 | 36.3/mo | 80% | 577 |
-| Tooling | 306 | 19.8/mo | 78% | 544 |
-| Adoption Change | 436 | 27.9/mo | 77% | 469 |
-| Digital Transformation | 251 | 15.5/mo | 74% | 464 |
-| Method | 372 | 23.1/mo | 74% | 452 |
-| Public Sector | 317 | 19.5/mo | 74% | 308 |
-| Evaluation | 401 | 23.2/mo | 70% | 283 |
-| Hybrid Work | 371 | 20.9/mo | 68% | 270 |
-| Open Source | 432 | 21.0/mo | 58% | 232 |
-| Digital Workplace | 38 | 1.1/mo | 34% | 194 |
-| Identity Access | 151 | 7.6/mo | 60% | 188 |
-| Collaboration | 246 | 13.4/mo | 65% | 183 |
-| Interoperability | 309 | 15.3/mo | 60% | 157 |
-| Sme Adoption | 40 | 1.8/mo | 52% | 128 |
+| Ai Llm | 493 | 35.8/mo | 87% | 740 |
+| Employee Wellbeing | 548 | 35.7/mo | 78% | 534 |
+| Data Sovereignty | 95 | 5.4/mo | 68% | 510 |
+| Survey | 389 | 25.5/mo | 79% | 472 |
+| Tooling | 306 | 19.0/mo | 74% | 460 |
+| Federated Privacy | 228 | 15.0/mo | 79% | 440 |
+| Adoption Change | 438 | 27.5/mo | 75% | 427 |
+| Method | 372 | 22.6/mo | 73% | 424 |
+| Digital Transformation | 253 | 14.8/mo | 70% | 355 |
+| Evaluation | 402 | 22.7/mo | 68% | 263 |
+| Public Sector | 319 | 18.6/mo | 70% | 249 |
+| Hybrid Work | 371 | 19.9/mo | 64% | 221 |
+| Open Source | 433 | 20.4/mo | 57% | 214 |
+| Identity Access | 151 | 7.0/mo | 56% | 142 |
+| Interoperability | 310 | 14.6/mo | 56% | 133 |
+| Digital Workplace | 38 | 1.0/mo | 32% | 132 |
+| Collaboration | 246 | 12.1/mo | 59% | 126 |
 | Architecture | 1 | 0.1/mo | 100% | 100 |
+| Sme Adoption | 40 | 1.6/mo | 48% | 94 |
 | Security Compliance | 53 | 2.2/mo | 49% | 94 |
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| psychological safety | 166 | 1.21 |
-| self-hosted | 8 | 1.21 |
-| retrieval augmented | 19 | 1.18 |
-| autonomous agent | 95 | 1.17 |
-| federation | 29 | 1.16 |
-| occupational health | 103 | 1.14 |
-| education | 635 | 1.11 |
-| evaluation | 587 | 1.11 |
+| self-hosted | 8 | 1.26 |
+| retrieval augmented | 19 | 1.23 |
+| occupational health | 104 | 1.19 |
+| psychological safety | 157 | 1.18 |
+| education | 624 | 1.13 |
+| federation | 27 | 1.13 |
+| autonomous agent | 87 | 1.12 |
+| language model | 407 | 1.1 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 324 |
+| Zenodo (CERN European Organization for Nuclear Research) | 326 |
 | Routledge eBooks | 67 |
 | SSRN Electronic Journal | 51 |
 | Academy of Management Proceedings | 48 |
 | IGI Global eBooks | 46 |
-| Iterative International Publishers eBooks | 31 |
+| Iterative International Publishers eBooks | 32 |
 | Frontiers in Psychology | 30 |
+| Open Science Framework | 28 |
 | Springer eBooks | 27 |
-| Open Science Framework | 27 |
-| Emerald Group Publishing Limited eBooks | 24 |
+| Advances in computational intelligence and robotics book series | 24 |
 
 ### Research gaps (thinnest cells)
 
@@ -279,7 +279,7 @@ Sources: **arXiv** 1408 (26%).
 | `method/systems` | 1 |
 | `security-compliance/method` | 1 |
 
-*Generated 2026-12 by `scripts/standard_stats.py`.*
+*Generated 2027-01 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
